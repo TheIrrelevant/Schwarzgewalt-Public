@@ -1,0 +1,87 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 3 Range anatomy mapped to the Atlassian Design System range component.",
+    "tier": "tier-3",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Range",
+  "componentKey": "range",
+  "componentId": "tier3-range",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Range",
+    "references": [
+      "https://atlassian.design/components/range",
+      "https://unpkg.com/@atlaskit/range@9.3.6/dist/types/range.d.ts",
+      "https://unpkg.com/@atlaskit/range@9.3.6/dist/es2019/range.js"
+    ]
+  },
+  "description": "A continuous value selection primitive that lets users choose an approximate numeric value by dragging a thumb along a track. Atlassian exposes this pattern as Range.",
+  "states": [
+    "default",
+    "hover",
+    "active",
+    "focused",
+    "disabled"
+  ],
+  "variants": {
+    "valueIndicator": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "track",
+      "type": "range-track",
+      "required": true,
+      "position": "back",
+      "description": "Visible rail that represents the full selectable range."
+    },
+    {
+      "name": "thumb",
+      "type": "range-thumb",
+      "required": true,
+      "position": "front",
+      "description": "Draggable handle that indicates and changes the current value."
+    },
+    {
+      "name": "value-indicator",
+      "type": "value-fill-or-label",
+      "required": false,
+      "position": "front",
+      "description": "Optional visual fill or value affordance that communicates the current selection."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "input",
+      "role": "slider",
+      "description": "Native range input carrying min, max, step, current value, focus, drag, and disabled semantics.",
+      "children": {
+        "track": {
+          "element": "pseudo-element",
+          "role": "presentation",
+          "description": "Rendered rail representing the entire available range."
+        },
+        "thumb": {
+          "element": "pseudo-element",
+          "role": "presentation",
+          "description": "Rendered draggable thumb positioned according to the current value."
+        },
+        "valueIndicator": {
+          "element": "pseudo-element-or-span",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional rendered fill segment or accompanying value affordance reflecting the selected value."
+        }
+      }
+    }
+  }
+}

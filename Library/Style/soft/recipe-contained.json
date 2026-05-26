@@ -1,0 +1,41 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Soft treatment recipe for contained surfaceRole. Resting shadow, lifts on hover, never flattens on press.",
+    "treatment": "soft",
+    "surfaceRole": "contained"
+  },
+  "schemaVersion": 1,
+  "surfaceRole": "contained",
+  "appliesTo": ["alert", "inline_message", "empty_state"],
+  "effectType": "DROP_SHADOW",
+  "targetNode": "root",
+  "removeEffectWhenZero": false,
+  "baseState": {
+    "action": "set_effects",
+    "effect": "DROP_SHADOW",
+    "then": "bind_variable",
+    "token": "treatment/soft/contained/elevation/default"
+  },
+  "stateOverrides": {
+    "hover": {
+      "action": "bind_variable",
+      "token": "treatment/soft/contained/elevation/hover"
+    },
+    "active": {
+      "action": "bind_variable",
+      "token": "treatment/soft/contained/elevation/active"
+    },
+    "focused": {
+      "action": "bind_variable",
+      "token": "treatment/soft/contained/elevation/focused",
+      "focusRing": true
+    },
+    "disabled": {
+      "action": "bind_variable",
+      "token": "treatment/soft/contained/elevation/disabled"
+    }
+  },
+  "unsupportedStates": [],
+  "notes": "Contained surfaces never fully flatten on press. They compress one level but maintain surface presence."
+}

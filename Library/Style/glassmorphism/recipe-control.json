@@ -1,0 +1,162 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Glassmorphism recipe for control surfaceRole. v3.1 -- neumorphism override patterns ported to glass vocabulary.",
+    "treatment": "glassmorphism",
+    "surfaceRole": "control",
+    "schemaVersion": 3.1,
+    "last-updated": "2026-05-21T00:00:00Z"
+  },
+  "schemaVersion": 3.1,
+  "surfaceRole": "control",
+  "treatment": "glassmorphism",
+  "appliesTo": [
+    "button",
+    "icon_button",
+    "toggle_button",
+    "switch",
+    "checkbox",
+    "radio_group",
+    "range",
+    "tabs",
+    "pagination",
+    "stepper",
+    "text_input",
+    "password_input",
+    "text_area",
+    "select"
+  ],
+  "targetNode": "root",
+  "defaultAngle": "top-left",
+  "defaultFamily": "Liquid",
+  "defaultSize": "s",
+  "states": {
+    "default":  { "color": "Glassmorphism/Color/color-5" },
+    "hover":    { "color": "Glassmorphism/Color/color-10" },
+    "active":   { "color": "Glassmorphism/Color/color-15" },
+    "focused":  { "color": "Glassmorphism/Color/color-10", "focusRing": true },
+    "disabled": { "color": "Glassmorphism/Color/color-0" },
+    "loading":  { "color": "Glassmorphism/Color/color-5" },
+    "invalid":  { "color": "Glassmorphism/Color/color-5" },
+    "readonly": { "color": "Glassmorphism/Color/color-5" },
+    "selected": { "color": "Glassmorphism/Color/color-15" },
+    "revealed": { "color": "Glassmorphism/Color/color-10" },
+    "open":     { "color": "Glassmorphism/Color/color-10" },
+    "closed":   { "color": "Glassmorphism/Color/color-5" }
+  },
+  "focusStyle": {
+    "default": "glow-ring",
+    "componentOverrides": {
+      "switch": "outer-ring",
+      "checkbox": "stroke-ring",
+      "radio_group": "stroke-ring",
+      "range": "thumb-ring"
+    }
+  },
+  "unsupportedStates": [],
+  "componentOverrides": {
+    "button": {
+      "sizeMap": { "sm": "xs", "md": "s", "lg": "m" },
+      "skipFillForAppearances": ["primary", "danger", "success", "warning", "info"]
+    },
+    "toggle_button": {
+      "sizeMap": { "sm": "xs", "md": "s", "lg": "m" },
+      "skipFillForAppearances": ["primary", "danger", "success", "warning", "info"]
+    },
+    "icon_button": {
+      "sizeMap": { "sm": "xs", "md": "xs", "lg": "s" },
+      "skipFillForAppearances": ["primary", "danger", "success", "warning", "info", "none", "outline"],
+      "skipTreatmentForAppearances": ["subtle"]
+    },
+    "switch": {
+      "rootFillPolicy": "transparent",
+      "rootRole": "layout-container",
+      "dualCarrier": {
+        "track": { "node": "Track", "family": "Frost",  "size": "xs", "state": "default" },
+        "thumb": { "node": "Thumb", "family": "Liquid", "size": "s",  "state": "default" }
+      },
+      "statePriority": "thumb-first"
+    },
+    "checkbox": {
+      "rootFillPolicy": "transparent",
+      "rootRole": "layout-container",
+      "semanticCarrier": "Box",
+      "carrierCellByChecked": {
+        "true":          { "family": "Liquid", "size": "s",  "state": "active" },
+        "false":         { "family": "Frost",  "size": "xs", "state": "default" },
+        "indeterminate": { "family": "Liquid", "size": "s",  "state": "hover" }
+      },
+      "skipFillForAppearances": ["primary", "danger", "success"]
+    },
+    "radio_group": {
+      "rootFillPolicy": "transparent",
+      "rootRole": "layout-container",
+      "semanticCarrier": "Circle",
+      "carrierCellByChecked": {
+        "true":  { "family": "Liquid", "size": "s",  "state": "active" },
+        "false": { "family": "Frost",  "size": "xs", "state": "default" }
+      }
+    },
+    "range": {
+      "rootFillPolicy": "none",
+      "rootRole": "layout-container",
+      "dualCarrier": {
+        "track": { "node": "Track", "family": "Frost",  "size": "xs", "state": "default" },
+        "thumb": { "node": "Thumb", "family": "Liquid", "size": "s",  "state": "default" }
+      },
+      "statePriority": "thumb-first",
+      "sizeAwareTuning": true
+    },
+    "tabs": {
+      "size": "m",
+      "rootFillPolicy": "transparent",
+      "qualityCenter": ["Tab1", "Tab2", "Tab3"],
+      "itemStatePolicy": {
+        "default": { "cell": { "family": "Frost",  "size": "xs", "state": "default" } },
+        "hover":   { "cell": { "family": "Liquid", "size": "s",  "state": "hover"   } },
+        "active":  { "cell": { "family": "Liquid", "size": "s",  "state": "active"  } },
+        "focused": { "cell": { "family": "Liquid", "size": "s",  "state": "focused" } }
+      }
+    },
+    "stepper": {
+      "size": "s",
+      "rootFillPolicy": "transparent",
+      "stepperIndicatorLogic": true,
+      "carrierName": "IndicatorRow",
+      "stepCellByProgress": {
+        "current":   { "family": "Liquid", "size": "m",  "state": "active"   },
+        "completed": { "family": "Frost",  "size": "s",  "state": "default"  },
+        "upcoming":  { "family": "Frost",  "size": "xs", "state": "disabled" }
+      }
+    },
+    "pagination": {
+      "size": "m",
+      "rootFillPolicy": "transparent",
+      "qualityCenter": ["PreviousSlot", "Page1Slot", "Page2Slot", "Page3Slot", "Page4Slot", "Page5Slot", "NextSlot"],
+      "itemStatePolicy": {
+        "default":  { "cell": { "family": "Frost",  "size": "xs", "state": "default" } },
+        "hover":    { "cell": { "family": "Liquid", "size": "s",  "state": "hover"   } },
+        "active":   { "cell": { "family": "Liquid", "size": "s",  "state": "active"  } },
+        "selected": { "cell": { "family": "Liquid", "size": "s",  "state": "active"  } }
+      }
+    },
+    "text_input": {
+      "sizeMap": { "sm": "xs", "md": "s", "lg": "m" }
+    },
+    "password_input": {
+      "sizeMap": { "sm": "xs", "md": "s", "lg": "m" }
+    },
+    "select": {
+      "sizeMap": { "sm": "xs", "md": "s", "lg": "m" },
+      "surfaceFillNodes": ["Control", "OptionList"],
+      "stateDominance": {
+        "open":   { "dominant": "OptionList" },
+        "closed": { "dominant": "Control"    }
+      }
+    },
+    "text_area": {
+      "size": "m"
+    }
+  },
+  "notes": "v3.1 ports neumorphism patterns to glass: raised/inset -> Liquid/Frost; depth -> size axis; mode swap on checked/active via family change."
+}

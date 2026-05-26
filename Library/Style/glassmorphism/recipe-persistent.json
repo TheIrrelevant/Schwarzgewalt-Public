@@ -1,0 +1,53 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Glassmorphism recipe for persistent surfaceRole. v3.1 -- sidebar qualityCenter at item layer; appbar scrollTop/scrollOverlap context split; itemStatePolicy for sidebar item layer.",
+    "treatment": "glassmorphism",
+    "surfaceRole": "persistent",
+    "schemaVersion": 3.1,
+    "last-updated": "2026-05-21T00:00:00Z"
+  },
+  "schemaVersion": 3.1,
+  "surfaceRole": "persistent",
+  "treatment": "glassmorphism",
+  "appliesTo": ["sidebar", "appbar"],
+  "targetNode": "root",
+  "defaultAngle": "top-left",
+  "defaultFamily": "Frost",
+  "defaultSize": "l",
+  "states": {
+    "default": { "color": "Glassmorphism/Color/color-5" }
+  },
+  "unsupportedStates": ["hover", "active", "focused", "disabled"],
+  "componentOverrides": {
+    "sidebar": {
+      "family": "Frost",
+      "size": "xl",
+      "qualityCenter": "MenuItem",
+      "semanticCarrier": {
+        "menuItem": "primary-navigation-state-carrier",
+        "footer": "secondary-carrier"
+      },
+      "itemStatePolicy": {
+        "default":  { "cell": null },
+        "hover":    { "cell": { "family": "Liquid", "size": "xs", "state": "hover"  } },
+        "active":   { "cell": { "family": "Liquid", "size": "xs", "state": "active" } },
+        "selected": { "cell": { "family": "Liquid", "size": "xs", "state": "active" } },
+        "focused":  { "cell": null, "focusRing": "glow-ring" },
+        "disabled": { "cell": null, "opacity": 0.4 }
+      }
+    },
+    "appbar": {
+      "family": "Liquid",
+      "size": "l"
+    }
+  },
+  "contextOverrides": {
+    "scrolled": { "color": "Glassmorphism/Color/color-10" },
+    "appbar": {
+      "scrollTop":     { "family": "Liquid", "size": "xs", "shadowElevationOverride": { "inner": "elevation/0", "drop": "elevation/0" } },
+      "scrollOverlap": { "family": "Liquid", "size": "m",  "color": "Glassmorphism/Color/color-10" }
+    }
+  },
+  "notes": "v3.1 ports neumorphism persistent: sidebar qualityCenter at SidebarItem layer (chrome stays Frost, item interaction via Liquid/xs); appbar Liquid family lets scroll content refract through; scrollTop nearly invisible, scrollOverlap full glass character."
+}

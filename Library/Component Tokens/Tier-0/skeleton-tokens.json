@@ -1,0 +1,86 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Skeleton component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "skeleton",
+  "aliases": {
+    "skeleton/fill": "neutral-100",
+    "skeleton/state/disabled/fill": "neutral-50"
+  },
+  "sizes": {
+    "sm": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "iconSize": 0,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1",
+      "line": {
+        "width": 80,
+        "height": 6
+      },
+      "circle": {
+        "width": 24,
+        "height": 24
+      },
+      "rectangle": {
+        "width": 80,
+        "height": 32
+      }
+    },
+    "md": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "iconSize": 0,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-1",
+      "line": {
+        "width": 120,
+        "height": 8
+      },
+      "circle": {
+        "width": 32,
+        "height": 32
+      },
+      "rectangle": {
+        "width": 120,
+        "height": 48
+      }
+    },
+    "lg": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "iconSize": 0,
+      "textStyle": "B2 Regular",
+      "spacingToken": "space-2",
+      "line": {
+        "width": 160,
+        "height": 12
+      },
+      "circle": {
+        "width": 48,
+        "height": 48
+      },
+      "rectangle": {
+        "width": 160,
+        "height": 64
+      }
+    }
+  },
+  "shapes": {
+    "line": {
+      "radius": 4
+    },
+    "circle": {
+      "radius": 999
+    },
+    "rectangle": {
+      "radius": 8
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Popover component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "popover",
+  "aliases": {
+    "popover/surface-fill": "neutral-900",
+    "popover/border": "neutral-300",
+    "popover/border-width": "border-width-thin",
+    "popover/radius": "corner-md",
+    "popover/padding": "space-3"
+  },
+  "sizes": {},
+  "shapes": {}
+}

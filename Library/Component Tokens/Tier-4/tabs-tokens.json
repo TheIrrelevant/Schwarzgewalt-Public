@@ -1,0 +1,41 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Tabs. 3 tabs with content containers. Active tab = info-500 + underline, inactive = neutral-500.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "tabs",
+  "class": "composite",
+  "skeleton": {
+    "layout": "VERTICAL",
+    "spacing": "space-0"
+  },
+  "tokens": {
+    "activeText": "info-500",
+    "inactiveText": "neutral-500",
+    "underline": "info-500",
+    "containerFill": "neutral-500"
+  },
+  "tabs": [
+    "Tab1",
+    "Tab2",
+    "Tab3"
+  ],
+  "variantAxes": [
+    "Tab"
+  ],
+  "variantMapping": {
+    "Tab1": {
+      "activeIndex": 0
+    },
+    "Tab2": {
+      "activeIndex": 1
+    },
+    "Tab3": {
+      "activeIndex": 2
+    }
+  },
+  "aliases": {},
+  "sizes": {}
+}

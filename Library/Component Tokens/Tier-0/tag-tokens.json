@@ -1,0 +1,58 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Tag component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "tag",
+  "aliases": {
+    "tag/neutral/border": "neutral-600",
+    "tag/primary/border": "primary-600",
+    "tag/success/border": "success-600",
+    "tag/warning/border": "warning-600",
+    "tag/danger/border": "error-600",
+    "tag/info/border": "info-600",
+    "tag/accent/border": "accent-600",
+    "tag/inverse/border": "color-light",
+    "tag/text": "color-dark",
+    "tag/icon": "color-dark",
+    "tag/state/hover/border": "neutral-500",
+    "tag/state/focused/focus-ring": "focus-ring-color",
+    "tag/state/focused/border": "primary-500"
+  },
+  "sizes": {
+    "sm": {
+      "paddingY": 2,
+      "paddingX": 6,
+      "gap": 4,
+      "iconSize": 12,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "paddingY": 4,
+      "paddingX": 8,
+      "gap": 4,
+      "iconSize": 16,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-1"
+    },
+    "lg": {
+      "paddingY": 6,
+      "paddingX": 12,
+      "gap": 6,
+      "iconSize": 20,
+      "textStyle": "B2 Regular",
+      "spacingToken": "space-2"
+    }
+  },
+  "shapes": {
+    "default": {
+      "radius": 3
+    },
+    "rounded": {
+      "radius": 999
+    }
+  }
+}

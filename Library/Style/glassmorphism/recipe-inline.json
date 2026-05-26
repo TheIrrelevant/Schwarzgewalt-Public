@@ -1,0 +1,54 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Glassmorphism recipe for inline surfaceRole. v3.1 -- avatar_group rootRole layout-container with skip action; tag border semantic carrier.",
+    "treatment": "glassmorphism",
+    "surfaceRole": "inline",
+    "schemaVersion": 3.1,
+    "last-updated": "2026-05-21T00:00:00Z"
+  },
+  "schemaVersion": 3.1,
+  "surfaceRole": "inline",
+  "treatment": "glassmorphism",
+  "appliesTo": ["badge", "avatar", "tag", "avatar_group"],
+  "targetNode": "root",
+  "defaultAngle": "top-left",
+  "defaultFamily": "Liquid",
+  "defaultSize": "xs",
+  "states": {
+    "default":  { "color": "Glassmorphism/Color/color-5" },
+    "hover":    { "color": "Glassmorphism/Color/color-10" },
+    "active":   { "color": "Glassmorphism/Color/color-15" },
+    "focused":  { "color": "Glassmorphism/Color/color-10", "focusRing": true },
+    "disabled": { "color": "Glassmorphism/Color/color-0" }
+  },
+  "focusStyle": {
+    "default": "stroke-ring"
+  },
+  "unsupportedStates": [],
+  "componentOverrides": {
+    "avatar": {
+      "sizeMap": { "sm": "xs", "md": "s", "lg": "m" }
+    },
+    "badge": {
+      "sizeMap": { "sm": "xs", "md": "xs", "lg": "s" },
+      "rebindContentChannels": true
+    },
+    "tag": {
+      "sizeMap": { "sm": "xs", "md": "xs", "lg": "s" },
+      "rebindContentChannels": true,
+      "borderPolicy": {
+        "semantic": true,
+        "token": "content/primary"
+      },
+      "actionSlot": { "present": true, "treatment": "inherit" }
+    },
+    "avatar_group": {
+      "rootFillPolicy": "none",
+      "rootRole": "layout-container",
+      "surfaceFillNodes": ["MoreIndicator"],
+      "skipFillAlways": true
+    }
+  },
+  "notes": "v3.1 ports neumorphism inline: avatar_group rootRole layout-container + action skip strips root glass (bug #4); tag semantic identity via border, not fill; tag actionSlot inherits parent treatment."
+}

@@ -1,0 +1,86 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Glassmorphism recipe for overlay surfaceRole. v3.1 -- surfaceFillNodes for popover/menu Surface child targeting; positionLightAngle for refraction direction; shadowElevationOverride for tooltip.",
+    "treatment": "glassmorphism",
+    "surfaceRole": "overlay",
+    "schemaVersion": 3.1,
+    "last-updated": "2026-05-21T00:00:00Z"
+  },
+  "schemaVersion": 3.1,
+  "surfaceRole": "overlay",
+  "treatment": "glassmorphism",
+  "appliesTo": ["popover", "tooltip", "dialog", "menu", "flag"],
+  "targetNode": "root",
+  "defaultAngle": "top-left",
+  "defaultFamily": "Frost",
+  "defaultSize": "m",
+  "states": {
+    "default": { "color": "Glassmorphism/Color/color-5" },
+    "open":    { "color": "Glassmorphism/Color/color-10" },
+    "closed":  { "color": "Glassmorphism/Color/color-5" }
+  },
+  "unsupportedStates": ["hover", "active", "focused", "disabled"],
+  "componentOverrides": {
+    "tooltip": {
+      "family": "Liquid",
+      "size": "xs",
+      "shadowElevationOverride": { "inner": "elevation/1", "drop": "elevation/1" },
+      "positionLightAngle": {
+        "top":    135,
+        "bottom": 315,
+        "left":   45,
+        "right":  225
+      }
+    },
+    "flag": {
+      "family": "Liquid",
+      "size": "s",
+      "rebindContentChannels": true,
+      "rootNeutral": true,
+      "appearancePolicy": {
+        "rootNeutral": true,
+        "semanticDistribution": ["LeadingIcon", "Title", "Description", "SuffixAction"]
+      }
+    },
+    "dialog": {
+      "size": "l",
+      "rebindContentChannels": true,
+      "rootNeutral": true,
+      "appearancePolicy": {
+        "rootNeutral": true,
+        "semanticDistribution": ["TitleGroup", "Icon", "Header"]
+      },
+      "contextOverrides": {
+        "elevatedSeparation": { "size": "xl" }
+      }
+    },
+    "menu": {
+      "size": "m",
+      "surfaceFillNodes": ["Surface"],
+      "qualityCenter": "MenuItem",
+      "itemStatePolicy": {
+        "default": { "cell": { "family": "Liquid", "size": "xs", "state": "default" } }
+      }
+    },
+    "popover": {
+      "size": "m",
+      "rootFillPolicy": "transparent",
+      "surfaceFillNodes": ["Surface"],
+      "stateDominance": {
+        "open":   { "dominant": "Surface" },
+        "closed": { "dominant": "Trigger" }
+      },
+      "positionLightAngle": {
+        "top":    135,
+        "bottom": 315,
+        "left":   45,
+        "right":  225
+      }
+    }
+  },
+  "contextOverrides": {
+    "dialog": { "color": "Glassmorphism/Color/color-5" }
+  },
+  "notes": "v3.1 ports neumorphism overlay patterns: popover/menu surfaceFillNodes target the Surface child; tooltip/popover positionLightAngle rotates refraction to anchor direction; dialog elevatedSeparation context bumps to xl (i18 equivalent); flag/dialog rootNeutral keeps appearance color on semantic carriers."
+}

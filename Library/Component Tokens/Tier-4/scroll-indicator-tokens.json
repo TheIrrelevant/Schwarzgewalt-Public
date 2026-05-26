@@ -1,0 +1,147 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite token mapping for ScrollIndicator. Uses ProgressBar as the base primitive for bar mode and Link markers for jump-link dot mode.",
+    "tier": "tier-4",
+    "source": "Schwarzgewalt Design System"
+  },
+  "componentKey": "scroll_indicator",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "scroll_indicator_skeleton",
+    "layout": "HORIZONTAL",
+    "spacing": "space-2",
+    "padding": "space-2"
+  },
+  "slots": {
+    "ProgressTrack": {
+      "component": "progress-bar",
+      "allowedComponents": [
+        "progress-bar"
+      ],
+      "defaultVariant": {
+        "Appearance": "default",
+        "Label": "hidden"
+      },
+      "label": "Progress Track"
+    },
+    "Marker1": {
+      "component": "link",
+      "allowedComponents": [
+        "link"
+      ],
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "State": "default",
+        "Show External Icon": "false"
+      },
+      "label": "Marker 1"
+    },
+    "Marker2": {
+      "component": "link",
+      "allowedComponents": [
+        "link"
+      ],
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "State": "default",
+        "Show External Icon": "false"
+      },
+      "label": "Marker 2"
+    },
+    "Marker3": {
+      "component": "link",
+      "allowedComponents": [
+        "link"
+      ],
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "State": "default",
+        "Show External Icon": "false"
+      },
+      "label": "Marker 3"
+    },
+    "Label": {
+      "component": "placeholder",
+      "allowedComponents": [
+        "text"
+      ],
+      "label": "Percentage Label"
+    }
+  },
+  "variantAxes": [
+    "Type",
+    "Orientation",
+    "Label",
+    "Interaction"
+  ],
+  "typeMapping": {
+    "bar": {
+      "_visibleSlots": [
+        "ProgressTrack"
+      ]
+    },
+    "dots": {
+      "_visibleSlots": [
+        "Marker1",
+        "Marker2",
+        "Marker3"
+      ]
+    }
+  },
+  "orientationMapping": {
+    "horizontal": {
+      "root/layout": "HORIZONTAL"
+    },
+    "vertical": {
+      "root/layout": "VERTICAL"
+    }
+  },
+  "labelMapping": {
+    "hidden": {
+      "_hiddenSlots": [
+        "Label"
+      ]
+    },
+    "percentage": {
+      "_visibleSlots": [
+        "Label"
+      ]
+    }
+  },
+  "interactionMapping": {
+    "passive": {
+      "Marker1": {
+        "_interaction": "none"
+      },
+      "Marker2": {
+        "_interaction": "none"
+      },
+      "Marker3": {
+        "_interaction": "none"
+      }
+    },
+    "jump-links": {
+      "Marker1": {
+        "_interaction": "link"
+      },
+      "Marker2": {
+        "_interaction": "link"
+      },
+      "Marker3": {
+        "_interaction": "link"
+      }
+    }
+  },
+  "tokens": {
+    "root/gap": "spacing/space/2",
+    "root/padding": "spacing/space/2",
+    "track/thickness": 4,
+    "marker/size": 8,
+    "label/text-style": "B4 Regular",
+    "label/fill": "neutral-600"
+  },
+  "aliases": {},
+  "sizes": {},
+  "shapes": {}
+}

@@ -1,0 +1,15 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Tooltip component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "tooltip",
+  "aliases": {
+    "tooltip/fill": "neutral-900",
+    "tooltip/text": "color-light"
+  },
+  "sizes": {},
+  "shapes": {}
+}

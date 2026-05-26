@@ -1,0 +1,67 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Dialog. Popover-dependent modal. Trigger=Button SLOT, Content=Header+Body+Footer.",
+    "tier": "tier-5",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "dialog",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "dialog_skeleton",
+    "layout": "VERTICAL",
+    "spacing": "space-4",
+    "slots": [
+      "TriggerSlot",
+      "HeaderSlot",
+      "BodySlot",
+      "FooterSlot",
+      "CloseSlot"
+    ]
+  },
+  "slots": {
+    "TriggerSlot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "primary",
+        "Outline": "false",
+        "Size": "sm",
+        "State": "default"
+      }
+    },
+    "CloseSlot": {
+      "component": "icon-button",
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Outline": "false",
+        "Shape": "square",
+        "Size": "sm",
+        "State": "default"
+      }
+    },
+    "FooterSlot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "primary",
+        "Outline": "false",
+        "Size": "sm",
+        "State": "default"
+      }
+    }
+  },
+  "aliases": {
+    "dialog/surface-fill": "neutral-900",
+    "dialog/border": "neutral-300",
+    "dialog/title-color": "color-dark",
+    "dialog/body-color": "neutral-700",
+    "dialog/overlay-fill": "neutral-100"
+  },
+  "variantAxes": ["Emphasis"],
+  "emphasisMapping": {
+    "default": {},
+    "warning": { "title-token": "warning-500" },
+    "danger": { "title-token": "error-500" }
+  },
+  "sizes": {},
+  "shapes": {}
+}

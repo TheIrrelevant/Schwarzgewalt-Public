@@ -1,0 +1,80 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Neumorphism recipe for inline surfaceRole. Subtle raised surface, minimal interaction response.",
+    "treatment": "neumorphism",
+    "surfaceRole": "inline"
+  },
+  "schemaVersion": 2,
+  "surfaceRole": "inline",
+  "appliesTo": ["badge", "tag", "avatar", "avatar_group"],
+  "effectStack": "6-layer",
+  "targetNode": "root",
+  "tokenPrefix": "neumorphism",
+  "intensity": "i10",
+  "fillPolicy": {
+    "action": "bind_variable",
+    "token": "surface/base"
+  },
+  "contentPolicy": {
+    "primary": "content/primary",
+    "secondary": "content/secondary"
+  },
+  "baseState": {
+    "mode": "raised",
+    "depth": 1,
+    "layers": [
+      { "index": 0, "type": "DROP_SHADOW" },
+      { "index": 1, "type": "DROP_SHADOW" },
+      { "index": 2, "type": "DROP_SHADOW" },
+      { "index": 3, "type": "DROP_SHADOW" },
+      { "index": 4, "type": "INNER_SHADOW" },
+      { "index": 5, "type": "INNER_SHADOW" }
+    ]
+  },
+  "focusStyle": "stroke-ring",
+  "sizeOverrides": {
+    "sm": { "depth": 1, "intensityScale": 0.7 },
+    "md": { "depth": 1, "intensityScale": 1.0 },
+    "lg": { "depth": 1, "intensityScale": 1.3 }
+  },
+  "formOverrides": {
+    "badge": { "depthScale": 1.2 },
+    "lozenge": { "depthScale": 0.9 }
+  },
+  "borderPolicy": {
+    "semantic": true,
+    "token": "content/primary"
+  },
+  "componentOverrides": {
+    "avatarGroup": {
+      "surfacePolicy": { "groupRoot": "none" },
+      "semanticCarrier": "childAvatar"
+    },
+    "tagRemovable": {
+      "actionSlot": { "present": true, "treatment": "inherit" }
+    }
+  },
+  "stateOverrides": {
+    "hover": {
+      "mode": "raised",
+      "depth": 2
+    },
+    "active": {
+      "mode": "inset",
+      "depth": 1
+    },
+    "focused": {
+      "mode": "raised",
+      "depth": 1,
+      "focusRing": true
+    },
+    "disabled": {
+      "action": "skip",
+      "opacity": 0.4
+    }
+  },
+  "removeEffectWhenZero": true,
+  "unsupportedStates": [],
+  "notes": "Inline elements sit subtly raised at rest. Hover lifts one depth level. Active presses inset for tactile feedback. Size scaling adjusts intensity (sm=0.7x, lg=1.3x). AvatarGroup root has no surface — treatment lives on child avatars. Tag semantic identity uses border, not fill."
+}

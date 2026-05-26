@@ -1,0 +1,73 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Glassmorphism recipe for contained surfaceRole. v3.1 -- alert/inline_message/empty_state semanticCarrier patterns; card surfaceFillNodes preserve media child.",
+    "treatment": "glassmorphism",
+    "surfaceRole": "contained",
+    "schemaVersion": 3.1,
+    "last-updated": "2026-05-21T00:00:00Z"
+  },
+  "schemaVersion": 3.1,
+  "surfaceRole": "contained",
+  "treatment": "glassmorphism",
+  "appliesTo": ["alert", "card", "inline_message", "empty_state"],
+  "targetNode": "root",
+  "defaultAngle": "top-left",
+  "defaultFamily": "Frost",
+  "defaultSize": "m",
+  "states": {
+    "default":  { "color": "Glassmorphism/Color/color-5" },
+    "hover":    { "color": "Glassmorphism/Color/color-10" },
+    "active":   { "color": "Glassmorphism/Color/color-15" },
+    "focused":  { "color": "Glassmorphism/Color/color-10", "focusRing": true },
+    "disabled": { "color": "Glassmorphism/Color/color-0" },
+    "open":     { "color": "Glassmorphism/Color/color-10" },
+    "closed":   { "color": "Glassmorphism/Color/color-5" }
+  },
+  "unsupportedStates": [],
+  "componentOverrides": {
+    "alert": {
+      "family": "Liquid",
+      "size": "m",
+      "rebindContentChannels": true,
+      "semanticCarrier": {
+        "icon": "primary-semantic-cue",
+        "text": "primary-semantic-payload"
+      },
+      "secondaryCarrier": { "action": "secondary-action" }
+    },
+    "inline_message": {
+      "family": "Frost",
+      "size": "s",
+      "rebindContentChannels": true,
+      "semanticCarrier": {
+        "icon": "primary-semantic-cue",
+        "summaryText": "primary-visible-payload"
+      },
+      "secondaryCarrier": { "contentSlot": "disclosure-content-region" },
+      "stateOverrides": {
+        "closed": { "contentSlot": "hidden" },
+        "open":   { "contentSlot": "visible" }
+      }
+    },
+    "empty_state": {
+      "family": "Frost",
+      "size": "l",
+      "rebindContentChannels": true,
+      "semanticCarrier": {
+        "header": "primary-semantic-payload",
+        "description": "supporting-explanation"
+      },
+      "secondaryCarrier": {
+        "media":   "optional-supportive-illustration",
+        "actions": "optional-recovery-creation-zone"
+      }
+    },
+    "card": {
+      "family": "Frost",
+      "size": "l",
+      "skipFillForAppearances": ["primary", "danger", "success", "warning", "info"]
+    }
+  },
+  "notes": "v3.1 ports neumorphism contained: alert Liquid family (pops, attention-grabbing); inline_message/empty_state Frost (sits in surface); card targetChild Background + skipNodes [Media,Image] preserves preview image (bug #1 card variant); semanticCarrier annotates content channels for builder rebind."
+}

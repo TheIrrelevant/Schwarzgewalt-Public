@@ -1,0 +1,55 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Switch component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-1",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "switch",
+  "aliases": {
+    "switch/track/on/fill": "success-500",
+    "switch/track/on/hover/fill": "success-600",
+    "switch/track/on/active/fill": "success-700",
+    "switch/track/off/fill": "neutral-300",
+    "switch/track/off/hover/fill": "neutral-400",
+    "switch/track/off/active/fill": "neutral-500",
+    "switch/track/disabled/fill": "neutral-100",
+    "switch/track/focused/focus-ring": "focus-ring-color",
+    "switch/thumb/fill": "color-dark",
+    "switch/thumb/disabled/fill": "neutral-900",
+    "switch/label/text": "color-dark",
+    "switch/label/disabled/text": "neutral-400"
+  },
+  "sizes": {
+    "sm": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 8,
+      "iconSize": 0,
+      "trackWidth": 32,
+      "trackHeight": 16,
+      "trackWidthToken": "space-4",
+      "trackHeightToken": "space-2",
+      "thumbSize": 16,
+      "thumbSizeToken": "space-2",
+      "thumbOffset": 0,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 8,
+      "iconSize": 0,
+      "trackWidth": 48,
+      "trackHeight": 24,
+      "trackWidthToken": "space-6",
+      "trackHeightToken": "space-3",
+      "thumbSize": 24,
+      "thumbSizeToken": "space-3",
+      "thumbOffset": 0,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-1"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for AvatarGroup. Stack (overlapping) and Grid appearances with overflow more indicator.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "avatar-group",
+  "class": "composite",
+  "dependencies": ["avatar"],
+  "aliases": {
+    "avatar-group/more/fill": "neutral-300",
+    "avatar-group/more/text": "neutral-900"
+  },
+  "sizes": {
+    "md": {
+      "avatarSize": 32,
+      "moreSize": 32,
+      "stackOverlap": -8,
+      "gridGap": "space-2",
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-2"
+    }
+  },
+  "variantAxes": ["Appearance", "Overflow"],
+  "variantMapping": {
+    "stack-hidden": { "appearance": "stack", "overflow": "hidden" },
+    "stack-visible": { "appearance": "stack", "overflow": "visible" },
+    "grid-hidden": { "appearance": "grid", "overflow": "hidden" },
+    "grid-visible": { "appearance": "grid", "overflow": "visible" }
+  }
+}

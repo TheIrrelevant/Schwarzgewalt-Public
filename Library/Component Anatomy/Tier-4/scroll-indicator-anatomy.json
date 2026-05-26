@@ -1,0 +1,144 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 ScrollIndicator anatomy for page-position and section-progress feedback on web surfaces.",
+    "tier": "tier-4",
+    "source": "Schwarzgewalt mapped pattern using ProgressBar as the base primitive"
+  },
+  "componentName": "ScrollIndicator",
+  "componentKey": "scroll_indicator",
+  "componentId": "tier4-scroll-indicator",
+  "surfaceRole": "overlay",
+  "sourceOfTruth": {
+    "designSystem": "Schwarzgewalt",
+    "matchType": "composed",
+    "sourceComponent": "ProgressBar + section markers",
+    "references": [
+      "https://help.webflow.com/hc/en-us/articles/33961366329747",
+      "https://atlassian.design/components/progress-bar"
+    ],
+    "note": "Schwarzgewalt ScrollIndicator is a web navigation and orientation pattern rather than an application task-progress component. It uses ProgressBar semantics for continuous page progress and optional marker items for section-based orientation."
+  },
+  "description": "A page-position indicator used on long-form web surfaces, single-page portfolios, and narrative layouts to show how far the user has progressed through the current page or which section is active. It may render as a thin progress bar or as a group of section markers, but it always communicates page orientation rather than task completion.",
+  "states": [
+    "default",
+    "hovered-marker",
+    "focused-marker",
+    "active-section"
+  ],
+  "variants": {
+    "type": {
+      "default": "bar",
+      "values": [
+        "bar",
+        "dots"
+      ]
+    },
+    "orientation": {
+      "default": "horizontal",
+      "values": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    "label": {
+      "default": "hidden",
+      "values": [
+        "hidden",
+        "percentage"
+      ]
+    },
+    "interaction": {
+      "default": "passive",
+      "values": [
+        "passive",
+        "jump-links"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "track",
+      "type": "progress-track",
+      "required": false,
+      "position": "back",
+      "description": "Background range used by the bar variant."
+    },
+    {
+      "name": "value-indicator",
+      "type": "progress-fill",
+      "required": false,
+      "position": "front",
+      "description": "Filled range showing the user's scroll position in the bar variant."
+    },
+    {
+      "name": "markers",
+      "type": "marker-list",
+      "required": false,
+      "position": "front",
+      "description": "Optional section marker set used by the dots variant."
+    },
+    {
+      "name": "label",
+      "type": "text",
+      "required": false,
+      "position": "adjacent",
+      "description": "Optional percentage label for the current page progress."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div-or-nav",
+      "role": "progressbar-or-navigation",
+      "description": "Persistent page-orientation wrapper anchored to the viewport or local scroll container.",
+      "children": {
+        "barTrack": {
+          "element": "div",
+          "role": "presentation",
+          "required": false,
+          "description": "Track element spanning the full available progress range for the bar variant.",
+          "children": {
+            "valueIndicator": {
+              "element": "div",
+              "role": "presentation",
+              "required": false,
+              "description": "Filled segment whose length reflects current scroll position."
+            }
+          }
+        },
+        "markerList": {
+          "element": "ul",
+          "role": "list",
+          "required": false,
+          "description": "Section marker set used by the dots variant to indicate active and remaining sections.",
+          "children": {
+            "markerItem": {
+              "element": "li",
+              "role": "listitem",
+              "description": "Single marker corresponding to a page section.",
+              "children": {
+                "markerTrigger": {
+                  "element": "button-or-a-or-span",
+                  "role": "button-or-link-or-presentation",
+                  "description": "Marker affordance. It is interactive only when the component is configured for jump-link navigation."
+                },
+                "activeIndicator": {
+                  "element": "span",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Optional visual emphasis indicating the current active section."
+                }
+              }
+            }
+          }
+        },
+        "label": {
+          "element": "span",
+          "role": "text",
+          "required": false,
+          "description": "Optional percentage label describing current scroll progress."
+        }
+      }
+    }
+  }
+}

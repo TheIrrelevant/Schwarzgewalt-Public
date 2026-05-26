@@ -1,0 +1,193 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Neumorphism recipe for overlay surfaceRole. Maximum depth for floating surfaces.",
+    "treatment": "neumorphism",
+    "surfaceRole": "overlay"
+  },
+  "schemaVersion": 2,
+  "surfaceRole": "overlay",
+  "appliesTo": ["popover", "tooltip", "dialog", "menu", "flag", "scroll_indicator"],
+  "effectStack": "6-layer",
+  "targetNode": "root",
+  "tokenPrefix": "neumorphism",
+  "intensity": "i14",
+  "fillPolicy": {
+    "action": "bind_variable",
+    "token": "surface/base"
+  },
+  "contentPolicy": {
+    "primary": "content/primary",
+    "secondary": "content/secondary"
+  },
+  "baseState": {
+    "mode": "raised",
+    "depth": 4,
+    "layers": [
+      { "index": 0, "type": "DROP_SHADOW" },
+      { "index": 1, "type": "DROP_SHADOW" },
+      { "index": 2, "type": "DROP_SHADOW" },
+      { "index": 3, "type": "DROP_SHADOW" },
+      { "index": 4, "type": "INNER_SHADOW" },
+      { "index": 5, "type": "INNER_SHADOW" }
+    ]
+  },
+  "appearancePolicy": {
+    "flag": {
+      "rootNeutral": true,
+      "semanticDistribution": ["LeadingIcon", "Title", "Description", "SuffixAction", "actionAreaItems"]
+    },
+    "dialog": {
+      "rootNeutral": true,
+      "semanticDistribution": ["TitleGroup", "icon", "header"]
+    }
+  },
+  "semanticCarrier": {
+    "flag": {
+      "icon": { "token": "schematic/icon", "role": "semanticEmphasisCarrier" },
+      "title": { "token": "schematic/title", "role": "semanticEmphasisCarrier" },
+      "description": { "token": "schematic/description", "role": "semanticEmphasisCarrier" }
+    },
+    "tooltip": {
+      "text": { "token": "tooltip/text", "role": "primarySemanticPayload" }
+    },
+    "popover": {
+      "surface": { "token": "surface/base", "role": "primaryOverlayPayload" }
+    },
+    "dialog": {
+      "header": { "token": "schematic/header", "role": "semanticEmphasisCarrier" },
+      "title": { "token": "schematic/title", "role": "semanticEmphasisCarrier" }
+    },
+    "menu": {
+      "menuItem": { "token": "content/primary", "role": "primaryInteractiveRow" }
+    }
+  },
+  "componentOverrides": {
+    "flag": {
+      "intensity": "i14",
+      "depth": 4,
+      "rootRole": "primaryFloatingOverlay",
+      "shadowReduction": false
+    },
+    "tooltip": {
+      "intensity": "i14",
+      "depth": 4,
+      "shadowReduction": true,
+      "rootRole": "compactFloatingShell"
+    },
+    "popover": {
+      "intensity": "i14",
+      "depth": 4,
+      "rootRole": "positioningShell",
+      "openStateDominant": "surface",
+      "closedStateDominant": "trigger"
+    },
+    "dialog": {
+      "intensity": "i14",
+      "depth": 4,
+      "rootRole": "primaryModalPanel"
+    },
+    "menu": {
+      "intensity": "i14",
+      "depth": 4,
+      "rootRole": "overlayMenuPanel",
+      "itemRowStyle": "lightweight"
+    },
+    "scroll_indicator": {
+      "action": "skip",
+      "note": "minimal affordance — text + line only, no surface to receive neumorphism effects"
+    }
+  },
+  "typeOverrides": {
+    "flag": {
+      "collapsed": {
+        "surfaceUnchanged": true,
+        "contentDensity": "low"
+      },
+      "expanded": {
+        "surfaceUnchanged": true,
+        "contentDensity": "full"
+      }
+    }
+  },
+  "positionOverrides": {
+    "tooltip": {
+      "top": { "anchorDirection": "top", "offsetDirection": "above" },
+      "bottom": { "anchorDirection": "bottom", "offsetDirection": "below" },
+      "left": { "anchorDirection": "left", "offsetDirection": "leftOf" },
+      "right": { "anchorDirection": "right", "offsetDirection": "rightOf" }
+    },
+    "popover": {
+      "top": { "anchorDirection": "top", "offsetDirection": "above" },
+      "bottom": { "anchorDirection": "bottom", "offsetDirection": "below" },
+      "left": { "anchorDirection": "left", "offsetDirection": "leftOf" },
+      "right": { "anchorDirection": "right", "offsetDirection": "rightOf" }
+    }
+  },
+  "secondaryCarrier": {
+    "flag": {
+      "suffixAction": { "role": "utilityControl", "visualWeight": "reduced" },
+      "actionArea": { "role": "optionalSecondaryActionZone", "visualWeight": "secondary" }
+    },
+    "popover": {
+      "trigger": { "role": "anchorControl", "visualWeight": "secondary" }
+    },
+    "dialog": {
+      "closeAction": { "role": "utilityControl", "visualWeight": "reduced" },
+      "footerActions": { "role": "taskControls", "visualWeight": "secondary" }
+    },
+    "menu": {
+      "sectionHeading": { "role": "structuralLabel", "visualWeight": "muted" },
+      "divider": { "role": "groupingSeparator", "visualWeight": "minimal" },
+      "actionRow": { "role": "secondaryTextAction", "visualWeight": "secondary" },
+      "trigger": { "role": "anchorControl", "visualWeight": "secondary" }
+    }
+  },
+  "presentationOverrides": {
+    "menu": {
+      "inline": { "rootRole": "overlayMenuPanel", "triggerRequired": false },
+      "dropdown": { "rootRole": "overlayMenuPanel", "triggerRequired": true, "triggerRole": "anchorControl" }
+    }
+  },
+  "hierarchyPolicy": {
+    "overlayMessage": {
+      "primarySurface": "root",
+      "secondarySurfaces": ["suffixAction", "actionArea"],
+      "semanticPayload": ["icon", "title", "description"]
+    },
+    "microOverlay": {
+      "primarySurface": "text",
+      "shadowReduction": true,
+      "positionSemanticsRequired": true
+    },
+    "anchoredOverlay": {
+      "openDominant": "surface",
+      "closedDominant": "trigger",
+      "triggerRole": "anchorControl",
+      "surfaceRole": "primaryPayload"
+    },
+    "modalOverlay": {
+      "primarySurface": "root",
+      "semanticEmphasisCarriers": ["header", "title"],
+      "utilityControls": ["closeAction", "footerActions"]
+    },
+    "structuredOverlayList": {
+      "primarySurface": "root",
+      "rowStyle": "lightweight",
+      "structuredGrammar": ["sectionHeading", "menuItem", "divider", "actionRow"]
+    }
+  },
+  "stateOverrides": {},
+  "contextOverrides": {
+    "dialog": {
+      "elevatedSeparation": {
+        "mode": "raised",
+        "depth": 4,
+        "intensity": "i18"
+      }
+    }
+  },
+  "removeEffectWhenZero": false,
+  "unsupportedStates": ["hover", "active", "disabled"],
+  "notes": "Overlay surfaces express hierarchy through maximum depth. Shadow does not respond to interaction. Dialog elevatedSeparation uses i18 intensity for stronger visual separation. Tooltip uses shadowReduction for compact micro-surfaces. Menu items render as lightweight rows, not individual cards. Flag supports collapsed/expanded type behavior."
+}

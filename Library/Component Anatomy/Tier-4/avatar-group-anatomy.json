@@ -1,0 +1,116 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 AvatarGroup anatomy aligned to the Atlassian Design System avatar group component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "AvatarGroup",
+  "componentKey": "avatar_group",
+  "componentId": "tier4-avatar-group",
+  "surfaceRole": "inline",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Avatar group",
+    "references": [
+      "https://atlassian.design/components/avatar-group/",
+      "https://unpkg.com/@atlaskit/avatar-group@12.1.4/dist/types/components/avatar-group.d.ts",
+      "https://unpkg.com/@atlaskit/avatar-group@12.1.4/dist/types/components/types.d.ts"
+    ],
+    "note": "Atlassian Avatar group exposes stack or grid appearance, bounded visible avatar count, overflow more-indicator behavior, optional tooltip control, and popup rendering for overflowed avatars."
+  },
+  "description": "A grouped display of multiple avatars shown either as an overlapping stack or an even grid. Atlassian Avatar group can cap the visible avatar count and replace hidden items with a more indicator that reveals overflowed avatars in a popup.",
+  "states": [
+    "default",
+    "overflow-open"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "stack",
+      "values": [
+        "stack",
+        "grid"
+      ]
+    },
+    "size": {
+      "default": "medium",
+      "values": [
+        "small",
+        "medium",
+        "large",
+        "xlarge"
+      ]
+    },
+    "overflow": {
+      "default": "hidden",
+      "values": [
+        "hidden",
+        "visible"
+      ]
+    },
+    "tooltips": {
+      "default": "enabled",
+      "values": [
+        "enabled",
+        "disabled"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "avatars",
+      "type": "avatar-list",
+      "required": true,
+      "position": "inline",
+      "description": "Visible sequence of avatar items rendered in stack or grid formation."
+    },
+    {
+      "name": "more-indicator",
+      "type": "overflow-trigger",
+      "required": false,
+      "position": "end",
+      "description": "Optional more indicator shown when the avatar count exceeds maxCount."
+    },
+    {
+      "name": "overflow-popup",
+      "type": "avatar-menu",
+      "required": false,
+      "position": "overlay",
+      "description": "Optional popup surface containing overflowed avatars."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "ul-or-div",
+      "role": "list",
+      "description": "Avatar group container with an accessible label describing the grouped entities.",
+      "children": {
+        "avatarItem": {
+          "element": "li-or-div",
+          "role": "listitem",
+          "description": "Single visible avatar item in the group.",
+          "children": {
+            "avatar": {
+              "element": "button-link-or-span",
+              "role": "img-or-button",
+              "description": "Avatar primitive rendered inside the group. May be interactive if avatar data includes click behavior."
+            }
+          }
+        },
+        "moreIndicator": {
+          "element": "button",
+          "role": "button",
+          "required": false,
+          "description": "Overflow trigger showing the number of hidden avatars."
+        },
+        "overflowPopup": {
+          "element": "div-or-popup",
+          "role": "menu-or-list",
+          "required": false,
+          "description": "Popup surface containing overflowed avatar entries when the more indicator is activated."
+        }
+      }
+    }
+  }
+}

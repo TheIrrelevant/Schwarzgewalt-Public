@@ -1,0 +1,53 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Glassmorphism recipe for none surfaceRole. v3.1 -- progress_bar dualCarrier (Track + Indicator); link inverseException; breadcrumb separator policy; spinner instance-driven skip.",
+    "treatment": "glassmorphism",
+    "surfaceRole": "none",
+    "schemaVersion": 3.1,
+    "last-updated": "2026-05-21T00:00:00Z"
+  },
+  "schemaVersion": 3.1,
+  "surfaceRole": "none",
+  "treatment": "glassmorphism",
+  "appliesTo": ["divider", "progress_bar", "skeleton", "spinner", "link", "breadcrumb"],
+  "targetNode": "root",
+  "effectType": "none",
+  "skip": true,
+  "skipReason": "No surface to apply glass effect. Identical to flat unless componentOverrides entry exists.",
+  "defaultFamily": "Liquid",
+  "defaultSize": "xs",
+  "states": {
+    "default": { "color": "Glassmorphism/Color/color-5" }
+  },
+  "componentOverrides": {
+    "progress_bar": {
+      "rootFillPolicy": "transparent",
+      "rootRole": "layout-container",
+      "defaultAngle": "top-left",
+      "dualCarrier": {
+        "track":     { "node": "Track",     "family": "Frost",  "size": "xs", "state": "default", "color": "Glassmorphism/Color/color-5" },
+        "indicator": { "node": "Indicator", "family": "Liquid", "size": "xs", "state": "active",  "color": "Glassmorphism/Color/color-0" }
+      },
+      "statePriority": "indicator-first"
+    },
+    "link": {
+      "action": "skip",
+      "inverseException": {
+        "hasRootFill": true,
+        "resolution": "reclassify-or-exception",
+        "note": "inverse variant has root fill that conflicts with no-surface rule"
+      }
+    },
+    "breadcrumb": {
+      "action": "skip",
+      "separatorVisibility": "ensure-sufficient-contrast",
+      "collapseIndicator": "distinguish-from-separator"
+    },
+    "spinner": {
+      "action": "skip",
+      "semanticModel": "instance-driven"
+    }
+  },
+  "notes": "v3.1 ports neumorphism none: progress_bar dualCarrier mirrors switch pattern (Track Frost xs default, Indicator Liquid xs active, color-0 lets underlying color through, indicator-first state priority); link inverseException flag for root-fill conflict; breadcrumb/spinner explicit skip with policy notes."
+}

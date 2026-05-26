@@ -1,0 +1,141 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 1 Button anatomy aligned to Atlassian Design System button structure.",
+    "tier": "tier-1",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Button",
+  "componentKey": "button",
+  "componentId": "tier1-button",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/button",
+      "https://unpkg.com/@atlaskit/button@23.10.0/dist/types/new-button/variants/types.d.ts",
+      "https://unpkg.com/@atlaskit/button@23.10.0/dist/esm/new-button/variants/default/button.js",
+      "https://unpkg.com/@atlaskit/button@23.10.0/dist/esm/new-button/variants/shared/button-base.js"
+    ]
+  },
+  "description": "A primary action primitive that triggers an event or command. Atlassian's button is a pressable root with optional leading or trailing icons, text content, selected state, and a loading overlay.",
+  "states": [
+    "default",
+    "hover",
+    "active",
+    "focused",
+    "selected",
+    "loading",
+    "disabled"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "default",
+      "values": [
+        "default",
+        "primary",
+        "danger",
+        "warning",
+        "discovery",
+        "subtle"
+      ]
+    },
+    "spacing": {
+      "default": "default",
+      "values": [
+        "default",
+        "compact"
+      ]
+    },
+    "leadingIcon": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "trailingIcon": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "width": {
+      "default": "hug",
+      "values": [
+        "hug",
+        "fill"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "leading-icon",
+      "type": "icon",
+      "required": false,
+      "position": "left",
+      "description": "Optional icon rendered before the label."
+    },
+    {
+      "name": "label",
+      "type": "text",
+      "required": true,
+      "position": "center",
+      "description": "Primary visible button content."
+    },
+    {
+      "name": "trailing-icon",
+      "type": "icon",
+      "required": false,
+      "position": "right",
+      "description": "Optional icon rendered after the label."
+    },
+    {
+      "name": "loading-overlay",
+      "type": "spinner-overlay",
+      "required": false,
+      "position": "center",
+      "description": "Spinner overlay shown while the button is loading."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "button",
+      "role": "button",
+      "description": "Interactive pressable root that carries appearance, spacing, selection, disabled, and loading behavior.",
+      "children": {
+        "leadingIcon": {
+          "element": "span",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional leading icon content wrapper."
+        },
+        "label": {
+          "element": "span",
+          "role": "text",
+          "description": "Text content wrapper for the main button label."
+        },
+        "trailingIcon": {
+          "element": "span",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional trailing icon content wrapper."
+        },
+        "loadingOverlay": {
+          "element": "span",
+          "role": "presentation",
+          "required": false,
+          "description": "Absolute overlay container that renders a spinner while the button is loading."
+        },
+        "loadingAnnouncement": {
+          "element": "span",
+          "role": "status",
+          "required": false,
+          "description": "Visually hidden loading announcement used when the loading state needs accessible text."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 1 Link anatomy aligned to Atlassian Design System link structure.",
+    "tier": "tier-1",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Link",
+  "componentKey": "link",
+  "componentId": "tier1-link",
+  "surfaceRole": "none",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/link",
+      "https://unpkg.com/@atlaskit/link@3.3.3/dist/types/components/link/index.d.ts",
+      "https://unpkg.com/@atlaskit/link@3.3.3/dist/esm/components/link/index.js"
+    ]
+  },
+  "description": "An inline navigation primitive that takes people to a new location in the app or another website. Atlassian's link is a text-first anchor with appearance variants and an optional external-link indicator for new-window targets.",
+  "states": [
+    "default",
+    "hover",
+    "active",
+    "focused",
+    "visited",
+    "disabled"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "default",
+      "values": [
+        "default",
+        "subtle",
+        "inverse"
+      ]
+    },
+    "target": {
+      "default": "same-window",
+      "values": [
+        "same-window",
+        "new-window"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "label",
+      "type": "text",
+      "required": true,
+      "position": "inline",
+      "description": "Primary visible inline link content."
+    },
+    {
+      "name": "external-icon",
+      "type": "icon",
+      "required": false,
+      "position": "right",
+      "description": "Optional trailing external-link indicator shown for new-window targets."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "a",
+      "role": "link",
+      "description": "Interactive anchor root that carries href, appearance, target behavior, and visited styling rules.",
+      "children": {
+        "label": {
+          "element": "span-or-inline-text",
+          "role": "text",
+          "description": "Inline text content representing the navigational label."
+        },
+        "externalIcon": {
+          "element": "span",
+          "role": "presentation",
+          "required": false,
+          "description": "Trailing wrapper that renders the external-link glyph when the target opens a new window."
+        }
+      }
+    }
+  }
+}

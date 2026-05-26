@@ -1,0 +1,180 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 5 Menu anatomy aligned to the Atlassian Design System menu and dropdown menu primitives.",
+    "tier": "tier-5",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Menu",
+  "componentKey": "menu",
+  "componentId": "tier5-menu",
+  "surfaceRole": "overlay",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Menu",
+    "references": [
+      "https://atlassian.design/components/menu/",
+      "https://atlassian.design/components/dropdown-menu/",
+      "https://unpkg.com/@atlaskit/menu@8.4.18/report.api.md",
+      "https://unpkg.com/@atlaskit/dropdown-menu@16.8.0/report.api.md"
+    ],
+    "note": "Atlassian exposes both inline Menu primitives and a Dropdown menu wrapper. This anatomy captures the shared item, section, heading, and popup trigger structure across both surfaces."
+  },
+  "description": "A structured list of options used for navigation or actions. Atlassian Menu combines grouped sections, headings, button or link items, optional descriptions and icons, and can be rendered inline or inside a dropdown trigger surface.",
+  "states": [
+    "default",
+    "hovered-item",
+    "focused-item",
+    "loading",
+    "disabled-item"
+  ],
+  "variants": {
+    "presentation": {
+      "default": "inline",
+      "values": [
+        "inline",
+        "dropdown"
+      ]
+    },
+    "spacing": {
+      "default": "cozy",
+      "values": [
+        "compact",
+        "cozy"
+      ]
+    },
+    "sectioning": {
+      "default": "sectioned",
+      "values": [
+        "flat",
+        "sectioned"
+      ]
+    },
+    "itemKind": {
+      "default": "button",
+      "values": [
+        "button",
+        "link",
+        "custom",
+        "checkbox",
+        "radio"
+      ]
+    },
+    "selectionStyle": {
+      "default": "none",
+      "values": [
+        "none",
+        "single",
+        "multiple"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "trigger",
+      "type": "interactive-anchor",
+      "required": false,
+      "position": "anchor",
+      "description": "Optional trigger used when the menu is presented as a dropdown."
+    },
+    {
+      "name": "section",
+      "type": "grouped-menu-section",
+      "required": true,
+      "position": "stacked",
+      "description": "Container for headings, separators, and menu items."
+    },
+    {
+      "name": "item",
+      "type": "action-row",
+      "required": true,
+      "position": "inside-section",
+      "description": "Interactive menu row used for button, link, checkbox, radio, or custom actions."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div-or-fragment",
+      "role": "presentation",
+      "description": "Menu coordinator that can render inline or pair a trigger with a popup menu surface.",
+      "children": {
+        "trigger": {
+          "element": "button-or-custom-trigger",
+          "role": "button",
+          "required": false,
+          "description": "Optional trigger element used when the menu is rendered inside DropdownMenu."
+        },
+        "surface": {
+          "element": "div",
+          "role": "menu-or-list",
+          "description": "Menu surface containing grouped items, headings, and optional loading skeletons.",
+          "children": {
+            "section": {
+              "element": "section-or-div",
+              "role": "group",
+              "description": "Optional titled or untitled grouping of related menu items.",
+              "children": {
+                "heading": {
+                  "element": "div-or-h3",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Optional section heading shown above a related item cluster."
+                },
+                "separator": {
+                  "element": "hr-or-div",
+                  "role": "separator",
+                  "required": false,
+                  "description": "Optional dividing rule between grouped menu sections."
+                },
+                "item": {
+                  "element": "button-or-a-or-div",
+                  "role": "menuitem-or-menuitemcheckbox-or-menuitemradio",
+                  "description": "Interactive row representing a single menu option.",
+                  "children": {
+                    "iconBefore": {
+                      "element": "span-or-icon",
+                      "role": "presentation",
+                      "required": false,
+                      "description": "Optional leading icon, avatar, or other visual before the main label."
+                    },
+                    "content": {
+                      "element": "div",
+                      "role": "presentation",
+                      "description": "Primary item content block containing title and optional description.",
+                      "children": {
+                        "label": {
+                          "element": "span",
+                          "role": "text",
+                          "description": "Visible item label."
+                        },
+                        "description": {
+                          "element": "span-or-div",
+                          "role": "note",
+                          "required": false,
+                          "description": "Optional supporting description rendered below or beside the label."
+                        }
+                      }
+                    },
+                    "iconAfter": {
+                      "element": "span-or-icon",
+                      "role": "presentation",
+                      "required": false,
+                      "description": "Optional trailing icon, shortcut, or meta indicator."
+                    }
+                  }
+                }
+              }
+            },
+            "skeletonItem": {
+              "element": "div",
+              "role": "presentation",
+              "required": false,
+              "description": "Optional loading placeholder row used while menu content is fetching."
+            }
+          }
+        }
+      }
+    }
+  }
+}

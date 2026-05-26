@@ -1,0 +1,238 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 6 Navbar anatomy for web and marketing site top-level navigation.",
+    "tier": "tier-6",
+    "source": "Primer Brand + GOV.UK Design System"
+  },
+  "componentName": "Navbar",
+  "componentKey": "navbar",
+  "componentId": "tier6-navbar",
+  "surfaceRole": "persistent",
+  "sourceOfTruth": {
+    "designSystem": "Primer Brand + GOV.UK Design System",
+    "matchType": "mapped",
+    "sourceComponent": "SubdomainNavBar + Header",
+    "references": [
+      "https://primer.style/brand/components/SubdomainNavBar/",
+      "https://primer.style/brand/",
+      "https://design-system.service.gov.uk/components/header/"
+    ],
+    "note": "Schwarzgewalt Navbar is a web-first top-level site navigation shell. Primer Brand provides the main structural reference for marketing navigation, while GOV.UK informs semantic and accessibility expectations for header and navigation landmarks."
+  },
+  "description": "A global website navigation shell used on landing pages, marketing pages, portfolio surfaces, and top-level content destinations. It exposes brand identity, primary navigation links, optional utility links, and one or more call-to-action surfaces, with a mobile menu pattern for narrow viewports.",
+  "states": [
+    "default",
+    "hovered-link",
+    "focused-link",
+    "scrolled",
+    "menu-open"
+  ],
+  "variants": {
+    "type": {
+      "default": "transparent",
+      "values": [
+        "transparent",
+        "solid"
+      ]
+    },
+    "layout": {
+      "default": "desktop",
+      "values": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    "contentModel": {
+      "default": "nav-action",
+      "values": [
+        "nav-only",
+        "nav-action",
+        "nav-actions"
+      ]
+    },
+    "actionMode": {
+      "default": "primary",
+      "values": [
+        "none",
+        "primary",
+        "primary-secondary"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "brand",
+      "type": "logo-or-wordmark",
+      "required": true,
+      "position": "start",
+      "description": "Primary brand identity linking to the site or home destination."
+    },
+    {
+      "name": "primary-nav",
+      "type": "link-group",
+      "required": true,
+      "position": "middle",
+      "description": "Top-level website navigation links."
+    },
+    {
+      "name": "utility-nav",
+      "type": "link-group-or-inline-meta",
+      "required": false,
+      "position": "end",
+      "description": "Optional secondary links such as docs, language, contact, or account entry points."
+    },
+    {
+      "name": "primary-action",
+      "type": "button",
+      "required": false,
+      "position": "end",
+      "description": "Primary call to action such as start, contact, book, or view work."
+    },
+    {
+      "name": "secondary-action",
+      "type": "button-or-link",
+      "required": false,
+      "position": "end",
+      "description": "Optional secondary action paired with the primary action."
+    },
+    {
+      "name": "mobile-menu-trigger",
+      "type": "icon-button",
+      "required": true,
+      "position": "end-mobile",
+      "description": "Hamburger or menu trigger shown on narrow viewports."
+    },
+    {
+      "name": "mobile-menu-surface",
+      "type": "drawer-or-dropdown-surface",
+      "required": false,
+      "position": "overlay",
+      "description": "Expanded mobile navigation surface containing links and actions."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "header",
+      "role": "banner",
+      "description": "Global website header container. It owns the top-level navigation landmark and persistent brand presence across pages.",
+      "children": {
+        "navigation": {
+          "element": "nav",
+          "role": "navigation",
+          "description": "Top-level site navigation landmark that groups brand, links, and actions.",
+          "children": {
+            "brandRegion": {
+              "element": "div",
+              "role": "presentation",
+              "description": "Inline-start region containing the primary brand surface.",
+              "children": {
+                "brand": {
+                  "element": "a-or-div",
+                  "role": "link-or-img",
+                  "description": "Logo, wordmark, or combined identity lockup linking to the root destination."
+                }
+              }
+            },
+            "primaryNavRegion": {
+              "element": "div",
+              "role": "presentation",
+              "description": "Desktop navigation region for top-level destination links.",
+              "children": {
+                "primaryNavList": {
+                  "element": "ul",
+                  "role": "list",
+                  "description": "Ordered group of first-level navigation items.",
+                  "children": {
+                    "navItem": {
+                      "element": "li",
+                      "role": "listitem",
+                      "description": "Single top-level navigation item.",
+                      "children": {
+                        "navLink": {
+                          "element": "a-or-button",
+                          "role": "link-or-button",
+                          "description": "Navigation label. Button usage is reserved for items that reveal sub-navigation."
+                        },
+                        "activeIndicator": {
+                          "element": "span",
+                          "role": "presentation",
+                          "required": false,
+                          "description": "Optional visual indicator for the current section or active state."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "actionRegion": {
+              "element": "div",
+              "role": "presentation",
+              "required": false,
+              "description": "Inline-end cluster for utility links and call-to-action surfaces.",
+              "children": {
+                "utilityNav": {
+                  "element": "ul-or-div",
+                  "role": "list",
+                  "required": false,
+                  "description": "Optional secondary navigation links or utility text surfaces.",
+                  "children": {
+                    "utilityItem": {
+                      "element": "li-or-div",
+                      "role": "listitem",
+                      "description": "Single utility link or lightweight meta action."
+                    }
+                  }
+                },
+                "secondaryAction": {
+                  "element": "a-or-button",
+                  "role": "link-or-button",
+                  "required": false,
+                  "description": "Optional secondary action adjacent to the primary CTA."
+                },
+                "primaryAction": {
+                  "element": "button-or-a",
+                  "role": "button-or-link",
+                  "required": false,
+                  "description": "Primary conversion action with the strongest emphasis in the navbar."
+                }
+              }
+            },
+            "mobileMenuTrigger": {
+              "element": "button",
+              "role": "button",
+              "required": false,
+              "description": "Responsive menu trigger that replaces desktop nav and action clusters on narrow viewports."
+            }
+          }
+        },
+        "mobileMenuSurface": {
+          "element": "div-or-dialog",
+          "role": "dialog-or-navigation",
+          "required": false,
+          "description": "Expanded mobile navigation surface revealed by the menu trigger. It contains stacked navigation links and actions.",
+          "children": {
+            "mobileNavList": {
+              "element": "ul",
+              "role": "list",
+              "description": "Stacked list of top-level navigation links for narrow viewports."
+            },
+            "mobileUtilityNav": {
+              "element": "ul-or-div",
+              "role": "list",
+              "required": false,
+              "description": "Optional mobile-only secondary navigation and utility links."
+            },
+            "mobileActions": {
+              "element": "div",
+              "role": "group",
+              "required": false,
+              "description": "Stacked call-to-action surfaces shown inside the mobile menu."
+            }
+          }
+        }
+      }
+    }
+  }
+}

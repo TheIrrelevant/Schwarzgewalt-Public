@@ -1,0 +1,38 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Neumorphism recipe for none surfaceRole. No effect applied.",
+    "treatment": "neumorphism",
+    "surfaceRole": "none"
+  },
+  "schemaVersion": 2,
+  "surfaceRole": "none",
+  "appliesTo": ["divider", "progress_bar", "skeleton", "spinner", "link", "breadcrumb"],
+  "effectStack": "none",
+  "targetNode": "root",
+  "tokenPrefix": "neumorphism",
+  "baseState": {
+    "action": "skip",
+    "reason": "No surface to extrude. Identical to flat."
+  },
+  "stateOverrides": {},
+  "fillPolicy": null,
+  "contentPolicy": null,
+  "componentOverrides": {
+    "link": {
+      "inverseException": {
+        "hasRootFill": true,
+        "resolution": "reclassify-or-exception"
+      }
+    },
+    "breadcrumb": {
+      "separatorVisibility": "ensure-sufficient-contrast",
+      "collapseIndicator": "distinguish-from-separator"
+    },
+    "spinner": {
+      "semanticModel": "instance-driven"
+    }
+  },
+  "unsupportedStates": [],
+  "notes": "These components have no treated surface. Treatment builder skips them entirely. Link inverse variant has a root fill that conflicts with no-surface rule — requires either an exception or reclassification. Breadcrumb separators need sufficient contrast on dark surfaces."
+}

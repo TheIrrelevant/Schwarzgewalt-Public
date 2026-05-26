@@ -1,0 +1,237 @@
+{
+  "_metadata": {
+    "type": "component-anatomy-index",
+    "description": "Index of registered component anatomy entries available to the wizard.",
+    "lastUpdated": "2026-03-28",
+    "scope": "tiered-component-library"
+  },
+  "tiers": [
+    {
+      "id": "tier-0",
+      "label": "Tier-0 Components",
+      "components": [
+        {
+          "key": "avatar",
+          "name": "Avatar",
+          "category": "data_display"
+        },
+        {
+          "key": "badge",
+          "name": "Badge",
+          "category": "data_display"
+        },
+        {
+          "key": "divider",
+          "name": "Divider",
+          "category": "layout"
+        },
+        {
+          "key": "progress_bar",
+          "name": "ProgressBar",
+          "category": "feedback"
+        },
+        {
+          "key": "skeleton",
+          "name": "Skeleton",
+          "category": "feedback"
+        },
+        {
+          "key": "spinner",
+          "name": "Spinner",
+          "category": "feedback"
+        },
+        {
+          "key": "tag",
+          "name": "Tag",
+          "category": "data_display"
+        }
+      ]
+    },
+    {
+      "id": "tier-1",
+      "label": "Tier-1 Components",
+      "components": [
+        {
+          "key": "button",
+          "name": "Button",
+          "category": "buttons"
+        },
+        {
+          "key": "icon_button",
+          "name": "IconButton",
+          "category": "buttons"
+        },
+        {
+          "key": "link",
+          "name": "Link",
+          "category": "navigation"
+        },
+        {
+          "key": "switch",
+          "name": "Switch",
+          "category": "buttons"
+        },
+        {
+          "key": "toggle_button",
+          "name": "ToggleButton",
+          "category": "buttons"
+        }
+      ]
+    },
+    {
+      "id": "tier-2",
+      "label": "Tier-2 Components",
+      "components": [
+        {
+          "key": "checkbox",
+          "name": "Checkbox",
+          "category": "inputs"
+        },
+        {
+          "key": "radio_group",
+          "name": "RadioGroup",
+          "category": "inputs"
+        }
+      ]
+    },
+    {
+      "id": "tier-3",
+      "label": "Tier-3 Components",
+      "components": [
+        {
+          "key": "text_input",
+          "name": "TextInput",
+          "category": "inputs"
+        },
+        {
+          "key": "password_input",
+          "name": "PasswordInput",
+          "category": "inputs"
+        },
+        {
+          "key": "text_area",
+          "name": "TextArea",
+          "category": "inputs"
+        },
+{
+          "key": "range",
+          "name": "Range",
+          "category": "inputs"
+        }
+      ]
+    },
+    {
+      "id": "tier-4",
+      "label": "Tier-4 Components",
+      "components": [
+        {
+          "key": "pagination",
+          "name": "Pagination",
+          "category": "navigation"
+        },
+        {
+          "key": "alert",
+          "name": "Alert",
+          "category": "feedback"
+        },
+        {
+          "key": "flag",
+          "name": "Flag",
+          "category": "feedback"
+        },
+        {
+          "key": "empty_state",
+          "name": "EmptyState",
+          "category": "feedback"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "Breadcrumb",
+          "category": "navigation"
+        },
+        {
+          "key": "tabs",
+          "name": "Tabs",
+          "category": "navigation"
+        },
+        {
+          "key": "stepper",
+          "name": "Stepper",
+          "category": "navigation"
+        },
+        {
+          "key": "scroll_indicator",
+          "name": "ScrollIndicator",
+          "category": "navigation"
+        },
+        {
+          "key": "avatar_group",
+          "name": "AvatarGroup",
+          "category": "data_display"
+        },
+        {
+          "key": "card",
+          "name": "Card",
+          "category": "data_display"
+        },
+        {
+          "key": "inline_message",
+          "name": "InlineMessage",
+          "category": "feedback"
+        },
+        {
+          "key": "tooltip",
+          "name": "Tooltip",
+          "category": "overlay"
+        },
+        {
+          "key": "popover",
+          "name": "Popover",
+          "category": "overlay"
+        }
+      ]
+    },
+    {
+      "id": "tier-5",
+      "label": "Tier-5 Components",
+      "components": [
+        {
+          "key": "dialog",
+          "name": "Dialog",
+          "category": "overlay"
+        },
+        {
+          "key": "select",
+          "name": "Select",
+          "category": "inputs"
+        },
+        {
+          "key": "menu",
+          "name": "Menu",
+          "category": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "tier-6",
+      "label": "Tier-6 Shells",
+      "components": [
+        {
+          "key": "sidebar",
+          "name": "Sidebar",
+          "category": "navigation"
+        },
+        {
+          "key": "appbar",
+          "name": "Appbar",
+          "category": "navigation"
+        },
+        {
+          "key": "navbar",
+          "name": "Navbar",
+          "category": "navigation"
+        }
+      ]
+    }
+  ]
+}

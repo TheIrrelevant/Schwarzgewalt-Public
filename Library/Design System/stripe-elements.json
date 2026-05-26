@@ -1,0 +1,2922 @@
+{
+    "_metadata": {
+        "type": "design-system-profile",
+        "description": "Design system profile for Stripe Elements / Stripe UI"
+    },
+    "systemId": "stripe-elements",
+    "name": "Stripe Elements / Stripe UI",
+    "description": "Payment-focused components",
+    "systemRoleDescription": "You are a Senior Design Systems Architect, deeply familiar with Stripe's interface design, its focus on trust and conversion, and its meticulous attention to typographic and color detail",
+    "design": [
+        "Mid-Century Modern",
+        "Flat 2.0 (Semi-Flat)",
+        "Typography-Driven"
+    ],
+    "keyCharacteristics": [
+        "payment-focused components (card input, payment forms)",
+        "clean, high-contrast typography",
+        "micro-interactions and subtle animations",
+        "prebuilt checkout flows",
+        "minimalist, trust-building aesthetic",
+        "functional precision"
+    ],
+    "frameworkFocus": "financial trust and conversion optimization through meticulous UI detail",
+    "components": {
+        "button": {
+            "base": {
+                "border_radius": "{tokens.radius.md}",
+                "font_weight": "{tokens.typography.weight.medium}",
+                "elevation": "{tokens.elevation.level_1}"
+            },
+            "variants": {
+                "primary": {
+                    "background_color": "{tokens.colors.primary.base}",
+                    "text_color": "{tokens.colors.primary.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.primary.hover}",
+                    "background_color_active": "{tokens.colors.primary.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "secondary": {
+                    "background_color": "{tokens.colors.secondary.base}",
+                    "text_color": "{tokens.colors.secondary.on_base}",
+                    "border_color": "{tokens.colors.border.subtle}",
+                    "background_color_hover": "{tokens.colors.secondary.hover}",
+                    "background_color_active": "{tokens.colors.secondary.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "outline": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.primary.base}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "danger": {
+                    "background_color": "{tokens.colors.danger.base}",
+                    "text_color": "{tokens.colors.danger.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.danger.hover}",
+                    "background_color_active": "{tokens.colors.danger.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.success.base}",
+                    "text_color": "{tokens.colors.success.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.success.hover}",
+                    "background_color_active": "{tokens.colors.success.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "warning": {
+                    "background_color": "{tokens.colors.warning.base}",
+                    "text_color": "{tokens.colors.warning.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.warning.hover}",
+                    "background_color_active": "{tokens.colors.warning.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "info": {
+                    "background_color": "{tokens.colors.info.base}",
+                    "text_color": "{tokens.colors.info.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.info.hover}",
+                    "background_color_active": "{tokens.colors.info.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "ghost": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.primary.base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.primary.surface}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "background_color_disabled": "transparent",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "link": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.primary.base}",
+                    "border_color": "transparent",
+                    "text_decoration_hover": "underline",
+                    "background_color_active": "transparent",
+                    "background_color_disabled": "transparent",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "toggle_button": {
+            "base": {
+                "border_radius": "{tokens.radius.md}",
+                "font_weight": "{tokens.typography.weight.medium}",
+                "elevation": "{tokens.elevation.level_1}"
+            },
+            "variants": {
+                "primary": {
+                    "background_color": "{tokens.colors.primary.base}",
+                    "text_color": "{tokens.colors.primary.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.primary.hover}",
+                    "background_color_active": "{tokens.colors.primary.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "secondary": {
+                    "background_color": "{tokens.colors.secondary.base}",
+                    "text_color": "{tokens.colors.secondary.on_base}",
+                    "border_color": "{tokens.colors.border.subtle}",
+                    "background_color_hover": "{tokens.colors.secondary.hover}",
+                    "background_color_active": "{tokens.colors.secondary.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "outline": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.primary.base}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "danger": {
+                    "background_color": "{tokens.colors.danger.base}",
+                    "text_color": "{tokens.colors.danger.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.danger.hover}",
+                    "background_color_active": "{tokens.colors.danger.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.success.base}",
+                    "text_color": "{tokens.colors.success.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.success.hover}",
+                    "background_color_active": "{tokens.colors.success.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "warning": {
+                    "background_color": "{tokens.colors.warning.base}",
+                    "text_color": "{tokens.colors.warning.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.warning.hover}",
+                    "background_color_active": "{tokens.colors.warning.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "info": {
+                    "background_color": "{tokens.colors.info.base}",
+                    "text_color": "{tokens.colors.info.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.info.hover}",
+                    "background_color_active": "{tokens.colors.info.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "ghost": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.primary.base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.primary.surface}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "background_color_disabled": "transparent",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "link": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.primary.base}",
+                    "border_color": "transparent",
+                    "text_decoration_hover": "underline",
+                    "background_color_active": "transparent",
+                    "background_color_disabled": "transparent",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "split_button": {
+            "base": {
+                "border_radius": "{tokens.radius.md}",
+                "font_weight": "{tokens.typography.weight.medium}",
+                "elevation": "{tokens.elevation.level_1}"
+            },
+            "variants": {
+                "primary": {
+                    "background_color": "{tokens.colors.primary.base}",
+                    "text_color": "{tokens.colors.primary.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.primary.hover}",
+                    "background_color_active": "{tokens.colors.primary.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "secondary": {
+                    "background_color": "{tokens.colors.secondary.base}",
+                    "text_color": "{tokens.colors.secondary.on_base}",
+                    "border_color": "{tokens.colors.border.subtle}",
+                    "background_color_hover": "{tokens.colors.secondary.hover}",
+                    "background_color_active": "{tokens.colors.secondary.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "outline": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.primary.base}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "danger": {
+                    "background_color": "{tokens.colors.danger.base}",
+                    "text_color": "{tokens.colors.danger.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.danger.hover}",
+                    "background_color_active": "{tokens.colors.danger.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.success.base}",
+                    "text_color": "{tokens.colors.success.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.success.hover}",
+                    "background_color_active": "{tokens.colors.success.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "warning": {
+                    "background_color": "{tokens.colors.warning.base}",
+                    "text_color": "{tokens.colors.warning.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.warning.hover}",
+                    "background_color_active": "{tokens.colors.warning.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "info": {
+                    "background_color": "{tokens.colors.info.base}",
+                    "text_color": "{tokens.colors.info.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.info.hover}",
+                    "background_color_active": "{tokens.colors.info.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "ghost": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.primary.base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.primary.surface}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "background_color_disabled": "transparent",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "link": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.primary.base}",
+                    "border_color": "transparent",
+                    "text_decoration_hover": "underline",
+                    "background_color_active": "transparent",
+                    "background_color_disabled": "transparent",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "text_input": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "text_area": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "checkbox": {
+            "base": {
+                "border_radius": "{tokens.radius.sm}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "background_color_active": "{tokens.colors.primary.base}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "background_color_selected": "{tokens.colors.primary.base}",
+                    "border_color_selected": "{tokens.colors.primary.base}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "radio_group": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "background_color_active": "{tokens.colors.primary.base}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "background_color_selected": "{tokens.colors.primary.base}",
+                    "border_color_selected": "{tokens.colors.primary.base}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "select": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "combobox": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "date_picker": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "file_upload": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "slider": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "background_color_active": "{tokens.colors.primary.base}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "background_color_selected": "{tokens.colors.primary.base}",
+                    "border_color_selected": "{tokens.colors.primary.base}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "switch": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "background_color_active": "{tokens.colors.primary.base}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "background_color_selected": "{tokens.colors.primary.base}",
+                    "border_color_selected": "{tokens.colors.primary.base}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "tabs": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "breadcrumb": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "accordion": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "pagination": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "stepper": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "menu": {
+            "base": {
+                "border_radius": "{tokens.radius.lg}",
+                "background_color": "{tokens.colors.surface.default}"
+            },
+            "variants": {
+                "elevated": {
+                    "elevation": "{tokens.elevation.level_2}",
+                    "border_color": "transparent"
+                },
+                "outline": {
+                    "elevation": "{tokens.elevation.none}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "filled": {
+                    "elevation": "{tokens.elevation.none}",
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "drawer": {
+            "base": {
+                "border_radius": "{tokens.radius.lg}",
+                "background_color": "{tokens.colors.surface.default}"
+            },
+            "variants": {
+                "elevated": {
+                    "elevation": "{tokens.elevation.level_2}",
+                    "border_color": "transparent"
+                },
+                "outline": {
+                    "elevation": "{tokens.elevation.none}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "filled": {
+                    "elevation": "{tokens.elevation.none}",
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "dialog": {
+            "base": {
+                "border_radius": "{tokens.radius.lg}",
+                "background_color": "{tokens.colors.surface.default}"
+            },
+            "variants": {
+                "elevated": {
+                    "elevation": "{tokens.elevation.level_2}",
+                    "border_color": "transparent"
+                },
+                "outline": {
+                    "elevation": "{tokens.elevation.none}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "filled": {
+                    "elevation": "{tokens.elevation.none}",
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "popover": {
+            "base": {
+                "border_radius": "{tokens.radius.lg}",
+                "background_color": "{tokens.colors.surface.default}"
+            },
+            "variants": {
+                "elevated": {
+                    "elevation": "{tokens.elevation.level_2}",
+                    "border_color": "transparent"
+                },
+                "outline": {
+                    "elevation": "{tokens.elevation.none}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "filled": {
+                    "elevation": "{tokens.elevation.none}",
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "tooltip": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "toast": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "subtle": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "solid": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.strong}"
+                },
+                "success_subtle": {
+                    "background_color": "{tokens.colors.success.surface}",
+                    "text_color": "{tokens.colors.success.base}",
+                    "border_color": "{tokens.colors.success.base}"
+                },
+                "success_solid": {
+                    "background_color": "{tokens.colors.success.base}",
+                    "text_color": "{tokens.colors.success.on_base}",
+                    "border_color": "transparent"
+                },
+                "danger_subtle": {
+                    "background_color": "{tokens.colors.danger.surface}",
+                    "text_color": "{tokens.colors.danger.base}",
+                    "border_color": "{tokens.colors.danger.base}"
+                },
+                "danger_solid": {
+                    "background_color": "{tokens.colors.danger.base}",
+                    "text_color": "{tokens.colors.danger.on_base}",
+                    "border_color": "transparent"
+                },
+                "warning_subtle": {
+                    "background_color": "{tokens.colors.warning.surface}",
+                    "text_color": "{tokens.colors.warning.base}",
+                    "border_color": "{tokens.colors.warning.base}"
+                },
+                "warning_solid": {
+                    "background_color": "{tokens.colors.warning.base}",
+                    "text_color": "{tokens.colors.warning.on_base}",
+                    "border_color": "transparent"
+                },
+                "info_subtle": {
+                    "background_color": "{tokens.colors.info.surface}",
+                    "text_color": "{tokens.colors.info.base}",
+                    "border_color": "{tokens.colors.info.base}"
+                },
+                "info_solid": {
+                    "background_color": "{tokens.colors.info.base}",
+                    "text_color": "{tokens.colors.info.on_base}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "alert": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "subtle": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "solid": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.strong}"
+                },
+                "success_subtle": {
+                    "background_color": "{tokens.colors.success.surface}",
+                    "text_color": "{tokens.colors.success.base}",
+                    "border_color": "{tokens.colors.success.base}"
+                },
+                "success_solid": {
+                    "background_color": "{tokens.colors.success.base}",
+                    "text_color": "{tokens.colors.success.on_base}",
+                    "border_color": "transparent"
+                },
+                "danger_subtle": {
+                    "background_color": "{tokens.colors.danger.surface}",
+                    "text_color": "{tokens.colors.danger.base}",
+                    "border_color": "{tokens.colors.danger.base}"
+                },
+                "danger_solid": {
+                    "background_color": "{tokens.colors.danger.base}",
+                    "text_color": "{tokens.colors.danger.on_base}",
+                    "border_color": "transparent"
+                },
+                "warning_subtle": {
+                    "background_color": "{tokens.colors.warning.surface}",
+                    "text_color": "{tokens.colors.warning.base}",
+                    "border_color": "{tokens.colors.warning.base}"
+                },
+                "warning_solid": {
+                    "background_color": "{tokens.colors.warning.base}",
+                    "text_color": "{tokens.colors.warning.on_base}",
+                    "border_color": "transparent"
+                },
+                "info_subtle": {
+                    "background_color": "{tokens.colors.info.surface}",
+                    "text_color": "{tokens.colors.info.base}",
+                    "border_color": "{tokens.colors.info.base}"
+                },
+                "info_solid": {
+                    "background_color": "{tokens.colors.info.base}",
+                    "text_color": "{tokens.colors.info.on_base}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "progress_bar": {
+            "base": {
+                "border_radius": "{tokens.radius.full}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.primary.base}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.success.base}"
+                },
+                "error": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.danger.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "skeleton": {
+            "base": {
+                "border_radius": "{tokens.radius.full}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.primary.base}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.success.base}"
+                },
+                "error": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.danger.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "spinner": {
+            "base": {
+                "border_radius": "{tokens.radius.full}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.primary.base}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.success.base}"
+                },
+                "error": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.danger.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "avatar": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "badge": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "subtle": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "solid": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.strong}"
+                },
+                "success_subtle": {
+                    "background_color": "{tokens.colors.success.surface}",
+                    "text_color": "{tokens.colors.success.base}",
+                    "border_color": "{tokens.colors.success.base}"
+                },
+                "success_solid": {
+                    "background_color": "{tokens.colors.success.base}",
+                    "text_color": "{tokens.colors.success.on_base}",
+                    "border_color": "transparent"
+                },
+                "danger_subtle": {
+                    "background_color": "{tokens.colors.danger.surface}",
+                    "text_color": "{tokens.colors.danger.base}",
+                    "border_color": "{tokens.colors.danger.base}"
+                },
+                "danger_solid": {
+                    "background_color": "{tokens.colors.danger.base}",
+                    "text_color": "{tokens.colors.danger.on_base}",
+                    "border_color": "transparent"
+                },
+                "warning_subtle": {
+                    "background_color": "{tokens.colors.warning.surface}",
+                    "text_color": "{tokens.colors.warning.base}",
+                    "border_color": "{tokens.colors.warning.base}"
+                },
+                "warning_solid": {
+                    "background_color": "{tokens.colors.warning.base}",
+                    "text_color": "{tokens.colors.warning.on_base}",
+                    "border_color": "transparent"
+                },
+                "info_subtle": {
+                    "background_color": "{tokens.colors.info.surface}",
+                    "text_color": "{tokens.colors.info.base}",
+                    "border_color": "{tokens.colors.info.base}"
+                },
+                "info_solid": {
+                    "background_color": "{tokens.colors.info.base}",
+                    "text_color": "{tokens.colors.info.on_base}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "card": {
+            "base": {
+                "border_radius": "{tokens.radius.lg}",
+                "background_color": "{tokens.colors.surface.default}"
+            },
+            "variants": {
+                "elevated": {
+                    "elevation": "{tokens.elevation.level_2}",
+                    "border_color": "transparent"
+                },
+                "outline": {
+                    "elevation": "{tokens.elevation.none}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "filled": {
+                    "elevation": "{tokens.elevation.none}",
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "tag": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "subtle": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "solid": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.strong}"
+                },
+                "success_subtle": {
+                    "background_color": "{tokens.colors.success.surface}",
+                    "text_color": "{tokens.colors.success.base}",
+                    "border_color": "{tokens.colors.success.base}"
+                },
+                "success_solid": {
+                    "background_color": "{tokens.colors.success.base}",
+                    "text_color": "{tokens.colors.success.on_base}",
+                    "border_color": "transparent"
+                },
+                "danger_subtle": {
+                    "background_color": "{tokens.colors.danger.surface}",
+                    "text_color": "{tokens.colors.danger.base}",
+                    "border_color": "{tokens.colors.danger.base}"
+                },
+                "danger_solid": {
+                    "background_color": "{tokens.colors.danger.base}",
+                    "text_color": "{tokens.colors.danger.on_base}",
+                    "border_color": "transparent"
+                },
+                "warning_subtle": {
+                    "background_color": "{tokens.colors.warning.surface}",
+                    "text_color": "{tokens.colors.warning.base}",
+                    "border_color": "{tokens.colors.warning.base}"
+                },
+                "warning_solid": {
+                    "background_color": "{tokens.colors.warning.base}",
+                    "text_color": "{tokens.colors.warning.on_base}",
+                    "border_color": "transparent"
+                },
+                "info_subtle": {
+                    "background_color": "{tokens.colors.info.surface}",
+                    "text_color": "{tokens.colors.info.base}",
+                    "border_color": "{tokens.colors.info.base}"
+                },
+                "info_solid": {
+                    "background_color": "{tokens.colors.info.base}",
+                    "text_color": "{tokens.colors.info.on_base}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "divider": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "default": {
+                    "thickness": "{tokens.spacing.xxs}"
+                }
+            }
+        },
+        "table": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "number_input": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "password_input": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "pin_input": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "outline": {
+                    "background_color": "{tokens.colors.surface.default}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.default}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_color_invalid": "{tokens.colors.danger.base}",
+                    "box_shadow_invalid": "{tokens.colors.danger.focus_ring}",
+                    "border_color_focus_within": "{tokens.colors.primary.base}",
+                    "box_shadow_focus_within": "{tokens.colors.focus.ring}"
+                },
+                "filled": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                },
+                "flushed": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "transparent",
+                    "border_bottom": "{tokens.colors.border.default}",
+                    "background_color_hover": "transparent",
+                    "border_bottom_hover": "{tokens.colors.border.strong}",
+                    "background_color_active": "transparent",
+                    "border_bottom_active": "{tokens.colors.primary.base}",
+                    "background_color_disabled": "transparent",
+                    "border_bottom_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "border_bottom_invalid": "{tokens.colors.danger.base}",
+                    "border_bottom_focus_within": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "rating": {
+            "base": {
+                "border_radius": "{tokens.radius.full}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.primary.base}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.success.base}"
+                },
+                "error": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.danger.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "icon_button": {
+            "base": {
+                "border_radius": "{tokens.radius.md}",
+                "font_weight": "{tokens.typography.weight.medium}",
+                "elevation": "{tokens.elevation.level_1}"
+            },
+            "variants": {
+                "primary": {
+                    "background_color": "{tokens.colors.primary.base}",
+                    "text_color": "{tokens.colors.primary.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.primary.hover}",
+                    "background_color_active": "{tokens.colors.primary.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "secondary": {
+                    "background_color": "{tokens.colors.secondary.base}",
+                    "text_color": "{tokens.colors.secondary.on_base}",
+                    "border_color": "{tokens.colors.border.subtle}",
+                    "background_color_hover": "{tokens.colors.secondary.hover}",
+                    "background_color_active": "{tokens.colors.secondary.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "outline": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "border_color": "{tokens.colors.border.strong}",
+                    "background_color_hover": "{tokens.colors.surface.hover}",
+                    "border_color_hover": "{tokens.colors.primary.base}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "border_color_disabled": "{tokens.colors.border.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "danger": {
+                    "background_color": "{tokens.colors.danger.base}",
+                    "text_color": "{tokens.colors.danger.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.danger.hover}",
+                    "background_color_active": "{tokens.colors.danger.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.success.base}",
+                    "text_color": "{tokens.colors.success.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.success.hover}",
+                    "background_color_active": "{tokens.colors.success.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "warning": {
+                    "background_color": "{tokens.colors.warning.base}",
+                    "text_color": "{tokens.colors.warning.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.warning.hover}",
+                    "background_color_active": "{tokens.colors.warning.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "info": {
+                    "background_color": "{tokens.colors.info.base}",
+                    "text_color": "{tokens.colors.info.on_base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.info.hover}",
+                    "background_color_active": "{tokens.colors.info.active}",
+                    "background_color_disabled": "{tokens.colors.surface.disabled}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "ghost": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.primary.base}",
+                    "border_color": "transparent",
+                    "background_color_hover": "{tokens.colors.primary.surface}",
+                    "background_color_active": "{tokens.colors.surface.active}",
+                    "background_color_disabled": "transparent",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                },
+                "link": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.primary.base}",
+                    "border_color": "transparent",
+                    "text_decoration_hover": "underline",
+                    "background_color_active": "transparent",
+                    "background_color_disabled": "transparent",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "link": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "box": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "flex": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "grid": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "container": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "empty_state": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "list": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "appbar": {
+            "base": {
+                "border_radius": "{tokens.radius.lg}",
+                "background_color": "{tokens.colors.surface.default}"
+            },
+            "variants": {
+                "elevated": {
+                    "elevation": "{tokens.elevation.level_2}",
+                    "border_color": "transparent"
+                },
+                "outline": {
+                    "elevation": "{tokens.elevation.none}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "filled": {
+                    "elevation": "{tokens.elevation.none}",
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "sidebar": {
+            "base": {
+                "border_radius": "{tokens.radius.lg}",
+                "background_color": "{tokens.colors.surface.default}"
+            },
+            "variants": {
+                "elevated": {
+                    "elevation": "{tokens.elevation.level_2}",
+                    "border_color": "transparent"
+                },
+                "outline": {
+                    "elevation": "{tokens.elevation.none}",
+                    "border_color": "{tokens.colors.border.default}"
+                },
+                "filled": {
+                    "elevation": "{tokens.elevation.none}",
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "border_color": "transparent"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "carousel": {
+            "base": {
+                "border_radius": "{tokens.radius.full}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.primary.base}"
+                },
+                "success": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.success.base}"
+                },
+                "error": {
+                    "background_color": "{tokens.colors.surface.variant}",
+                    "foreground_color": "{tokens.colors.danger.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        },
+        "tree_view": {
+            "base": {
+                "border_radius": "{tokens.radius.md}"
+            },
+            "variants": {
+                "default": {
+                    "background_color": "transparent",
+                    "text_color": "{tokens.colors.text.default}",
+                    "text_color_hover": "{tokens.colors.primary.base}",
+                    "text_color_active": "{tokens.colors.primary.active}",
+                    "text_color_disabled": "{tokens.colors.text.disabled}",
+                    "border_color": "transparent",
+                    "box_shadow_focus_visible": "{tokens.colors.focus.ring}",
+                    "text_color_selected": "{tokens.colors.primary.base}",
+                    "border_bottom_selected": "{tokens.colors.primary.base}"
+                }
+            },
+            "sizes": {
+                "sm": {
+                    "padding_x": "{tokens.spacing.sm}",
+                    "padding_y": "{tokens.spacing.xs}",
+                    "font_size": "{tokens.typography.size.sm}",
+                    "icon_size": "{tokens.sizing.icon.sm}",
+                    "gap": "{tokens.spacing.xs}"
+                },
+                "md": {
+                    "padding_x": "{tokens.spacing.md}",
+                    "padding_y": "{tokens.spacing.sm}",
+                    "font_size": "{tokens.typography.size.md}",
+                    "icon_size": "{tokens.sizing.icon.md}",
+                    "gap": "{tokens.spacing.sm}"
+                },
+                "lg": {
+                    "padding_x": "{tokens.spacing.lg}",
+                    "padding_y": "{tokens.spacing.md}",
+                    "font_size": "{tokens.typography.size.lg}",
+                    "icon_size": "{tokens.sizing.icon.lg}",
+                    "gap": "{tokens.spacing.md}"
+                }
+            }
+        }
+    }
+}

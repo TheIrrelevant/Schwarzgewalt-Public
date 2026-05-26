@@ -1,0 +1,68 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Radio component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-2",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "radio-group",
+  "aliases": {
+    "radio/circle/default/fill": "color-light",
+    "radio/circle/default/border": "neutral-500",
+    "radio/circle/hover/fill": "color-light",
+    "radio/circle/hover/border": "neutral-600",
+    "radio/circle/active/fill": "primary-100",
+    "radio/circle/active/border": "primary-500",
+    "radio/circle/focused/fill": "color-light",
+    "radio/circle/focused/border": "primary-500",
+    "radio/circle/focused/focus-ring": "focus-ring-color",
+    "radio/circle/disabled/fill": "neutral-100",
+    "radio/circle/disabled/border": "neutral-300",
+    "radio/circle/invalid/fill": "color-light",
+    "radio/circle/invalid/border": "error-500",
+    "radio/circle/checked/fill": "primary-500",
+    "radio/circle/checked/border": "primary-500",
+    "radio/circle/checked/hover/fill": "primary-600",
+    "radio/circle/checked/hover/border": "primary-600",
+    "radio/circle/checked/active/fill": "primary-700",
+    "radio/circle/checked/active/border": "primary-700",
+    "radio/circle/checked/focused/fill": "primary-500",
+    "radio/circle/checked/focused/border": "primary-500",
+    "radio/circle/checked/disabled/fill": "neutral-300",
+    "radio/circle/checked/disabled/border": "neutral-300",
+    "radio/dot/fill": "transparent",
+    "radio/dot/checked/fill": "background",
+    "radio/label/text": "color-dark",
+    "radio/label/disabled/text": "neutral-400",
+    "radio/required/text": "error-500"
+  },
+  "sizes": {
+    "sm": {
+      "circleSize": 6,
+      "dotSize": 3,
+      "circleSizeToken": "space-1",
+      "dotSizeToken": "space-1",
+      "gap": 6,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "circleSize": 8,
+      "dotSize": 4,
+      "circleSizeToken": "space-2",
+      "dotSizeToken": "space-1",
+      "gap": 8,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-2"
+    },
+    "lg": {
+      "circleSize": 10,
+      "dotSize": 5,
+      "circleSizeToken": "space-2",
+      "dotSizeToken": "space-1",
+      "gap": 10,
+      "textStyle": "B2 Regular",
+      "spacingToken": "space-2"
+    }
+  }
+}

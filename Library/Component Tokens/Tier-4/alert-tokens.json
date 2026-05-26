@@ -1,0 +1,50 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Alert. LeadingIcon = Lucide icon instance (not IconButton), Content = TEXT property, Action = SLOT (Link).",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "alert",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "alert_skeleton",
+    "layout": "HORIZONTAL",
+    "spacing": "space-3",
+    "slots": [
+      "ActionSlot"
+    ]
+  },
+  "slots": {
+    "ActionSlot": {
+      "component": "link",
+      "defaultVariant": {
+        "Appearance": "default",
+        "State": "default"
+      }
+    }
+  },
+  "leadingIcon": {
+    "type": "lucide",
+    "icons": {
+      "announcement": "info",
+      "warning": "triangle-alert",
+      "error": "circle-x"
+    }
+  },
+  "aliases": {
+    "alert/announcement/fill": "primary-500",
+    "alert/announcement/text": "color-light",
+    "alert/announcement/icon": "color-light",
+    "alert/warning/fill": "warning-500",
+    "alert/warning/text": "neutral-900",
+    "alert/warning/icon": "neutral-900",
+    "alert/error/fill": "error-500",
+    "alert/error/text": "color-light",
+    "alert/error/icon": "color-light"
+  },
+  "variantAxes": ["Appearance"],
+  "appearances": ["announcement", "warning", "error"],
+  "sizes": {},
+  "shapes": {}
+}

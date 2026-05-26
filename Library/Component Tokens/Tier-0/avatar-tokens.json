@@ -1,0 +1,63 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Avatar component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "avatar",
+  "aliases": {
+    "avatar/fill": "neutral-500",
+    "avatar/text": "color-light",
+    "avatar/border": "outline",
+    "avatar/status/online": "success-500",
+    "avatar/status/busy": "error-500",
+    "avatar/status/focused": "primary-500",
+    "avatar/status/offline": "neutral-400",
+    "avatar/state/disabled/fill": "neutral-100",
+    "avatar/state/disabled/text": "neutral-400",
+    "avatar/state/focused/focus-ring": "focus-ring-color"
+  },
+  "sizes": {
+    "sm": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "avatarSize": 24,
+      "iconSize": 16,
+      "statusDotSize": 6,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "avatarSize": 32,
+      "iconSize": 20,
+      "statusDotSize": 8,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-1"
+    },
+    "lg": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "avatarSize": 48,
+      "iconSize": 28,
+      "statusDotSize": 10,
+      "textStyle": "B2 Regular",
+      "spacingToken": "space-2"
+    }
+  },
+  "shapes": {
+    "circle": {
+      "radius": 999,
+      "radiusToken": "corner-full"
+    },
+    "square": {
+      "radius": 8,
+      "radiusToken": "corner-md"
+    }
+  }
+}

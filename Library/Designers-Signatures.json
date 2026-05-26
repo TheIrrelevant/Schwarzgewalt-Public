@@ -1,0 +1,140 @@
+{
+  "_metadata": {
+    "type": "designer-signatures",
+    "description": "Collection of designer signatures from major design systems"
+  },
+  "data": [
+    {
+      "name": "Alla Kholmatova",
+      "knownFor": "Author of Design Systems, warm approach",
+      "signature_role": "Human-Centric Director",
+      "product_design_overrides": {
+        "spacing_strategy": "Generous line heights. Text blocks require 1.5x line height {tokens.typography.line_height.relaxed}.",
+        "shape_and_borders": "Organic shaping. Force {tokens.radius.lg} for all primary action surfaces and cards.",
+        "color_treatment": "Desaturate absolute black. Use {tokens.colors.text.subtle} for secondary info to reduce stark contrast.",
+        "typography_treatment": "Use soft typefaces with a focus on readability {tokens.typography.family.sans_soft}."
+      }
+    },
+    {
+      "name": "Brad Frost",
+      "knownFor": "Creator of Atomic Design",
+      "signature_role": "Structural Composer",
+      "product_design_overrides": {
+        "spacing_strategy": "Force modular scale. Margin between atoms is {tokens.spacing.sm}, margin between molecules is {tokens.spacing.lg}.",
+        "shape_and_borders": "Use explicit borders: {tokens.colors.border.default}. Radius driven by function, default to {tokens.radius.md}.",
+        "color_treatment": "Never mix {tokens.elevation.level_2} inside {tokens.elevation.level_1}. Flat hierarchy.",
+        "typography_treatment": "Structural hierarchy follows {tokens.typography.size.modular} scale."
+      }
+    },
+    {
+      "name": "Dan Mall",
+      "knownFor": "Dynamic workflow and pilot-driven design",
+      "signature_role": "Creative Pilot",
+      "product_design_overrides": {
+        "spacing_strategy": "Flexible and adaptive. Always use {tokens.spacing.auto} for responsive container flow. Allow overlapping cards using {tokens.spacing.negative_md}.",
+        "shape_and_borders": "Round edges softly with {tokens.radius.md} to encourage a playful interaction model.",
+        "color_treatment": "Highlight interactive pilot states strongly with {tokens.colors.primary.hover}.",
+        "typography_treatment": "Mix typefaces safely. Headings map to {tokens.typography.family.serif}, body maps to {tokens.typography.family.sans}."
+      }
+    },
+    {
+      "name": "Dieter Rams",
+      "knownFor": "Unobtrusive, honest industrial minimalism",
+      "signature_role": "Minimalist Director",
+      "product_design_overrides": {
+        "spacing_strategy": "Maximize negative space. All padding scales shifted +1 (e.g. use {tokens.spacing.xl} instead of {tokens.spacing.lg}).",
+        "shape_and_borders": "Remove borders on form inputs. Use only {tokens.colors.border.subtle} for bottom underline. Strip all {tokens.elevation.*} tokens.",
+        "color_treatment": "Desaturate accents. Secondary buttons must be ghost type: background {tokens.colors.surface.default} and text {tokens.colors.text.subtle}.",
+        "typography_treatment": "Depth is created via typography scale {tokens.typography.size.*} strictly. No heavy weights."
+      }
+    },
+    {
+      "name": "Jan Tschichold",
+      "knownFor": "Typographer who codified modern typography",
+      "signature_role": "Master Typographer",
+      "product_design_overrides": {
+        "spacing_strategy": "Classical text margins. Bottom margin of text blocks must be twice the side margin {tokens.spacing.golden_ratio}. Apply {tokens.spacing.xxl} around all core reading blocks.",
+        "shape_and_borders": "Subtle borders for hierarchy {tokens.colors.border.subtle} without obtrusion.",
+        "color_treatment": "High contrast dark-on-light strictly. Readability dictates {tokens.colors.text.default}.",
+        "typography_treatment": "Strict hierarchy. Step down font size using {tokens.typography.scale.modular}. Use italics {tokens.typography.style.italic} for emphasis, never bold."
+      }
+    },
+    {
+      "name": "Jina Anne",
+      "knownFor": "Pioneer of Design Tokens",
+      "signature_role": "Token Architect",
+      "product_design_overrides": {
+        "spacing_strategy": "Strict 8pt grid mathematically. All margins must be divisors or multipliers of {tokens.spacing.base_8}.",
+        "shape_and_borders": "Rely strictly on semantic token mapping for borders, default to {tokens.radius.sm}.",
+        "color_treatment": "Never use hex. Map interactive states strictly to {tokens.colors.primary.hover} and {tokens.colors.primary.active}. Enforce dark mode inversion explicitly on all {tokens.colors.surface.*} tokens.",
+        "typography_treatment": "Map sizes perfectly to the pixel grid, avoiding fractional scaling."
+      }
+    },
+    {
+      "name": "Jon Hicks",
+      "knownFor": "Icon designer, charm and playfulness",
+      "signature_role": "Detail & Charm Director",
+      "product_design_overrides": {
+        "spacing_strategy": "Comfortable padding around icons and standalone visual elements {tokens.spacing.md}.",
+        "shape_and_borders": "Icons must have a distinct background {tokens.colors.surface.variant} and border radius {tokens.radius.full}. Inputs should have soft borders {tokens.radius.md}.",
+        "color_treatment": "Inject warmth. Use {tokens.colors.primary.base} with a warmer tint for primary actions instead of cold blues. Inputs have slightly tinted backgrounds.",
+        "typography_treatment": "Readable and friendly sans-serif {tokens.typography.family.sans_friendly}."
+      }
+    },
+    {
+      "name": "Josef Muller-Brockmann",
+      "knownFor": "Pioneer of objective, functional Swiss design",
+      "signature_role": "Swiss Grid Purist",
+      "product_design_overrides": {
+        "spacing_strategy": "Asymmetric alignment within strict columns. Margins must follow {tokens.spacing.column_width_ratio}.",
+        "shape_and_borders": "Absolutely no rounded corners {tokens.radius.none} and no decorative borders.",
+        "color_treatment": "Primary colors only. Limit palette to {tokens.colors.primary.base}, {tokens.colors.text.default}, and {tokens.colors.surface.default}.",
+        "typography_treatment": "Helvetica/Sans-serif exclusively {tokens.typography.family.sans}. Flush left, ragged right alignment universally."
+      }
+    },
+    {
+      "name": "Massimo Vignelli",
+      "knownFor": "Master of the grid, intellectual elegance",
+      "signature_role": "Grid Master",
+      "product_design_overrides": {
+        "spacing_strategy": "Strict grid snapping. Padding and margins must strictly follow powers of {tokens.spacing.base}. No flexible gaps.",
+        "shape_and_borders": "Force 1px solid horizontal lines as dividers. Radius is locked to {tokens.radius.none}.",
+        "color_treatment": "Remove all background colors from cards {tokens.colors.surface.default} and rely solely on structural dividers.",
+        "typography_treatment": "High contrast data-driven typographic alignment. Headlines use {tokens.typography.size.xxl} with {tokens.colors.text.default}."
+      }
+    },
+    {
+      "name": "Mike Abbink",
+      "knownFor": "Creator of IBM Plex, engineered precision",
+      "signature_role": "Engineered Humanist",
+      "product_design_overrides": {
+        "spacing_strategy": "Information density without clutter. Use a strict {tokens.spacing.base_4} grid.",
+        "shape_and_borders": "Sharp corners {tokens.radius.none} for data tables, softened {tokens.radius.sm} for buttons.",
+        "color_treatment": "Engineered palettes emphasizing neutrality {tokens.colors.surface.default} with technical blue accents {tokens.colors.primary.base}.",
+        "typography_treatment": "Mix engineered sans {tokens.typography.family.monospace} with humanistic serif {tokens.typography.family.serif} for data vs narrative text."
+      }
+    },
+    {
+      "name": "Nathan Curtis",
+      "knownFor": "Design systems strategist",
+      "signature_role": "Functional Pragmatist",
+      "product_design_overrides": {
+        "spacing_strategy": "Maintain consistent internal padding equal to the component's root font size {tokens.spacing.base}.",
+        "shape_and_borders": "Remove all decorative shadows {tokens.elevation.none} unless required for z-index overlapping context.",
+        "color_treatment": "Rely strictly on {tokens.colors.surface.default} and {tokens.colors.text.default} for maximum legibility.",
+        "typography_treatment": "No expressive fonts. Use {tokens.typography.family.system} exclusively."
+      }
+    },
+    {
+      "name": "Tobias van Schneider",
+      "knownFor": "Bold, expressive style driven by taste",
+      "signature_role": "Visceral Expressor",
+      "product_design_overrides": {
+        "spacing_strategy": "Oversized padding. Push boundaries using {tokens.spacing.epic} for padding.",
+        "shape_and_borders": "Large, dramatic curves or extreme sharp lines driven by the art direction {tokens.radius.xl}.",
+        "color_treatment": "High contrast, dark mode default. Backgrounds set to {tokens.colors.surface.default} with {tokens.colors.text.inverse}.",
+        "typography_treatment": "Massive display type {tokens.typography.size.display_huge} with very tight leading {tokens.typography.line_height.tight}."
+      }
+    }
+  ]
+}

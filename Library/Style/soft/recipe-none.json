@@ -1,0 +1,21 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Soft treatment recipe for none surfaceRole. No shadow applied.",
+    "treatment": "soft",
+    "surfaceRole": "none"
+  },
+  "schemaVersion": 1,
+  "surfaceRole": "none",
+  "appliesTo": ["divider", "progress_bar", "skeleton", "spinner", "link", "breadcrumb"],
+  "effectType": "none",
+  "targetNode": "root",
+  "removeEffectWhenZero": false,
+  "baseState": {
+    "action": "skip",
+    "reason": "No surface to elevate. Identical to flat."
+  },
+  "stateOverrides": {},
+  "unsupportedStates": [],
+  "notes": "These components have no treated surface. Treatment builder skips them entirely."
+}

@@ -1,0 +1,135 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Neumorphism recipe for contained surfaceRole. Static raised surface expressing hierarchy, no interaction response.",
+    "treatment": "neumorphism",
+    "surfaceRole": "contained"
+  },
+  "schemaVersion": 2,
+  "surfaceRole": "contained",
+  "appliesTo": ["alert", "inline_message", "empty_state"],
+  "effectStack": "6-layer",
+  "targetNode": "root",
+  "tokenPrefix": "neumorphism",
+  "intensity": "i10",
+  "fillPolicy": {
+    "action": "bind_variable",
+    "token": "surface/base"
+  },
+  "contentPolicy": {
+    "primary": "content/primary",
+    "secondary": "content/secondary"
+  },
+  "baseState": {
+    "mode": "raised",
+    "depth": 2,
+    "layers": [
+      { "index": 0, "type": "DROP_SHADOW" },
+      { "index": 1, "type": "DROP_SHADOW" },
+      { "index": 2, "type": "DROP_SHADOW" },
+      { "index": 3, "type": "DROP_SHADOW" },
+      { "index": 4, "type": "INNER_SHADOW" },
+      { "index": 5, "type": "INNER_SHADOW" }
+    ]
+  },
+  "contentContrastPolicy": {
+    "primary": {
+      "minContrast": "AA"
+    },
+    "secondary": {
+      "minContrast": "AA"
+    }
+  },
+  "appearancePolicy": {
+    "semanticChannels": ["icon", "text", "action"],
+    "preserveSemanticReadWithoutSchematic": true
+  },
+  "componentOverrides": {
+    "alert": {
+      "semanticCarrier": {
+        "icon": "primary-semantic-cue",
+        "text": "primary-semantic-payload"
+      },
+      "secondaryCarrier": {
+        "action": "secondary-action"
+      }
+    },
+    "emptyState": {
+      "surfaceOverride": {
+        "depth": 1,
+        "mode": "raised"
+      },
+      "semanticCarrier": {
+        "header": "primary-semantic-payload",
+        "description": "supporting-explanation"
+      },
+      "secondaryCarrier": {
+        "media": "optional-supportive-illustration",
+        "actions": "optional-recovery-creation-zone"
+      },
+      "typeOverrides": {
+        "noAction": {
+          "contentDensity": "minimal",
+          "actionCount": 0
+        },
+        "primary": {
+          "contentDensity": "standard",
+          "actionCount": 1
+        },
+        "primarySecondary": {
+          "contentDensity": "standard",
+          "actionCount": 2
+        },
+        "primarySecondaryAccent": {
+          "contentDensity": "standard",
+          "actionCount": 3
+        },
+        "loading": {
+          "contentDensity": "minimal",
+          "actionCount": 0,
+          "hierarchy": "progress-centric"
+        }
+      }
+    },
+    "inlineMessage": {
+      "surfaceOverride": {
+        "depth": 1,
+        "mode": "raised"
+      },
+      "semanticCarrier": {
+        "icon": "primary-semantic-cue",
+        "summaryText": "primary-visible-payload"
+      },
+      "secondaryCarrier": {
+        "contentSlot": "disclosure-content-region"
+      },
+      "stateOverrides": {
+        "closed": {
+          "contentSlot": "hidden"
+        },
+        "open": {
+          "contentSlot": "visible"
+        }
+      }
+    }
+  },
+  "hierarchyPolicy": {
+    "containedMessage": {
+      "containerRole": "structural-message-container",
+      "primaryControl": "semantic-content-channels"
+    },
+    "containedEmptyState": {
+      "containerRole": "supportive-container",
+      "primaryControl": "header-description"
+    },
+    "containedDisclosure": {
+      "containerRole": "lightweight-message-shell",
+      "primaryControl": "summary-text",
+      "disclosureRole": "inline-expansion"
+    }
+  },
+  "stateOverrides": {},
+  "removeEffectWhenZero": false,
+  "unsupportedStates": ["hover", "active", "disabled"],
+  "notes": "Contained surfaces are structural — fixed raised depth expresses grouping hierarchy. No interaction state changes. Semantic identity (error, warning, info) carried by content tokens (icon, text, indicator), not by surface fill or depth. EmptyState and InlineMessage use reduced depth-1 to avoid visual dominance."
+}

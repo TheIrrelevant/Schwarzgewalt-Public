@@ -1,0 +1,31 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Soft treatment recipe for overlay surfaceRole. Fixed high elevation, no interaction response.",
+    "treatment": "soft",
+    "surfaceRole": "overlay"
+  },
+  "schemaVersion": 1,
+  "surfaceRole": "overlay",
+  "appliesTo": ["popover", "tooltip", "dialog", "menu", "flag"],
+  "effectType": "DROP_SHADOW",
+  "targetNode": "root",
+  "removeEffectWhenZero": false,
+  "baseState": {
+    "action": "set_effects",
+    "effect": "DROP_SHADOW",
+    "then": "bind_variable",
+    "token": "treatment/soft/overlay/elevation/default"
+  },
+  "stateOverrides": {},
+  "unsupportedStates": ["disabled"],
+  "contextOverrides": {
+    "dialog": {
+      "elevatedSeparation": {
+        "action": "bind_variable",
+        "token": "treatment/soft/overlay/elevation/separated"
+      }
+    }
+  },
+  "notes": "Overlay surfaces express hierarchy through consistent high elevation. Shadow does not respond to hover or press."
+}

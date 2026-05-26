@@ -1,0 +1,278 @@
+{
+  "_metadata": {
+    "type": "treatment-tokens",
+    "treatment": "glassmorphism",
+    "schemaVersion": 5,
+    "description": "Three-layer token tree. Layer 1 raw primitives under Glassmorphism/Glass and Glassmorphism/Texture. Layer 2 elevation per-field aliases under Glassmorphism/Elevation/{inner|drop}-elevation/elevation-N/{field} -- each binds value=value to the existing design-system elevation/N/{field} variable. Layer 3 sub-preset aliases under Glassmorphism/{Family}/{size}/{glass|texture|inner-shadow|drop-shadow}/{field} -- each binds value=value to a Layer 1 or Layer 2 token. Designers pick sub-preset paths; builder writes literal values when Figma plugin API does not yet support variable binding on the target effect field. Geometry (w/h/cornerRadius) stays the consuming component's concern.",
+    "lastUpdated": "2026-05-20",
+    "lastChange": "v5 schema -- Glass field grids (step 5, frost step 1), texture sparse (locked values only), 60 elevation per-field aliases (Master picked option B), 190 sub-preset aliases. Namespace upgrade glassmorphism/* -> Glassmorphism/*. Liquid + Frost both populated."
+  },
+  "scales": {
+    "intensity": {
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "refraction": {
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "dispersion": {
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "splay": {
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "depth": {
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "frost": {
+      "min": 0,
+      "max": 20,
+      "step": 1
+    }
+  },
+  "colorScale": {
+    "name": "color",
+    "min": 0,
+    "max": 15,
+    "step": 5,
+    "rgb": {
+      "r": 1,
+      "g": 1,
+      "b": 1
+    },
+    "_note": "Generates Glassmorphism/Color/color-{N} COLOR variables with rgba(r,g,b, N/100). N values 0/5/10/15 map to fill alpha for state opacity: default=5, hover=10, active=15, focused=10, disabled=0."
+  },
+  "angles": {
+    "top": 0,
+    "top-right": 45,
+    "right": 90,
+    "bottom-right": 135,
+    "bottom": 180,
+    "bottom-left": 225,
+    "left": 270,
+    "top-left": 315
+  },
+  "texture": {
+    "radii": [
+      0.3,
+      0.4,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "noises": [
+      40,
+      60,
+      88,
+      110,
+      140
+    ]
+  },
+  "elevationTiers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "elevationFields": [
+    "color",
+    "offset-x",
+    "offset-y",
+    "blur",
+    "spread"
+  ],
+  "elevationSource": "elevation/{tier}/{field}",
+  "staticTokens": [
+    {
+      "name": "Glassmorphism/color",
+      "type": "COLOR",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 0.05
+      },
+      "_note": "Alpha baked into the COLOR variable because Figma plugin API does not accept opacity binding on SolidPaint.boundVariables. Builder writes fill.boundVariables.color -> this variable and sets fill.opacity = 1."
+    }
+  ],
+  "families": {
+    "Liquid": {
+      "character": "high refraction, low frost, low splay, mid depth -- lens character",
+      "defaultAngle": "top-left",
+      "defaultIntensity": 50,
+      "glass": {
+        "refraction": 100,
+        "dispersion": 15,
+        "splay": 15,
+        "depth": 50,
+        "frost": 2
+      },
+      "sizes": {
+        "xs": {
+          "texture": {
+            "radius": 0.9,
+            "noise": 40
+          },
+          "innerShadowTier": 1,
+          "dropShadowTier": 1
+        },
+        "s": {
+          "texture": {
+            "radius": 0.7,
+            "noise": 60
+          },
+          "innerShadowTier": 1,
+          "dropShadowTier": 1
+        },
+        "m": {
+          "texture": {
+            "radius": 0.5,
+            "noise": 88
+          },
+          "innerShadowTier": 2,
+          "dropShadowTier": 2
+        },
+        "l": {
+          "texture": {
+            "radius": 0.4,
+            "noise": 110
+          },
+          "innerShadowTier": 3,
+          "dropShadowTier": 3
+        },
+        "xl": {
+          "texture": {
+            "radius": 0.3,
+            "noise": 140
+          },
+          "innerShadowTier": 4,
+          "dropShadowTier": 4
+        }
+      }
+    },
+    "Frost": {
+      "character": "low refraction, high frost, mid-high splay, low depth -- milky character",
+      "defaultAngle": "top-left",
+      "defaultIntensity": 50,
+      "glass": {
+        "refraction": 20,
+        "dispersion": 5,
+        "splay": 45,
+        "depth": 15,
+        "frost": 8
+      },
+      "sizes": {
+        "xs": {
+          "texture": {
+            "radius": 0.9,
+            "noise": 40
+          },
+          "innerShadowTier": 1,
+          "dropShadowTier": 1
+        },
+        "s": {
+          "texture": {
+            "radius": 0.7,
+            "noise": 60
+          },
+          "innerShadowTier": 1,
+          "dropShadowTier": 1
+        },
+        "m": {
+          "texture": {
+            "radius": 0.5,
+            "noise": 88
+          },
+          "innerShadowTier": 2,
+          "dropShadowTier": 2
+        },
+        "l": {
+          "texture": {
+            "radius": 0.4,
+            "noise": 110
+          },
+          "innerShadowTier": 3,
+          "dropShadowTier": 3
+        },
+        "xl": {
+          "texture": {
+            "radius": 0.3,
+            "noise": 140
+          },
+          "innerShadowTier": 4,
+          "dropShadowTier": 4
+        }
+      }
+    }
+  },
+  "resolver": {
+    "rawPaths": {
+      "intensity": "Glassmorphism/Glass/intensity/intensity-{N}",
+      "refraction": "Glassmorphism/Glass/refraction/refraction-{N}",
+      "dispersion": "Glassmorphism/Glass/dispersion/dispersion-{N}",
+      "splay": "Glassmorphism/Glass/splay/splay-{N}",
+      "depth": "Glassmorphism/Glass/depth/depth-{N}",
+      "frost": "Glassmorphism/Glass/frost/frost-{N}",
+      "Angle": "Glassmorphism/Glass/Angle/{name}",
+      "textureRadius": "Glassmorphism/Texture/Radius/radius-{value}",
+      "textureNoise": "Glassmorphism/Texture/Noise/noise-{value}"
+    },
+    "elevationAliasPaths": {
+      "inner": "Glassmorphism/Elevation/inner-elevation/elevation-{tier}/{field}",
+      "drop": "Glassmorphism/Elevation/drop-elevation/elevation-{tier}/{field}"
+    },
+    "subPresetPaths": {
+      "glass": "Glassmorphism/{Family}/{size}/glass/{field}",
+      "texture": "Glassmorphism/{Family}/{size}/texture/{Radius|Noise}",
+      "innerShadow": "Glassmorphism/{Family}/{size}/inner-shadow/{field}",
+      "dropShadow": "Glassmorphism/{Family}/{size}/drop-shadow/{field}"
+    },
+    "subPresetFields": {
+      "glass": [
+        "intensity",
+        "refraction",
+        "dispersion",
+        "splay",
+        "depth",
+        "frost",
+        "Angle"
+      ],
+      "texture": [
+        "Radius",
+        "Noise"
+      ],
+      "shadow": [
+        "color",
+        "offset-x",
+        "offset-y",
+        "blur",
+        "spread"
+      ]
+    },
+    "effectStackOrder": [
+      "GLASS",
+      "TEXTURE",
+      "INNER_SHADOW",
+      "DROP_SHADOW"
+    ],
+    "fillUnder": true,
+    "geometryOwner": "consuming component"
+  },
+  "baseline": {
+    "liveNode": "2:553",
+    "channel": "pkbdbq6p",
+    "cell": "Glassmorphism/Liquid/m at intensity-50 + Angle/top-left",
+    "confirmedAt": "2026-05-20"
+  }
+}

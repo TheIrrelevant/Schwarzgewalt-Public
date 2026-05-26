@@ -1,0 +1,84 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 0 Spinner anatomy aligned to Atlassian Design System spinner structure.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Spinner",
+  "componentKey": "spinner",
+  "componentId": "tier0-spinner",
+  "surfaceRole": "none",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/spinner"
+    ]
+  },
+  "description": "An animated circular loading indicator.",
+  "states": [
+    "default",
+    "success",
+    "error"
+  ],
+  "variants": {
+    "size": {
+      "default": "medium",
+      "values": [
+        "small",
+        "medium",
+        "large"
+      ]
+    },
+    "appearance": {
+      "default": "default",
+      "values": [
+        "default",
+        "success",
+        "error"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "track",
+      "type": "circular-track",
+      "required": true,
+      "position": "back",
+      "description": "Low-contrast ring or base arc."
+    },
+    {
+      "name": "indicator",
+      "type": "animated-arc",
+      "required": true,
+      "position": "front",
+      "description": "Animated leading arc."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "span",
+      "role": "progressbar",
+      "description": "Spinner wrapper exposing loading semantics.",
+      "children": {
+        "svg": {
+          "element": "svg",
+          "role": "presentation",
+          "children": {
+            "track": {
+              "element": "circle-or-path",
+              "role": "presentation",
+              "description": "Static background ring."
+            },
+            "indicator": {
+              "element": "circle-or-path",
+              "role": "presentation",
+              "description": "Animated foreground arc."
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 0 ProgressBar anatomy aligned to Atlassian Design System progress bar structure.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "ProgressBar",
+  "componentKey": "progress_bar",
+  "componentId": "tier0-progress-bar",
+  "surfaceRole": "none",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/progress-bar"
+    ]
+  },
+  "description": "A progress indicator that communicates the completion state of a process.",
+  "states": [
+    "default",
+    "success",
+    "error",
+    "indeterminate"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "default",
+      "values": [
+        "default",
+        "success",
+        "error"
+      ]
+    },
+    "label": {
+      "default": "hidden",
+      "values": [
+        "hidden",
+        "visible"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "track",
+      "type": "container",
+      "required": true,
+      "position": "back",
+      "description": "Background bar showing the full range."
+    },
+    {
+      "name": "value-indicator",
+      "type": "fill",
+      "required": true,
+      "position": "front",
+      "description": "Filled segment showing current progress."
+    },
+    {
+      "name": "label",
+      "type": "text",
+      "required": false,
+      "position": "below",
+      "description": "Optional text label or percentage."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "progressbar",
+      "description": "Semantic progress root carrying value semantics.",
+      "children": {
+        "track": {
+          "element": "div",
+          "role": "presentation",
+          "children": {
+            "valueIndicator": {
+              "element": "div",
+              "role": "presentation",
+              "description": "Filled segment whose width reflects completion."
+            }
+          }
+        },
+        "label": {
+          "element": "span",
+          "role": "text",
+          "required": false,
+          "description": "Optional supporting progress copy."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Pagination anatomy aligned to the Atlassian Design System pagination component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Pagination",
+  "componentKey": "pagination",
+  "componentId": "tier4-pagination",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Pagination",
+    "references": [
+      "https://atlassian.design/components/pagination/",
+      "https://unpkg.com/@atlaskit/pagination@16.2.6/dist/types/types.d.ts",
+      "https://unpkg.com/@atlaskit/pagination@16.2.6/dist/types/internal/components/page.d.ts",
+      "https://unpkg.com/@atlaskit/pagination@16.2.6/dist/types/internal/components/navigator.d.ts",
+      "https://unpkg.com/@atlaskit/pagination@16.2.6/dist/es2019/pagination.js"
+    ],
+    "note": "Atlassian exposes Pagination as a navigation container with previous and next navigators surrounding a page list that may collapse intermediate ranges into ellipsis items."
+  },
+  "description": "A page-navigation control for traversing large result sets or content collections. Atlassian Pagination arranges previous and next navigators around a list of page items, with optional ellipsis compression when the total page count exceeds the configured display maximum.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "selected",
+    "disabled"
+  ],
+  "variants": {
+    "density": {
+      "default": "default",
+      "values": [
+        "default"
+      ]
+    },
+    "rangeMode": {
+      "default": "full",
+      "values": [
+        "full",
+        "collapsed"
+      ]
+    },
+    "navigation": {
+      "default": "both",
+      "values": [
+        "both",
+        "previous-disabled",
+        "next-disabled"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "previous",
+      "type": "icon-button",
+      "required": true,
+      "position": "left",
+      "description": "Navigator control that moves to the previous page when available."
+    },
+    {
+      "name": "pages",
+      "type": "page-list",
+      "required": true,
+      "position": "center",
+      "description": "Ordered list of page items representing available destinations, including the current page and optional ellipsis placeholders."
+    },
+    {
+      "name": "next",
+      "type": "icon-button",
+      "required": true,
+      "position": "right",
+      "description": "Navigator control that moves to the next page when available."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "nav",
+      "role": "navigation",
+      "description": "Semantic navigation wrapper for the entire pagination control, carrying the pagination aria label and disabled context.",
+      "children": {
+        "previousNavigator": {
+          "element": "button-or-link",
+          "role": "button-or-link",
+          "description": "Leading navigator used to move one page backward. It is disabled on the first page or when the control is globally disabled."
+        },
+        "pageList": {
+          "element": "ul",
+          "role": "list",
+          "description": "Ordered visual list of pagination items rendered between the navigator controls.",
+          "children": {
+            "pageItem": {
+              "element": "li",
+              "role": "listitem",
+              "description": "List item wrapper for an individual page destination.",
+              "children": {
+                "pageTrigger": {
+                  "element": "button-or-link",
+                  "role": "button-or-link",
+                  "description": "Interactive page control for selecting a specific page. The current page exposes aria-current=\"page\"."
+                }
+              }
+            },
+            "ellipsisItem": {
+              "element": "li-or-span",
+              "role": "presentation",
+              "required": false,
+              "description": "Collapsed-range placeholder shown when intermediate pages are omitted from the visible range."
+            }
+          }
+        },
+        "nextNavigator": {
+          "element": "button-or-link",
+          "role": "button-or-link",
+          "description": "Trailing navigator used to move one page forward. It is disabled on the last page or when the control is globally disabled."
+        }
+      }
+    }
+  }
+}

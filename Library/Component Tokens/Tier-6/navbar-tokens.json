@@ -1,0 +1,255 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite token mapping for Navbar. Web-first shell with explicit slot component bindings for brand, navigation links, utility links, actions, and mobile trigger.",
+    "tier": "tier-6",
+    "source": "Schwarzgewalt Design System"
+  },
+  "componentKey": "navbar",
+  "class": "shell",
+  "skeleton": {
+    "componentKey": "navbar_skeleton",
+    "layout": "HORIZONTAL",
+    "spacing": "space-4",
+    "padding": "space-3",
+    "counterAxisAlignItems": "CENTER",
+    "slots": [
+      "BrandSlot",
+      "PrimaryNavSlot",
+      "UtilityNavSlot",
+      "SecondaryActionSlot",
+      "PrimaryActionSlot",
+      "MobileMenuTriggerSlot",
+      "MobileMenuSurfaceSlot"
+    ]
+  },
+  "slots": {
+    "BrandSlot": {
+      "component": "placeholder",
+      "allowedComponents": [
+        "image-frame",
+        "logo-lockup"
+      ],
+      "label": "Brand",
+      "description": "Brand identity slot for logo, wordmark, or combined lockup."
+    },
+    "PrimaryNavSlot": {
+      "component": "link",
+      "allowedComponents": [
+        "link"
+      ],
+      "defaultVariant": {
+        "Appearance": "default",
+        "State": "default",
+        "Show External Icon": "false"
+      },
+      "label": "Primary Navigation",
+      "children": [
+        {
+          "name": "NavLink1",
+          "component": "Link",
+          "variant": "Appearance=default, State=default, Show External Icon=false",
+          "label": "Work"
+        },
+        {
+          "name": "NavLink2",
+          "component": "Link",
+          "variant": "Appearance=default, State=default, Show External Icon=false",
+          "label": "Services"
+        },
+        {
+          "name": "NavLink3",
+          "component": "Link",
+          "variant": "Appearance=default, State=default, Show External Icon=false",
+          "label": "About"
+        }
+      ]
+    },
+    "UtilityNavSlot": {
+      "component": "link",
+      "allowedComponents": [
+        "link"
+      ],
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "State": "default",
+        "Show External Icon": "false"
+      },
+      "label": "Utility Navigation",
+      "description": "Optional secondary links such as Contact, Journal, or Docs."
+    },
+    "SecondaryActionSlot": {
+      "component": "button",
+      "allowedComponents": [
+        "button",
+        "link"
+      ],
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Outline": "false",
+        "Size": "md",
+        "State": "default",
+        "Show Leading Icon": "false",
+        "Show Trailing Icon": "false"
+      },
+      "label": "Secondary Action"
+    },
+    "PrimaryActionSlot": {
+      "component": "button",
+      "allowedComponents": [
+        "button"
+      ],
+      "defaultVariant": {
+        "Appearance": "primary",
+        "Outline": "false",
+        "Size": "md",
+        "State": "default",
+        "Show Leading Icon": "false",
+        "Show Trailing Icon": "false"
+      },
+      "label": "Primary Action"
+    },
+    "MobileMenuTriggerSlot": {
+      "component": "icon-button",
+      "allowedComponents": [
+        "icon-button"
+      ],
+      "defaultVariant": {
+        "Size": "md",
+        "Appearance": "subtle",
+        "Outline": "false",
+        "Shape": "square",
+        "State": "default"
+      },
+      "icon": "menu",
+      "label": "Mobile Menu Trigger"
+    },
+    "MobileMenuSurfaceSlot": {
+      "component": "placeholder",
+      "allowedComponents": [
+        "link",
+        "button",
+        "icon-button"
+      ],
+      "label": "Mobile Menu Surface",
+      "description": "Expanded mobile container that hosts stacked links and action surfaces."
+    }
+  },
+  "variantAxes": [
+    "Type",
+    "Layout",
+    "Content Model",
+    "Action Mode"
+  ],
+  "typeMapping": {
+    "transparent": {
+      "root/fill": "transparent",
+      "root/border": "transparent"
+    },
+    "solid": {
+      "root/fill": "surface/persistent/default/fill",
+      "root/border": "border/default"
+    }
+  },
+  "layoutMapping": {
+    "desktop": {
+      "_visibleSlots": [
+        "BrandSlot",
+        "PrimaryNavSlot",
+        "UtilityNavSlot",
+        "SecondaryActionSlot",
+        "PrimaryActionSlot"
+      ]
+    },
+    "mobile": {
+      "_visibleSlots": [
+        "BrandSlot",
+        "MobileMenuTriggerSlot",
+        "MobileMenuSurfaceSlot"
+      ]
+    }
+  },
+  "contentModelMapping": {
+    "nav-only": {
+      "_visibleSlots": [
+        "BrandSlot",
+        "PrimaryNavSlot",
+        "MobileMenuTriggerSlot",
+        "MobileMenuSurfaceSlot"
+      ]
+    },
+    "nav-action": {
+      "_visibleSlots": [
+        "BrandSlot",
+        "PrimaryNavSlot",
+        "PrimaryActionSlot",
+        "MobileMenuTriggerSlot",
+        "MobileMenuSurfaceSlot"
+      ]
+    },
+    "nav-actions": {
+      "_visibleSlots": [
+        "BrandSlot",
+        "PrimaryNavSlot",
+        "UtilityNavSlot",
+        "SecondaryActionSlot",
+        "PrimaryActionSlot",
+        "MobileMenuTriggerSlot",
+        "MobileMenuSurfaceSlot"
+      ]
+    }
+  },
+  "actionModeMapping": {
+    "none": {
+      "_visibleSlots": [
+        "BrandSlot",
+        "PrimaryNavSlot",
+        "UtilityNavSlot",
+        "MobileMenuTriggerSlot",
+        "MobileMenuSurfaceSlot"
+      ]
+    },
+    "primary": {
+      "_visibleSlots": [
+        "BrandSlot",
+        "PrimaryNavSlot",
+        "UtilityNavSlot",
+        "PrimaryActionSlot",
+        "MobileMenuTriggerSlot",
+        "MobileMenuSurfaceSlot"
+      ]
+    },
+    "primary-secondary": {
+      "_visibleSlots": [
+        "BrandSlot",
+        "PrimaryNavSlot",
+        "UtilityNavSlot",
+        "SecondaryActionSlot",
+        "PrimaryActionSlot",
+        "MobileMenuTriggerSlot",
+        "MobileMenuSurfaceSlot"
+      ]
+    }
+  },
+  "tokens": {
+    "root/min-height": "size/navbar/min-height",
+    "root/padding-x": "spacing/space/4",
+    "root/padding-y": "spacing/space/3",
+    "root/gap": "spacing/space/4",
+    "root/fill": "surface/persistent/default/fill",
+    "root/border": "border/default"
+  },
+  "aliases": {
+    "navbar/solid/fill": "primary-500",
+    "navbar/solid/border": "neutral-600",
+    "navbar/transparent/fill": "transparent",
+    "navbar/transparent/border": "transparent",
+    "navbar/padding-y": "space-2",
+    "navbar/padding-x": "space-4",
+    "navbar/nav/gap": "space-4",
+    "navbar/brand/width": "space-full",
+    "navbar/brand/height": "space-4"
+  },
+  "sizes": {},
+  "shapes": {}
+}

@@ -1,0 +1,53 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for ProgressBar component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "progress-bar",
+  "aliases": {
+    "progress-bar/track/fill": "neutral-100",
+    "progress-bar/default/indicator/fill": "primary-500",
+    "progress-bar/success/indicator/fill": "success-500",
+    "progress-bar/error/indicator/fill": "error-500",
+    "progress-bar/state/disabled/track/fill": "neutral-50",
+    "progress-bar/state/disabled/indicator/fill": "neutral-200"
+  },
+  "sizes": {
+    "sm": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 4,
+      "iconSize": 0,
+      "trackHeight": 4,
+      "trackWidth": 120,
+      "indicatorWidthPercent": 60,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 6,
+      "iconSize": 0,
+      "trackHeight": 6,
+      "trackWidth": 200,
+      "indicatorWidthPercent": 60,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-1"
+    },
+    "lg": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 8,
+      "iconSize": 0,
+      "trackHeight": 8,
+      "trackWidth": 280,
+      "indicatorWidthPercent": 60,
+      "textStyle": "B2 Regular",
+      "spacingToken": "space-2"
+    }
+  },
+  "shapes": {}
+}

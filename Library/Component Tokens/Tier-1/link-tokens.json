@@ -1,0 +1,40 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Link component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-1",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "link",
+  "aliases": {
+    "link/default/text": "info-500",
+    "link/default/icon": "info-500",
+    "link/default/hover/text": "info-600",
+    "link/default/active/text": "info-700",
+    "link/default/visited/text": "neutral-500",
+    "link/default/disabled/text": "info-200",
+    "link/subtle/text": "neutral-500",
+    "link/subtle/icon": "neutral-500",
+    "link/subtle/hover/text": "neutral-400",
+    "link/subtle/active/text": "neutral-300",
+    "link/subtle/visited/text": "neutral-600",
+    "link/subtle/disabled/text": "neutral-400",
+    "link/inverse/text": "color-light",
+    "link/inverse/icon": "color-light",
+    "link/inverse/hover/text": "neutral-200",
+    "link/inverse/active/text": "neutral-300",
+    "link/inverse/visited/text": "neutral-400",
+    "link/inverse/disabled/text": "neutral-400",
+    "link/state/focused/focus-ring": "focus-ring-color"
+  },
+  "sizes": {
+    "md": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 4,
+      "iconSize": 14,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-1"
+    }
+  }
+}

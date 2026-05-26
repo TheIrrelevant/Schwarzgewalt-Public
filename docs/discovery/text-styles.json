@@ -1,0 +1,82 @@
+[
+  {
+    "name": "H1 Headline",
+    "id": "S:ae505254721acac600e5e1713aeb87d3b267f764,"
+  },
+  {
+    "name": "H2 Headline",
+    "id": "S:943e5466eb752dbd083223e4b6a121e07003412b,"
+  },
+  {
+    "name": "H3 Headline",
+    "id": "S:2bf66e5879a253cfe7a809077059c6a17504c659,"
+  },
+  {
+    "name": "H4 Headline",
+    "id": "S:1df71d1c76c9ef19b724e6c56b087f8f5b5158f6,"
+  },
+  {
+    "name": "H5 Headline",
+    "id": "S:ea9c67803edf7424f5644011d2c120474111dd3b,"
+  },
+  {
+    "name": "H6 Headline",
+    "id": "S:8b135c37d710763a0bbbc9f59b21a523f96ca915,"
+  },
+  {
+    "name": "Subtitle",
+    "id": "S:cf2883e3de0cfafb3b45cef8523bf7b4f2b0f58e,"
+  },
+  {
+    "name": "B1 Regular",
+    "id": "S:ea8987c965d8315df31814d53f7bffe6d66e6eb4,"
+  },
+  {
+    "name": "B2 Regular",
+    "id": "S:fb042d995b159552f18c705ab058758c449f5aea,"
+  },
+  {
+    "name": "B3 Regular",
+    "id": "S:fe06f6147f4a9a21ae21952e92b1a5fa875b201f,"
+  },
+  {
+    "name": "B4 Regular",
+    "id": "S:0754b4366c0fe74c297d3af47274f8d1dab917df,"
+  },
+  {
+    "name": "B5 Regular",
+    "id": "S:1473f88d723b422f3adae08e64b1282841e5e9e8,"
+  },
+  {
+    "name": "L1 Medium",
+    "id": "S:544acc04c402c5f11f846700e4349ca76e813aec,"
+  },
+  {
+    "name": "L2 Medium",
+    "id": "S:78f6c70fe4c9c531d1a2a539a68d01b346bb714f,"
+  },
+  {
+    "name": "Button Medium",
+    "id": "S:b5d4da54a6e6b120cbe93331048f39a1466d2224,"
+  },
+  {
+    "name": "Caption Regular",
+    "id": "S:124baf691eeecb9502732cc4e202f36a7d7e6982,"
+  },
+  {
+    "name": "Overline Medium",
+    "id": "S:97f34d97496ccd9dddf2a6743cea8f16a420628b,"
+  },
+  {
+    "name": "Code Large",
+    "id": "S:58d40d4927dc7778406e55e0faf83c9255f0b1d4,"
+  },
+  {
+    "name": "Code Regular",
+    "id": "S:630340df78c10784be52b2cf66f844eb7b2812f6,"
+  },
+  {
+    "name": "Code Small",
+    "id": "S:555fe218c7ae418006d216d1d109be5e76b420f8,"
+  }
+]

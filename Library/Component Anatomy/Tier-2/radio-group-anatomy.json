@@ -1,0 +1,119 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 2 RadioGroup anatomy aligned to Atlassian Design System radio group structure.",
+    "tier": "tier-2",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "RadioGroup",
+  "componentKey": "radio_group",
+  "componentId": "tier2-radio-group",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/radio",
+      "https://unpkg.com/@atlaskit/radio@8.4.4/dist/types/types.d.ts",
+      "https://unpkg.com/@atlaskit/radio@8.4.4/dist/types/radio-group.d.ts",
+      "https://unpkg.com/@atlaskit/radio@8.4.4/dist/esm/radio-group.js",
+      "https://unpkg.com/@atlaskit/radio@8.4.4/dist/esm/radio.js",
+      "https://unpkg.com/@atlaskit/radio@8.4.4/dist/esm/radio.compiled.css"
+    ]
+  },
+  "description": "A single-selection choice set composed of multiple radio options that share one name and one selected value. Atlassian's RadioGroup renders a radiogroup container and maps each option to a labeled native radio input.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "selected",
+    "invalid",
+    "disabled"
+  ],
+  "variants": {
+    "selection": {
+      "default": "none",
+      "values": [
+        "none",
+        "one-selected"
+      ]
+    },
+    "required": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "disabled": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "invalid": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "options",
+      "type": "radio-option-list",
+      "required": true,
+      "position": "inside",
+      "description": "Required repeated set of radio options rendered inside the group container."
+    },
+    {
+      "name": "group-label-reference",
+      "type": "external-labelledby-reference",
+      "required": false,
+      "position": "outside",
+      "description": "Optional external label element referenced through labelId or aria-labelledby."
+    },
+    {
+      "name": "error-description-reference",
+      "type": "external-describedby-reference",
+      "required": false,
+      "position": "outside",
+      "description": "Optional external error description announced when the selected option is invalid."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "radiogroup",
+      "description": "Group container that owns the shared accessible name, selected value, and repeated radio option set.",
+      "children": {
+        "option": {
+          "element": "label",
+          "role": "presentation",
+          "description": "Repeated option wrapper that expands the click target for each radio item.",
+          "children": {
+            "input": {
+              "element": "input",
+              "role": "radio",
+              "description": "Native radio input carrying checked, disabled, required, invalid, and shared name semantics."
+            },
+            "indicatorDot": {
+              "element": "pseudo-element",
+              "role": "presentation",
+              "required": false,
+              "description": "Inner selection dot drawn on the radio input when the option is checked."
+            },
+            "labelText": {
+              "element": "span",
+              "role": "text",
+              "required": false,
+              "description": "Optional visible label content rendered next to the radio control."
+            }
+          }
+        }
+      }
+    }
+  }
+}

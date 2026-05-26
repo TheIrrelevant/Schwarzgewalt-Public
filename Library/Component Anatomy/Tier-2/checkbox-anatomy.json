@@ -1,0 +1,145 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 2 Checkbox anatomy aligned to Atlassian Design System checkbox structure.",
+    "tier": "tier-2",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Checkbox",
+  "componentKey": "checkbox",
+  "componentId": "tier2-checkbox",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/checkbox",
+      "https://unpkg.com/@atlaskit/checkbox@17.3.5/dist/types/types.d.ts",
+      "https://unpkg.com/@atlaskit/checkbox@17.3.5/dist/esm/checkbox.js",
+      "https://unpkg.com/@atlaskit/checkbox@17.3.5/dist/esm/internal/label.js",
+      "https://unpkg.com/@atlaskit/checkbox@17.3.5/dist/esm/internal/checkbox-icon.js"
+    ]
+  },
+  "description": "A binary selection control that allows a user to opt into one or more choices. Atlassian's checkbox renders a native checkbox input inside a label wrapper with a custom visual indicator and an optional text label.",
+  "states": [
+    "default",
+    "hover",
+    "active",
+    "focused",
+    "checked",
+    "indeterminate",
+    "invalid",
+    "disabled"
+  ],
+  "variants": {
+    "checked": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "indeterminate": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "required": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "label": {
+      "default": "true",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "requiredIndicator": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "control",
+      "type": "native-checkbox-input",
+      "required": true,
+      "position": "left",
+      "description": "Visually hidden native checkbox input that owns the semantic checkbox behavior."
+    },
+    {
+      "name": "icon",
+      "type": "selection-indicator",
+      "required": true,
+      "position": "left",
+      "description": "Custom visual checkbox box and state mark rendered alongside the input."
+    },
+    {
+      "name": "label",
+      "type": "text",
+      "required": false,
+      "position": "right",
+      "description": "Optional visible label content associated with the checkbox."
+    },
+    {
+      "name": "required-indicator",
+      "type": "text",
+      "required": false,
+      "position": "right",
+      "description": "Optional asterisk appended after the visible label when the field is required."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "label",
+      "role": "label",
+      "description": "Interactive wrapper that expands the click target and carries the state-driven styling for the custom control.",
+      "children": {
+        "input": {
+          "element": "input",
+          "role": "checkbox",
+          "description": "Native checkbox input kept in the DOM for focus, form submission, and assistive technology."
+        },
+        "icon": {
+          "element": "svg",
+          "role": "presentation",
+          "description": "Custom visual indicator that shows the checkbox box plus the checked or indeterminate mark.",
+          "children": {
+            "box": {
+              "element": "rect",
+              "role": "presentation",
+              "description": "Visible checkbox container shape."
+            },
+            "mark": {
+              "element": "path",
+              "role": "presentation",
+              "required": false,
+              "description": "Checkmark or indeterminate glyph rendered when the control is selected or mixed."
+            }
+          }
+        },
+        "labelText": {
+          "element": "span",
+          "role": "text",
+          "required": false,
+          "description": "Optional visible text label rendered when label content is provided."
+        },
+        "requiredIndicator": {
+          "element": "span",
+          "role": "presentation",
+          "required": false,
+          "description": "Asterisk appended after the label text when the checkbox is required."
+        }
+      }
+    }
+  }
+}

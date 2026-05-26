@@ -1,0 +1,35 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Soft treatment recipe for persistent surfaceRole. Fixed medium elevation, structural shadow only.",
+    "treatment": "soft",
+    "surfaceRole": "persistent"
+  },
+  "schemaVersion": 1,
+  "surfaceRole": "persistent",
+  "appliesTo": ["appbar", "sidebar"],
+  "effectType": "DROP_SHADOW",
+  "targetNode": "root",
+  "removeEffectWhenZero": false,
+  "baseState": {
+    "action": "set_effects",
+    "effect": "DROP_SHADOW",
+    "then": "bind_variable",
+    "token": "treatment/soft/persistent/elevation/default"
+  },
+  "stateOverrides": {},
+  "unsupportedStates": ["disabled"],
+  "contextOverrides": {
+    "appbar": {
+      "scrollTop": {
+        "action": "bind_variable",
+        "token": "treatment/soft/none/elevation/default"
+      },
+      "scrollOverlap": {
+        "action": "bind_variable",
+        "token": "treatment/soft/persistent/elevation/default"
+      }
+    }
+  },
+  "notes": "Persistent surfaces use fixed structural shadow. Shadow changes only on layout state (scroll), not interaction state."
+}

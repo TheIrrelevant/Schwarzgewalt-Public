@@ -1,0 +1,55 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Range component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-3",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "range",
+  "aliases": {
+    "range/track/fill": "neutral-200",
+    "range/track/hover/fill": "neutral-300",
+    "range/track/disabled/fill": "neutral-100",
+
+    "range/fill/default": "primary-500",
+    "range/fill/hover": "primary-600",
+    "range/fill/active": "primary-700",
+    "range/fill/disabled": "neutral-300",
+
+    "range/thumb/fill": "color-dark",
+    "range/thumb/hover/fill": "primary-600",
+    "range/thumb/active/fill": "primary-700",
+    "range/thumb/focused/fill": "primary-500",
+    "range/thumb/disabled/fill": "neutral-400",
+
+    "range/thumb/border": "primary-500",
+    "range/thumb/hover/border": "primary-600",
+    "range/thumb/active/border": "primary-700",
+    "range/thumb/focused/border": "primary-500",
+    "range/thumb/focused/focus-ring": "focus-ring-color",
+    "range/thumb/disabled/border": "neutral-400"
+  },
+  "sizes": {
+    "sm": {
+      "trackHeight": 4,
+      "trackWidth": 160,
+      "thumbSize": 12,
+      "fillWidthPercent": 40,
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "trackHeight": 6,
+      "trackWidth": 200,
+      "thumbSize": 16,
+      "fillWidthPercent": 40,
+      "spacingToken": "space-2"
+    },
+    "lg": {
+      "trackHeight": 8,
+      "trackWidth": 280,
+      "thumbSize": 20,
+      "fillWidthPercent": 40,
+      "spacingToken": "space-2"
+    }
+  }
+}

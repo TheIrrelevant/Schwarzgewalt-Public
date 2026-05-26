@@ -1,0 +1,152 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 InlineMessage anatomy aligned to the Atlassian Design System inline message component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "InlineMessage",
+  "componentKey": "inline_message",
+  "componentId": "tier4-inline-message",
+  "surfaceRole": "contained",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Inline message",
+    "references": [
+      "https://atlassian.design/components/inline-message/",
+      "https://unpkg.com/@atlaskit/inline-message@15.6.0/package.json",
+      "https://unpkg.com/@atlaskit/inline-message@15.6.0/dist/types/components/inline-message/index.d.ts",
+      "https://unpkg.com/@atlaskit/inline-message@15.6.0/dist/types/types.d.ts"
+    ],
+    "note": "Atlassian Inline message is a compact trigger-plus-popup pattern. The inline row exposes an icon button trigger, optional title and secondary text, and a popup body rendered from children."
+  },
+  "description": "A compact inline communication pattern that shows a short message summary in place and reveals additional details in a popup when activated. Atlassian Inline message pairs an icon trigger with inline summary text and a popover-like content surface.",
+  "states": [
+    "closed",
+    "open"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "info",
+      "values": [
+        "connectivity",
+        "confirmation",
+        "info",
+        "warning",
+        "error"
+      ]
+    },
+    "spacing": {
+      "default": "spacious",
+      "values": [
+        "spacious",
+        "compact"
+      ]
+    },
+    "placement": {
+      "default": "bottom",
+      "values": [
+        "auto",
+        "auto-start",
+        "auto-end",
+        "top",
+        "top-start",
+        "top-end",
+        "right",
+        "right-start",
+        "right-end",
+        "bottom",
+        "bottom-start",
+        "bottom-end",
+        "left",
+        "left-start",
+        "left-end"
+      ]
+    },
+    "summaryMode": {
+      "default": "title-secondary",
+      "values": [
+        "title-only",
+        "secondary-only",
+        "title-secondary"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "trigger",
+      "type": "icon-button",
+      "required": true,
+      "position": "left",
+      "description": "Icon trigger that opens the inline message popup."
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": false,
+      "position": "center-left",
+      "description": "Optional primary bold text displayed inline."
+    },
+    {
+      "name": "secondary-text",
+      "type": "text-or-rich-content",
+      "required": false,
+      "position": "center-right",
+      "description": "Optional secondary inline text shown beside or after the title."
+    },
+    {
+      "name": "popup-content",
+      "type": "rich-content",
+      "required": false,
+      "position": "overlay",
+      "description": "Popup body rendered from children when the inline message is opened."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "presentation",
+      "description": "Inline message wrapper coordinating trigger state and popup placement.",
+      "children": {
+        "triggerRow": {
+          "element": "div",
+          "role": "presentation",
+          "description": "Inline summary row containing the icon trigger and optional inline summary text.",
+          "children": {
+            "trigger": {
+              "element": "button",
+              "role": "button",
+              "description": "Icon button that opens the popup content."
+            },
+            "title": {
+              "element": "span",
+              "role": "text",
+              "required": false,
+              "description": "Optional bolded primary inline summary text."
+            },
+            "secondaryText": {
+              "element": "span-or-div",
+              "role": "text",
+              "required": false,
+              "description": "Optional secondary inline summary text."
+            }
+          }
+        },
+        "popup": {
+          "element": "div-or-popup",
+          "role": "dialog",
+          "required": false,
+          "description": "Popup surface revealed by the trigger. Positioned relative to the trigger according to placement.",
+          "children": {
+            "content": {
+              "element": "div-or-rich-content",
+              "role": "presentation",
+              "description": "Expanded inline message body rendered from the children prop."
+            }
+          }
+        }
+      }
+    }
+  }
+}

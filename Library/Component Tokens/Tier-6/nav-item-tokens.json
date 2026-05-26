@@ -1,0 +1,46 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static token mapping for NavItem (Sidebar sub-component). Uses real Figma variable names.",
+    "tier": "tier-6",
+    "source": "Schwarzgewalt Design System"
+  },
+  "componentKey": "nav_item",
+  "aliases": {
+    "nav-item/default/text": "color/utility/dark",
+    "nav-item/default/icon": "color/utility/dark",
+    "nav-item/hover/fill": "color/neutral/500",
+    "nav-item/hover/text": "color/utility/dark",
+    "nav-item/hover/icon": "color/utility/dark",
+    "nav-item/active/fill": "color/neutral/400",
+    "nav-item/active/text": "color/utility/dark",
+    "nav-item/active/icon": "color/utility/dark",
+    "nav-item/selected/fill": "color/neutral/600",
+    "nav-item/selected/text": "color/utility/dark",
+    "nav-item/selected/icon": "color/utility/dark",
+    "nav-item/focused/text": "color/utility/dark",
+    "nav-item/focused/icon": "color/utility/dark",
+    "nav-item/disabled/fill": "color/neutral/300",
+    "nav-item/disabled/text": "color/neutral/500",
+    "nav-item/disabled/icon": "color/neutral/500"
+  },
+  "sizes": {
+    "md": {
+      "paddingToken": "spacing/space/1",
+      "gapToken": "spacing/space/1",
+      "iconSizeToken": "icon/size/md",
+      "iconStrokeWeightToken": "icon/stroke/medium",
+      "cornerRadiusToken": "shape/corner/sm",
+      "textStyle": "B3 Regular",
+      "iconSize": 20
+    }
+  },
+  "variantAxes": {
+    "collapseMode": ["expanded", "collapsed"],
+    "state": ["default", "hover", "active", "selected", "focused", "disabled"]
+  },
+  "focusRing": {
+    "strokeToken": "color/primary/500",
+    "strokeWeightToken": "border/width/thick"
+  }
+}

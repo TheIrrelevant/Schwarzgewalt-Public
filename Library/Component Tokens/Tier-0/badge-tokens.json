@@ -1,0 +1,103 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Badge component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "badge",
+  "aliases": {
+    "badge/unlimited/subtle/fill": "accent-800",
+    "badge/unlimited/subtle/text": "accent-500",
+    "badge/unlimited/subtle/border": "accent-800",
+    "badge/unlimited/bold/fill": "accent-500",
+    "badge/unlimited/bold/text": "color-light",
+    "badge/unlimited/bold/border": "accent-600",
+    "badge/max-value/subtle/fill": "secondary-800",
+    "badge/max-value/subtle/text": "secondary-500",
+    "badge/max-value/subtle/border": "secondary-800",
+    "badge/max-value/bold/fill": "secondary-600",
+    "badge/max-value/bold/text": "color-light",
+    "badge/max-value/bold/border": "secondary-700",
+    "badge/discovery/subtle/fill": "primary-800",
+    "badge/discovery/subtle/text": "primary-500",
+    "badge/discovery/subtle/border": "primary-800",
+    "badge/discovery/bold/fill": "primary-500",
+    "badge/discovery/bold/text": "color-light",
+    "badge/discovery/bold/border": "primary-600",
+    "badge/warning/subtle/fill": "warning-800",
+    "badge/warning/subtle/text": "warning-500",
+    "badge/warning/subtle/border": "warning-800",
+    "badge/warning/bold/fill": "warning-500",
+    "badge/warning/bold/text": "color-light",
+    "badge/warning/bold/border": "warning-600",
+    "badge/danger/subtle/fill": "error-800",
+    "badge/danger/subtle/text": "error-500",
+    "badge/danger/subtle/border": "error-800",
+    "badge/danger/bold/fill": "error-500",
+    "badge/danger/bold/text": "color-light",
+    "badge/danger/bold/border": "error-600",
+    "badge/success/subtle/fill": "success-800",
+    "badge/success/subtle/text": "success-500",
+    "badge/success/subtle/border": "success-800",
+    "badge/success/bold/fill": "success-500",
+    "badge/success/bold/text": "color-light",
+    "badge/success/bold/border": "success-600",
+    "badge/inverse/subtle/fill": "color-dark",
+    "badge/inverse/subtle/text": "color-light",
+    "badge/inverse/subtle/border": "color-dark",
+    "badge/inverse/bold/fill": "color-dark",
+    "badge/inverse/bold/text": "color-light",
+    "badge/inverse/bold/border": "color-dark",
+    "badge/info/subtle/fill": "info-800",
+    "badge/info/subtle/text": "info-500",
+    "badge/info/subtle/border": "info-800",
+    "badge/info/bold/fill": "info-500",
+    "badge/info/bold/text": "color-light",
+    "badge/info/bold/border": "info-600",
+    "badge/neutral/subtle/fill": "neutral-800",
+    "badge/neutral/subtle/text": "neutral-500",
+    "badge/neutral/subtle/border": "neutral-800",
+    "badge/neutral/bold/fill": "neutral-600",
+    "badge/neutral/bold/text": "color-light",
+    "badge/neutral/bold/border": "neutral-700",
+    "badge/state/focused/focus-ring": "focus-ring-color",
+    "badge/state/disabled/fill": "neutral-100",
+    "badge/state/disabled/text": "neutral-400",
+    "badge/state/disabled/border": "outline"
+  },
+  "sizes": {
+    "sm": {
+      "paddingY": 4,
+      "paddingX": 6,
+      "gap": 4,
+      "iconSize": 12,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "paddingY": 8,
+      "paddingX": 12,
+      "gap": 8,
+      "iconSize": 16,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-1"
+    },
+    "lg": {
+      "paddingY": 12,
+      "paddingX": 16,
+      "gap": 8,
+      "iconSize": 20,
+      "textStyle": "B2 Regular",
+      "spacingToken": "space-2"
+    }
+  },
+  "shapes": {
+    "lozenge": {
+      "radius": 3
+    },
+    "badge": {
+      "radius": 999
+    }
+  }
+}

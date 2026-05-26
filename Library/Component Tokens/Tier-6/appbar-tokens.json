@@ -1,0 +1,109 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Static token mapping for Appbar shell. Uses real Figma variable names.",
+    "tier": "tier-6",
+    "source": "Schwarzgewalt Design System"
+  },
+  "componentKey": "appbar",
+  "skeleton": {
+    "root": {
+      "layout": "HORIZONTAL",
+      "paddingToken": "spacing/space/1",
+      "gapToken": "spacing/space/2",
+      "counterAxisAlignItems": "CENTER"
+    },
+    "left": {
+      "name": "Left",
+      "type": "SLOT",
+      "layout": "HORIZONTAL",
+      "sizing": "HUG",
+      "paddingToken": "spacing/space/1",
+      "gapToken": "spacing/space/1",
+      "counterAxisAlignItems": "CENTER"
+    },
+    "middle": {
+      "name": "Middle",
+      "type": "SLOT",
+      "layout": "HORIZONTAL",
+      "sizing": "HUG",
+      "counterAxisAlignItems": "CENTER"
+    },
+    "right": {
+      "name": "Right",
+      "type": "SLOT",
+      "layout": "HORIZONTAL",
+      "sizing": "HUG",
+      "paddingToken": "spacing/space/1",
+      "gapToken": "spacing/space/1",
+      "counterAxisAlignItems": "CENTER"
+    }
+  },
+  "slots": {
+    "left": {
+      "children": [
+        {
+          "name": "Logo",
+          "type": "IMAGE_FRAME",
+          "width": 200,
+          "height": 40
+        }
+      ]
+    },
+    "middle": {
+      "children": [
+        {
+          "name": "TextInput",
+          "type": "COMPONENT_INSTANCE",
+          "component": "TextInput",
+          "variant": "Size=md, Appearance=none, State=default, Monospaced=false"
+        }
+      ]
+    },
+    "right": {
+      "children": [
+        {
+          "name": "Avatar",
+          "type": "COMPONENT_INSTANCE",
+          "component": "Avatar",
+          "variant": "Shape=circle, Size=md, Status=online"
+        },
+        {
+          "name": "IconButton1",
+          "type": "COMPONENT_INSTANCE",
+          "component": "IconButton",
+          "variant": "Size=sm, Appearance=subtle, Outline=false, Shape=square, State=default",
+          "icon": "log-out"
+        },
+        {
+          "name": "IconButton2",
+          "type": "COMPONENT_INSTANCE",
+          "component": "IconButton",
+          "variant": "Size=sm, Appearance=subtle, Outline=false, Shape=square, State=default",
+          "icon": "hand-helping"
+        },
+        {
+          "name": "IconButton3",
+          "type": "COMPONENT_INSTANCE",
+          "component": "IconButton",
+          "variant": "Size=sm, Appearance=subtle, Outline=false, Shape=square, State=default",
+          "icon": "menu"
+        }
+      ]
+    }
+  },
+  "aliases": {
+    "appbar/solid/fill": "primary-500",
+    "appbar/transparent/fill": "transparent",
+    "appbar/padding-y": "space-1",
+    "appbar/padding-x": "space-1",
+    "appbar/gap": "space-2",
+    "appbar/left/padding": "space-1",
+    "appbar/left/gap": "space-1",
+    "appbar/right/padding": "space-1",
+    "appbar/right/gap": "space-1",
+    "appbar/logo/width": "space-full",
+    "appbar/logo/height": "space-4",
+    "appbar/logo/mobile-width": "space-4"
+  }
+}

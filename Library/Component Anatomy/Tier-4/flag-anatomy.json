@@ -1,0 +1,161 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Toast anatomy mapped to the Atlassian Design System flag component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Flag",
+  "componentKey": "flag",
+  "componentId": "tier4-flag",
+  "surfaceRole": "overlay",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Flag",
+    "references": [
+      "https://atlassian.design/components/flag/",
+      "https://unpkg.com/@atlaskit/flag@17.8.8/package.json",
+      "https://unpkg.com/@atlaskit/flag@17.8.8/dist/types/index.d.ts",
+      "https://unpkg.com/@atlaskit/flag@17.8.8/dist/types/types.d.ts"
+    ],
+    "note": "Schwarzgewalt Toast maps to Atlassian Flag. The public Flag API exposes title, optional description, optional actions, optional icon, appearance, and dismiss behavior."
+  },
+  "description": "A transient messaging surface used for confirmations, alerts, and acknowledgments that require minimal user interaction. In Atlassian terms this pattern is implemented as Flag, typically rendered within a flag group and composed from a heading, optional description, optional actions, and a dismiss affordance.",
+  "states": [
+    "default",
+    "expanded",
+    "dismissed"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "normal",
+      "values": [
+        "normal",
+        "info",
+        "success",
+        "warning",
+        "error"
+      ]
+    },
+    "iconMode": {
+      "default": "default-icon",
+      "values": [
+        "default-icon",
+        "custom-icon",
+        "no-icon"
+      ]
+    },
+    "description": {
+      "default": "true",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "actions": {
+      "default": "none",
+      "values": [
+        "none",
+        "single",
+        "multiple"
+      ]
+    },
+    "dismiss": {
+      "default": "true",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "leading-icon",
+      "type": "icon",
+      "required": false,
+      "position": "left",
+      "description": "Optional custom icon, or Atlassian default appearance-based icon when no custom icon is supplied."
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "position": "top",
+      "description": "Primary bold heading shown at the top of the flag."
+    },
+    {
+      "name": "description",
+      "type": "text-or-rich-content",
+      "required": false,
+      "position": "middle",
+      "description": "Optional secondary content displayed below the title."
+    },
+    {
+      "name": "actions",
+      "type": "action-list",
+      "required": false,
+      "position": "bottom",
+      "description": "Optional list of interactive actions shown beneath the content."
+    },
+    {
+      "name": "dismiss-button",
+      "type": "icon-button",
+      "required": false,
+      "position": "top-right",
+      "description": "Optional dismiss affordance used to remove the flag."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "alert-or-status",
+      "description": "Toast container rendered as a compact message card, typically inside a flag group stack.",
+      "children": {
+        "leadingIcon": {
+          "element": "span-or-icon",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional icon shown at the leading edge of the flag."
+        },
+        "content": {
+          "element": "div",
+          "role": "presentation",
+          "description": "Primary content column containing heading, optional description, and optional actions.",
+          "children": {
+            "title": {
+              "element": "h1-h6-or-div",
+              "role": "heading",
+              "description": "Primary heading content of the flag."
+            },
+            "description": {
+              "element": "div-or-p",
+              "role": "text",
+              "required": false,
+              "description": "Optional supporting text shown below the title."
+            },
+            "actions": {
+              "element": "div-or-list",
+              "role": "group",
+              "required": false,
+              "description": "Optional row or group of actionable controls.",
+              "children": {
+                "action": {
+                  "element": "button-or-link",
+                  "role": "button-or-link",
+                  "description": "Individual flag action."
+                }
+              }
+            }
+          }
+        },
+        "dismissButton": {
+          "element": "button",
+          "role": "button",
+          "required": false,
+          "description": "Optional dismiss control that closes the flag."
+        }
+      }
+    }
+  }
+}

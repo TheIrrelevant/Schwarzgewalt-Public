@@ -1,0 +1,99 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for EmptyState. 5 types (no-action/primary/primary-secondary/primary-secondary-accent/loading) x 2 Show Media (true/false). Slots: Media, ACT1/ACT2/ACT3 (Button), Spinner.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "empty_state",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "empty_state_skeleton",
+    "layout": "VERTICAL",
+    "spacing": "space-6",
+    "padding": "space-8"
+  },
+  "slots": {
+    "Media": {
+      "component": "placeholder",
+      "label": "Media",
+      "description": "Optional illustration or image placeholder"
+    },
+    "ACT1": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "primary",
+        "Outline": "false",
+        "Size": "md",
+        "State": "default"
+      },
+      "label": "Primary Action"
+    },
+    "ACT2": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "default",
+        "Outline": "false",
+        "Size": "md",
+        "State": "default"
+      },
+      "label": "Secondary Action"
+    },
+    "ACT3": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "default",
+        "Outline": "false",
+        "Size": "md",
+        "State": "default"
+      },
+      "label": "Accent Action"
+    },
+    "Spinner": {
+      "component": "spinner",
+      "defaultVariant": {},
+      "label": "Loading Indicator"
+    }
+  },
+  "variantAxes": ["Type", "Show Media"],
+  "typeMapping": {
+    "no-action": {
+      "visibleSlots": ["Media", "Header", "Description"],
+      "hideActions": true,
+      "hideSpinner": true
+    },
+    "primary": {
+      "visibleSlots": ["Media", "Header", "Description", "ACT1"],
+      "hideActions": false,
+      "hideSpinner": true
+    },
+    "primary-secondary": {
+      "visibleSlots": ["Media", "Header", "Description", "ACT1", "ACT2"],
+      "hideActions": false,
+      "hideSpinner": true
+    },
+    "primary-secondary-accent": {
+      "visibleSlots": ["Media", "Header", "Description", "ACT1", "ACT2", "ACT3"],
+      "hideActions": false,
+      "hideSpinner": true
+    },
+    "loading": {
+      "visibleSlots": ["Media", "Header", "Description", "Spinner"],
+      "hideActions": true,
+      "hideSpinner": false
+    }
+  },
+  "tokens": {
+    "header/text-style": "H4 Medium",
+    "description/text-style": "B3 Regular",
+    "header/fill": "color-dark",
+    "description/fill": "neutral-700",
+    "media/width": 160,
+    "media/height": 160,
+    "media/fill": "neutral-200",
+    "media/radius": "corner-md"
+  },
+  "aliases": {},
+  "sizes": {},
+  "shapes": {}
+}

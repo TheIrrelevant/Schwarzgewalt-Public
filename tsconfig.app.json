@@ -1,0 +1,49 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "types": [
+      "vite/client"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": true,
+    "paths": {
+      "@schwarzgewalt/library/*": [
+        "./Library/*"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "Engine",
+    "Library"
+  ],
+  "exclude": [
+    "src/**/*.test.ts",
+    "Library/**/*.test.ts",
+    "src/engine/ProductDesign/**",
+    "src/engine/figma-builder.ts",
+    "src/engine/figma-provider.ts",
+    "src/engine/CustomComponent/phase3-content/spawn-agent.ts",
+    "src/engine/CustomComponent/phase3-content/agent-runtime.ts"
+  ]
+}

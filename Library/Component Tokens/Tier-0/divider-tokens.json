@@ -1,0 +1,16 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Divider component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "divider",
+  "aliases": {
+    "divider/subtle/stroke": "neutral-700",
+    "divider/strong/stroke": "neutral-700",
+    "divider/state/disabled/stroke": "neutral-100"
+  },
+  "sizes": {},
+  "shapes": {}
+}

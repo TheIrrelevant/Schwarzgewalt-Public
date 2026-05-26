@@ -1,0 +1,45 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Spinner component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "spinner",
+  "aliases": {
+    "spinner/default/stroke": "neutral-500",
+    "spinner/success/stroke": "success-500",
+    "spinner/error/stroke": "error-500",
+    "spinner/state/disabled/stroke": "neutral-100"
+  },
+  "sizes": {
+    "sm": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "iconSize": 16,
+      "spinnerSize": 16,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "iconSize": 24,
+      "spinnerSize": 24,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-1"
+    },
+    "lg": {
+      "paddingY": 0,
+      "paddingX": 0,
+      "gap": 0,
+      "iconSize": 32,
+      "spinnerSize": 32,
+      "textStyle": "B2 Regular",
+      "spacingToken": "space-2"
+    }
+  },
+  "shapes": {}
+}

@@ -1,0 +1,164 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 EmptyState anatomy aligned to the Atlassian Design System empty state component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "EmptyState",
+  "componentKey": "empty_state",
+  "componentId": "tier4-empty-state",
+  "surfaceRole": "contained",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Empty state",
+    "references": [
+      "https://atlassian.design/components/empty-state/",
+      "https://unpkg.com/@atlaskit/empty-state@10.1.13/package.json",
+      "https://unpkg.com/@atlaskit/empty-state@10.1.13/dist/types/index.d.ts",
+      "https://unpkg.com/@atlaskit/empty-state@10.1.13/dist/types/types.d.ts"
+    ],
+    "note": "Atlassian Empty state exposes header, optional description, optional image or renderImage, up to three actions, width variants, and loading state."
+  },
+  "description": "A fallback content block shown when there is no data to display. Atlassian Empty state combines optional illustration media, a heading, supporting description, and one to three actions that guide the user toward the next step.",
+  "states": [
+    "default",
+    "loading"
+  ],
+  "variants": {
+    "width": {
+      "default": "wide",
+      "values": [
+        "narrow",
+        "wide"
+      ]
+    },
+    "headingSize": {
+      "default": "medium",
+      "values": [
+        "xsmall",
+        "medium"
+      ]
+    },
+    "imageMode": {
+      "default": "image-url",
+      "values": [
+        "none",
+        "image-url",
+        "render-image"
+      ]
+    },
+    "actions": {
+      "default": "primary-only",
+      "values": [
+        "none",
+        "primary-only",
+        "primary-secondary",
+        "primary-secondary-tertiary"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "media",
+      "type": "image-or-rendered-illustration",
+      "required": false,
+      "position": "top",
+      "description": "Optional visual shown above the heading. Atlassian supports either imageUrl or a renderImage callback."
+    },
+    {
+      "name": "header",
+      "type": "text",
+      "required": true,
+      "position": "center-top",
+      "description": "Primary heading that explains the empty state."
+    },
+    {
+      "name": "description",
+      "type": "text-or-rich-content",
+      "required": false,
+      "position": "center",
+      "description": "Optional supporting copy that explains why the state is empty or what to do next."
+    },
+    {
+      "name": "actions",
+      "type": "action-group",
+      "required": false,
+      "position": "bottom",
+      "description": "Optional button group containing primary, secondary, and tertiary actions."
+    },
+    {
+      "name": "loading-indicator",
+      "type": "spinner",
+      "required": false,
+      "position": "inside-actions",
+      "description": "Optional loading feedback shown next to the action group when isLoading is true."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "region",
+      "description": "Centered empty-state container that constrains overall width and stacks media, text, and actions vertically.",
+      "children": {
+        "media": {
+          "element": "img-or-custom-rendered-node",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional illustration or image shown above the textual content."
+        },
+        "content": {
+          "element": "div",
+          "role": "presentation",
+          "description": "Main content stack containing heading, description, and actions.",
+          "children": {
+            "header": {
+              "element": "h1-h6",
+              "role": "heading",
+              "description": "Primary heading text of the empty state."
+            },
+            "description": {
+              "element": "div-or-p",
+              "role": "text",
+              "required": false,
+              "description": "Optional supporting descriptive content."
+            },
+            "actions": {
+              "element": "div-or-group",
+              "role": "group",
+              "required": false,
+              "description": "Optional action area containing up to three actions and optional loading feedback.",
+              "children": {
+                "primaryAction": {
+                  "element": "button-or-link",
+                  "role": "button-or-link",
+                  "required": false,
+                  "description": "Primary call-to-action for the empty state."
+                },
+                "secondaryAction": {
+                  "element": "button-or-link",
+                  "role": "button-or-link",
+                  "required": false,
+                  "description": "Secondary supporting action."
+                },
+                "tertiaryAction": {
+                  "element": "button-or-link",
+                  "role": "button-or-link",
+                  "required": false,
+                  "description": "Optional tertiary action, often linking to documentation or an external resource."
+                },
+                "loadingIndicator": {
+                  "element": "span-or-spinner",
+                  "role": "status",
+                  "required": false,
+                  "description": "Optional spinner shown while an action is in progress."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

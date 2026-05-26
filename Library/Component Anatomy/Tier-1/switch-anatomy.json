@@ -1,0 +1,128 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 1 Switch anatomy mapped to the Atlassian Design System toggle component.",
+    "tier": "tier-1",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Switch",
+  "componentKey": "switch",
+  "componentId": "tier1-switch",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Toggle",
+    "references": [
+      "https://atlassian.design/components/toggle",
+      "https://unpkg.com/@atlaskit/toggle@15.2.12/dist/types/toggle.d.ts",
+      "https://unpkg.com/@atlaskit/toggle@15.2.12/dist/types/types.d.ts",
+      "https://unpkg.com/@atlaskit/toggle@15.2.12/dist/esm/toggle.js"
+    ]
+  },
+  "description": "A binary action control that switches between enabled and disabled states. Atlassian exposes this pattern as Toggle; Schwarzgewalt Tier 1 Switch mirrors that switch-style checkbox anatomy.",
+  "states": [
+    "unchecked",
+    "checked",
+    "hover",
+    "focused",
+    "loading",
+    "disabled"
+  ],
+  "variants": {
+    "size": {
+      "default": "regular",
+      "values": [
+        "regular",
+        "large"
+      ]
+    },
+    "label": {
+      "default": "hidden",
+      "values": [
+        "hidden",
+        "visible"
+      ]
+    },
+    "description": {
+      "default": "none",
+      "values": [
+        "none",
+        "described"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "input",
+      "type": "checkbox-input",
+      "required": true,
+      "position": "inside",
+      "description": "Native checkbox control that owns the checked state and accessibility semantics."
+    },
+    {
+      "name": "label",
+      "type": "visually-hidden-text",
+      "required": false,
+      "position": "inside",
+      "description": "Optional hidden text associated to the control for assistive technologies."
+    },
+    {
+      "name": "on-indicator",
+      "type": "icon-or-spinner",
+      "required": true,
+      "position": "left",
+      "description": "Left-side state indicator shown when the toggle is checked."
+    },
+    {
+      "name": "off-indicator",
+      "type": "icon-or-spinner",
+      "required": true,
+      "position": "right",
+      "description": "Right-side state indicator shown when the toggle is unchecked."
+    },
+    {
+      "name": "loading-announcement",
+      "type": "visually-hidden-status",
+      "required": false,
+      "position": "inside",
+      "description": "Hidden loading announcement used when the toggle loads without a visible label."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "label",
+      "role": "switch",
+      "description": "Interactive switch wrapper. The visible track and thumb are drawn through the styled root while the native checkbox drives state and focus behavior.",
+      "children": {
+        "labelText": {
+          "element": "span",
+          "role": "text",
+          "required": false,
+          "description": "Optional hidden text node associated with the input through aria-labelledby."
+        },
+        "input": {
+          "element": "input",
+          "role": "checkbox",
+          "description": "Native checkbox input carrying checked, disabled, description, and form semantics."
+        },
+        "onIndicator": {
+          "element": "span",
+          "role": "presentation",
+          "description": "Left icon container showing check or loading feedback for the checked state."
+        },
+        "offIndicator": {
+          "element": "span",
+          "role": "presentation",
+          "description": "Right icon container showing close or loading feedback for the unchecked state."
+        },
+        "loadingAnnouncement": {
+          "element": "span",
+          "role": "status",
+          "required": false,
+          "description": "Visually hidden loading announcement rendered when loading and no label text is present."
+        }
+      }
+    }
+  }
+}

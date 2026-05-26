@@ -1,0 +1,131 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 1 IconButton anatomy aligned to Atlassian Design System icon button structure.",
+    "tier": "tier-1",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "IconButton",
+  "componentKey": "icon_button",
+  "componentId": "tier1-icon-button",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/button/icon-button",
+      "https://unpkg.com/@atlaskit/button@23.10.0/dist/types/new-button/variants/icon/types.d.ts",
+      "https://unpkg.com/@atlaskit/button@23.10.0/dist/esm/new-button/variants/icon/button.js",
+      "https://unpkg.com/@atlaskit/button@23.10.0/dist/esm/new-button/variants/shared/button-base.js"
+    ]
+  },
+  "description": "An icon-only action primitive for common and recognizable commands where space is limited. Atlassian's icon button uses a pressable root, a single icon slot, a required accessible label, and an optional tooltip wrapper.",
+  "states": [
+    "default",
+    "hover",
+    "active",
+    "focused",
+    "selected",
+    "loading",
+    "disabled"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "default",
+      "values": [
+        "default",
+        "primary",
+        "discovery",
+        "subtle"
+      ]
+    },
+    "spacing": {
+      "default": "default",
+      "values": [
+        "default",
+        "compact"
+      ]
+    },
+    "shape": {
+      "default": "default",
+      "values": [
+        "default",
+        "circle"
+      ]
+    },
+    "tooltip": {
+      "default": "disabled",
+      "values": [
+        "disabled",
+        "enabled"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "icon",
+      "type": "icon",
+      "required": true,
+      "position": "center",
+      "description": "Primary visible icon content."
+    },
+    {
+      "name": "accessible-label",
+      "type": "visually-hidden-text",
+      "required": true,
+      "position": "inside",
+      "description": "Required non-visual label exposed to assistive technologies."
+    },
+    {
+      "name": "loading-overlay",
+      "type": "spinner-overlay",
+      "required": false,
+      "position": "center",
+      "description": "Spinner overlay shown while the icon button is loading."
+    },
+    {
+      "name": "tooltip",
+      "type": "tooltip",
+      "required": false,
+      "position": "floating",
+      "description": "Optional tooltip shown when tooltip behavior is enabled."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "button",
+      "role": "button",
+      "description": "Interactive pressable root that carries appearance, spacing, shape, selection, disabled, and loading behavior.",
+      "children": {
+        "icon": {
+          "element": "span",
+          "role": "presentation",
+          "description": "Visible icon content wrapper."
+        },
+        "accessibleLabel": {
+          "element": "span",
+          "role": "text",
+          "description": "Visually hidden text node that provides the accessible name."
+        },
+        "loadingOverlay": {
+          "element": "span",
+          "role": "presentation",
+          "required": false,
+          "description": "Absolute overlay container that renders a spinner while loading."
+        },
+        "loadingAnnouncement": {
+          "element": "span",
+          "role": "status",
+          "required": false,
+          "description": "Visually hidden loading announcement used when the loading state needs accessible text."
+        },
+        "tooltipOverlay": {
+          "element": "div",
+          "role": "tooltip",
+          "required": false,
+          "description": "Floating tooltip surface associated with the trigger when tooltip behavior is enabled."
+        }
+      }
+    }
+  }
+}

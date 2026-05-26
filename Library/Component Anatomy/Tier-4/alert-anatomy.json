@@ -1,0 +1,89 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Alert anatomy mapped to the Atlassian Design System banner component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Alert",
+  "componentKey": "alert",
+  "componentId": "tier4-alert",
+  "surfaceRole": "contained",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Banner",
+    "references": [
+      "https://atlassian.design/components/banner/",
+      "https://unpkg.com/@atlaskit/banner@14.0.25/package.json",
+      "https://unpkg.com/@atlaskit/banner@14.0.25/dist/types/index.d.ts",
+      "https://unpkg.com/@atlaskit/banner@14.0.25/dist/types/components/banner.d.ts"
+    ],
+    "note": "Schwarzgewalt Alert maps to Atlassian Banner. The public Banner API exposes appearance, optional icon, and children content. Separate dismiss or action slots are not part of the published Banner props surface."
+  },
+  "description": "A prominent top-of-screen message surface used for announcement, warning, or error communication. In Atlassian terms this pattern is implemented as Banner, which presents an optional leading icon beside a freeform content area that may itself contain text and links.",
+  "states": [
+    "default"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "announcement",
+      "values": [
+        "announcement",
+        "warning",
+        "error"
+      ]
+    },
+    "leadingIcon": {
+      "default": "true",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "contentMode": {
+      "default": "text",
+      "values": [
+        "text",
+        "text-with-inline-link",
+        "rich-content"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "leading-icon",
+      "type": "icon",
+      "required": false,
+      "position": "left",
+      "description": "Optional icon rendered before the main banner content."
+    },
+    {
+      "name": "content",
+      "type": "text-or-rich-content",
+      "required": true,
+      "position": "center",
+      "description": "Primary message content shown next to the icon. Atlassian Banner allows text content and can include inline links inside this region."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "status",
+      "description": "Prominent full-width banner container rendered at the top of the screen.",
+      "children": {
+        "leadingIcon": {
+          "element": "span-or-icon",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional icon placed before the message content."
+        },
+        "content": {
+          "element": "div-or-span",
+          "role": "text",
+          "description": "Primary message body. This region may include plain text, inline links, or richer content passed through the children prop."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Breadcrumb anatomy aligned to the Atlassian Design System breadcrumbs component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Breadcrumb",
+  "componentKey": "breadcrumb",
+  "componentId": "tier4-breadcrumb",
+  "surfaceRole": "none",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Breadcrumbs",
+    "references": [
+      "https://atlassian.design/components/breadcrumbs/",
+      "https://unpkg.com/@atlaskit/breadcrumbs@15.3.21/package.json",
+      "https://unpkg.com/@atlaskit/breadcrumbs@15.3.21/dist/types-ts4.5/types.d.ts"
+    ],
+    "note": "Atlassian Breadcrumbs exposes a navigation wrapper, breadcrumb items, optional ellipsis collapse, truncation behavior, and optional icons before or after each breadcrumb label."
+  },
+  "description": "A navigation trail used to show the user's current location within a hierarchy. Atlassian Breadcrumbs arranges breadcrumb items inside a navigation region and can collapse intermediate items behind an ellipsis when the trail grows beyond the configured maximum.",
+  "states": [
+    "default",
+    "collapsed",
+    "expanded"
+  ],
+  "variants": {
+    "collapseMode": {
+      "default": "auto",
+      "values": [
+        "auto",
+        "expanded"
+      ]
+    },
+    "leadingIcon": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "trailingIcon": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "truncation": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "items",
+      "type": "breadcrumb-item-list",
+      "required": true,
+      "position": "inline",
+      "description": "Ordered breadcrumb trail rendered inside the navigation region."
+    },
+    {
+      "name": "ellipsis-trigger",
+      "type": "icon-button",
+      "required": false,
+      "position": "middle",
+      "description": "Optional collapsed-state trigger used to reveal hidden intermediate breadcrumb items."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "nav",
+      "role": "navigation",
+      "description": "Navigation region that contains the breadcrumb trail and exposes an accessible label for the location path.",
+      "children": {
+        "list": {
+          "element": "ol-or-div",
+          "role": "list",
+          "description": "Inline breadcrumb trail container.",
+          "children": {
+            "item": {
+              "element": "li-or-div",
+              "role": "listitem",
+              "description": "Single breadcrumb item in the trail.",
+              "children": {
+                "link": {
+                  "element": "a-or-button",
+                  "role": "link-or-button",
+                  "description": "Interactive breadcrumb label that navigates to a parent or current location."
+                },
+                "iconBefore": {
+                  "element": "span-or-icon",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Optional icon shown before the breadcrumb text."
+                },
+                "iconAfter": {
+                  "element": "span-or-icon",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Optional icon shown after the breadcrumb text."
+                }
+              }
+            },
+            "ellipsisItem": {
+              "element": "button",
+              "role": "button",
+              "required": false,
+              "description": "Collapsed breadcrumb trigger that replaces hidden intermediate items until expanded."
+            }
+          }
+        }
+      }
+    }
+  }
+}

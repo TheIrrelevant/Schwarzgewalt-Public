@@ -1,0 +1,241 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Pagination. Defines slot-to-component bindings and variant-to-child-property mappings. No token aliases — all styling inherited from child components (Button, IconButton).",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "pagination",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "pagination_skeleton",
+    "layout": "HORIZONTAL",
+    "spacing": "space-2",
+    "slots": [
+      "PreviousSlot",
+      "Page1Slot",
+      "Page2Slot",
+      "Page3Slot",
+      "Page4Slot",
+      "Page5Slot",
+      "NextSlot"
+    ]
+  },
+  "slots": {
+    "PreviousSlot": {
+      "component": "icon-button",
+      "defaultVariant": {
+        "Size": "md",
+        "Appearance": "subtle",
+        "Outline": "false",
+        "Shape": "square",
+        "State": "default"
+      },
+      "icon": "chevron-left"
+    },
+    "Page1Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Size": "md",
+        "Appearance": "default",
+        "Outline": "true",
+        "State": "default",
+        "Show Leading Icon": "false",
+        "Show Trailing Icon": "false"
+      },
+      "label": "1"
+    },
+    "Page2Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Size": "md",
+        "Appearance": "subtle",
+        "Outline": "false",
+        "State": "default",
+        "Show Leading Icon": "false",
+        "Show Trailing Icon": "false"
+      },
+      "label": "2"
+    },
+    "Page3Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Size": "md",
+        "Appearance": "subtle",
+        "Outline": "false",
+        "State": "default",
+        "Show Leading Icon": "false",
+        "Show Trailing Icon": "false"
+      },
+      "label": "3"
+    },
+    "Page4Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Size": "md",
+        "Appearance": "subtle",
+        "Outline": "false",
+        "State": "default",
+        "Show Leading Icon": "false",
+        "Show Trailing Icon": "false"
+      },
+      "label": "4"
+    },
+    "Page5Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Size": "md",
+        "Appearance": "subtle",
+        "Outline": "false",
+        "State": "default",
+        "Show Leading Icon": "false",
+        "Show Trailing Icon": "false"
+      },
+      "label": "5"
+    },
+    "NextSlot": {
+      "component": "icon-button",
+      "defaultVariant": {
+        "Size": "md",
+        "Appearance": "subtle",
+        "Outline": "false",
+        "Shape": "square",
+        "State": "default"
+      },
+      "icon": "chevron-right"
+    }
+  },
+  "variantAxes": [
+    "Navigation",
+    "Range"
+  ],
+  "navigationMapping": {
+    "first-page": {
+      "PreviousSlot": {
+        "State": "disabled"
+      },
+      "Page1Slot": {
+        "Appearance": "default",
+        "Outline": "true"
+      },
+      "Page2Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page3Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page4Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page5Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "NextSlot": {
+        "State": "default"
+      }
+    },
+    "middle": {
+      "PreviousSlot": {
+        "State": "default"
+      },
+      "Page1Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page2Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page3Slot": {
+        "Appearance": "default",
+        "Outline": "true"
+      },
+      "Page4Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page5Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "NextSlot": {
+        "State": "default"
+      }
+    },
+    "last-page": {
+      "PreviousSlot": {
+        "State": "default"
+      },
+      "Page1Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page2Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page3Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page4Slot": {
+        "Appearance": "subtle",
+        "Outline": "false"
+      },
+      "Page5Slot": {
+        "Appearance": "default",
+        "Outline": "true"
+      },
+      "NextSlot": {
+        "State": "disabled"
+      }
+    }
+  },
+  "rangeMapping": {
+    "full": {
+      "_visibleSlots": [
+        "PreviousSlot",
+        "Page1Slot",
+        "Page2Slot",
+        "Page3Slot",
+        "Page4Slot",
+        "Page5Slot",
+        "NextSlot"
+      ],
+      "_labels": {
+        "Page1Slot": "1",
+        "Page2Slot": "2",
+        "Page3Slot": "3",
+        "Page4Slot": "4",
+        "Page5Slot": "5"
+      }
+    },
+    "collapsed": {
+      "_visibleSlots": [
+        "PreviousSlot",
+        "Page1Slot",
+        "Page2Slot",
+        "Page3Slot",
+        "Page4Slot",
+        "Page5Slot",
+        "NextSlot"
+      ],
+      "_labels": {
+        "Page1Slot": "1",
+        "Page2Slot": "2",
+        "Page3Slot": "3",
+        "Page4Slot": "...",
+        "Page5Slot": "10"
+      },
+      "Page4Slot": {
+        "_isEllipsis": true
+      }
+    }
+  },
+  "aliases": {},
+  "sizes": {}
+}

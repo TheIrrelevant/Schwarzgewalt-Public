@@ -1,0 +1,128 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 0 Badge anatomy mapped to the Atlassian Design System lozenge component.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Badge",
+  "componentKey": "badge",
+  "componentId": "tier0-badge",
+  "surfaceRole": "inline",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Lozenge",
+    "references": [
+      "https://atlassian.design/components/lozenge"
+    ]
+  },
+  "description": "A compact visual status indicator. Atlassian exposes this pattern as Lozenge; the Schwarzgewalt Tier 0 Badge should mirror that text-first anatomy.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "disabled"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "subtle",
+      "values": [
+        "subtle",
+        "bold"
+      ]
+    },
+    "tone": {
+      "default": "neutral",
+      "values": [
+        "unlimited",
+        "max-value",
+        "discovery",
+        "warning",
+        "danger",
+        "success",
+        "inverse",
+        "info",
+        "neutral"
+      ]
+    },
+    "leadingIcon": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "trailingMetric": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "maxWidthMode": {
+      "default": "auto",
+      "values": [
+        "auto",
+        "default-max",
+        "custom-max"
+      ]
+    },
+    "type": {
+      "default": "lozenge",
+      "values": [
+        "lozenge",
+        "badge"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "leading-icon",
+      "type": "icon",
+      "required": false,
+      "position": "left",
+      "description": "Optional icon rendered before the label."
+    },
+    {
+      "name": "label",
+      "type": "text",
+      "required": true,
+      "position": "center",
+      "description": "Visible badge label."
+    },
+    {
+      "name": "trailing-metric",
+      "type": "text",
+      "required": false,
+      "position": "right",
+      "description": "Optional trailing numeric or status metric."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "span",
+      "role": "status",
+      "description": "Inline rounded auto-layout container that carries tone, appearance, and optional leading/trailing content.",
+      "children": {
+        "leadingIcon": {
+          "element": "span-or-icon",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional icon shown before the label."
+        },
+        "label": {
+          "element": "span",
+          "role": "text",
+          "description": "Single-line visible text content."
+        },
+        "trailingMetric": {
+          "element": "span",
+          "role": "text",
+          "required": false,
+          "description": "Optional trailing metric or count rendered after the label."
+        }
+      }
+    }
+  }
+}

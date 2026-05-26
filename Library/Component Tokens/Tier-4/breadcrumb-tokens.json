@@ -1,0 +1,200 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Breadcrumb. 10 Link items with / text separators. 6 variants: full, collapse-start, collapse-end, collapse-mid, icon-start, icon-end.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "breadcrumb",
+  "class": "composite",
+  "skeleton": {
+    "layout": "HORIZONTAL",
+    "spacing": "space-1"
+  },
+  "slots": {
+    "Item1Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 1"
+    },
+    "Item2Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 2"
+    },
+    "Item3Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 3"
+    },
+    "Item4Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 4"
+    },
+    "Item5Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 5"
+    },
+    "Item6Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 6"
+    },
+    "Item7Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 7"
+    },
+    "Item8Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 8"
+    },
+    "Item9Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 9"
+    },
+    "Item10Slot": {
+      "component": "Link",
+      "defaultVariant": {
+        "State": "default"
+      },
+      "label": "Item 10"
+    }
+  },
+  "variantAxes": [
+    "Type"
+  ],
+  "separator": "/",
+  "typeMapping": {
+    "full": {
+      "_visibleSlots": [
+        "Item1Slot",
+        "Item2Slot",
+        "Item3Slot",
+        "Item4Slot",
+        "Item5Slot",
+        "Item6Slot",
+        "Item7Slot",
+        "Item8Slot",
+        "Item9Slot",
+        "Item10Slot"
+      ],
+      "_disabledSlot": "Item10Slot"
+    },
+    "collapse-start": {
+      "_visibleSlots": [
+        "Item1Slot",
+        "Item4Slot",
+        "Item5Slot",
+        "Item6Slot",
+        "Item7Slot",
+        "Item8Slot",
+        "Item9Slot",
+        "Item10Slot"
+      ],
+      "_labels": {
+        "Item1Slot": "..."
+      },
+      "_disabledSlot": "Item10Slot"
+    },
+    "collapse-end": {
+      "_visibleSlots": [
+        "Item1Slot",
+        "Item2Slot",
+        "Item3Slot",
+        "Item4Slot",
+        "Item5Slot",
+        "Item6Slot",
+        "Item7Slot",
+        "Item10Slot"
+      ],
+      "_labels": {
+        "Item10Slot": "..."
+      },
+      "_disabledSlot": "Item7Slot"
+    },
+    "collapse-mid": {
+      "_visibleSlots": [
+        "Item1Slot",
+        "Item2Slot",
+        "Item3Slot",
+        "Item4Slot",
+        "Item8Slot",
+        "Item9Slot",
+        "Item10Slot"
+      ],
+      "_labels": {
+        "Item4Slot": "..."
+      },
+      "_disabledSlot": "Item10Slot"
+    },
+    "icon-start": {
+      "_visibleSlots": [
+        "Item1Slot",
+        "Item2Slot",
+        "Item3Slot",
+        "Item4Slot",
+        "Item5Slot",
+        "Item6Slot",
+        "Item7Slot",
+        "Item8Slot",
+        "Item9Slot",
+        "Item10Slot"
+      ],
+      "_disabledSlot": "Item10Slot",
+      "_icons": {
+        "Item1Slot": {
+          "position": "leading",
+          "icon": "folder",
+          "strokeToken": "info-500"
+        }
+      }
+    },
+    "icon-end": {
+      "_visibleSlots": [
+        "Item1Slot",
+        "Item2Slot",
+        "Item3Slot",
+        "Item4Slot",
+        "Item5Slot",
+        "Item6Slot",
+        "Item7Slot",
+        "Item8Slot",
+        "Item9Slot",
+        "Item10Slot"
+      ],
+      "_disabledSlot": "Item10Slot",
+      "_icons": {
+        "Item10Slot": {
+          "position": "trailing",
+          "icon": "external-link",
+          "strokeToken": "info-200"
+        }
+      }
+    }
+  },
+  "aliases": {},
+  "sizes": {}
+}

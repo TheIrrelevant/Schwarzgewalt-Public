@@ -1,0 +1,232 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 6 Appbar anatomy aligned to Atlassian navigation-system top navigation shells.",
+    "tier": "tier-6",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Appbar",
+  "componentKey": "appbar",
+  "componentId": "tier6-appbar",
+  "surfaceRole": "persistent",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "TopNav + top-nav-items + AtlassianNavigation",
+    "references": [
+      "https://atlassian.design/components/navigation-system/",
+      "https://atlassian.design/components/navigation-system/layout/",
+      "https://atlassian.design/components/atlassian-navigation/",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/package.json",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/ui/page-layout/top-nav/top-nav.d.ts",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/ui/page-layout/top-nav/top-nav-start.d.ts",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/ui/page-layout/top-nav/top-nav-middle.d.ts",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/ui/page-layout/top-nav/top-nav-end.d.ts",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/entry-points/top-nav-items/index.d.ts",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/ui/top-nav-items/app-switcher.d.ts",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/ui/top-nav-items/search.d.ts",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/ui/top-nav-items/create-button.d.ts",
+      "https://unpkg.com/@atlaskit/navigation-system@7.1.0/dist/types/ui/top-nav-items/end-item.d.ts",
+      "https://unpkg.com/@atlaskit/atlassian-navigation@3.0.2/report.api.md"
+    ],
+    "note": "Schwarzgewalt Appbar maps to Atlassian's current TopNav layout shell and top-nav-items catalog, with the older AtlassianNavigation package used to validate product-home, search, create, and end-action groupings."
+  },
+  "description": "A global horizontal application shell used to expose brand context, app switching, side navigation controls, search, create actions, and utility actions. Atlassian models this through a top navigation area split into start, middle, and end regions, with responsive overflow behavior for end actions on smaller viewports.",
+  "states": [
+    "default",
+    "hovered-item",
+    "focused-item",
+    "search-active",
+    "overflow-open"
+  ],
+  "variants": {
+    "layout": {
+      "default": "desktop",
+      "values": [
+        "desktop",
+        "compact"
+      ]
+    },
+    "startContent": {
+      "default": "toggle-logo",
+      "values": [
+        "logo-only",
+        "toggle-logo",
+        "switcher-logo"
+      ]
+    },
+    "middleContent": {
+      "default": "search-create",
+      "values": [
+        "none",
+        "search-only",
+        "search-create"
+      ]
+    },
+    "endContent": {
+      "default": "full",
+      "values": [
+        "full",
+        "compact",
+        "overflow"
+      ]
+    },
+    "brandType": {
+      "default": "product-home",
+      "values": [
+        "product-home",
+        "custom-logo",
+        "custom-title"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "side-nav-toggle",
+      "type": "icon-button",
+      "required": false,
+      "position": "start",
+      "description": "Optional toggle control for showing or collapsing the sidebar."
+    },
+    {
+      "name": "brand",
+      "type": "logo-or-product-home",
+      "required": true,
+      "position": "start",
+      "description": "Primary brand or product identity surface."
+    },
+    {
+      "name": "app-switcher",
+      "type": "icon-button-trigger",
+      "required": false,
+      "position": "start",
+      "description": "Optional trigger for switching between applications or workspaces."
+    },
+    {
+      "name": "search",
+      "type": "search-trigger-or-field",
+      "required": false,
+      "position": "middle",
+      "description": "Search affordance placed first in the middle region."
+    },
+    {
+      "name": "create-button",
+      "type": "primary-action",
+      "required": false,
+      "position": "middle",
+      "description": "Primary create action rendered after search in the middle region."
+    },
+    {
+      "name": "end-actions",
+      "type": "icon-action-group",
+      "required": false,
+      "position": "end",
+      "description": "Collection of utility actions such as notifications, help, profile, settings, or login."
+    },
+    {
+      "name": "overflow-trigger",
+      "type": "icon-button",
+      "required": false,
+      "position": "end",
+      "description": "Responsive trigger that reveals hidden end actions in a popup when space is constrained."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "header-or-nav",
+      "role": "navigation",
+      "description": "Global top shell rendered by TopNav or legacy AtlassianNavigation. It coordinates branding, search, primary actions, utility actions, and responsive overflow.",
+      "children": {
+        "start": {
+          "element": "div",
+          "role": "presentation",
+          "description": "Inline-start region rendered by TopNavStart.",
+          "children": {
+            "sideNavToggle": {
+              "element": "button",
+              "role": "button",
+              "required": false,
+              "description": "Optional icon button that toggles the sidebar shell."
+            },
+            "appSwitcher": {
+              "element": "button",
+              "role": "button",
+              "required": false,
+              "description": "Optional trigger for product or workspace switching."
+            },
+            "brand": {
+              "element": "a-or-button-or-div",
+              "role": "link-or-button-or-img",
+              "description": "Primary product home, custom logo, or custom title region."
+            }
+          }
+        },
+        "middle": {
+          "element": "div",
+          "role": "presentation",
+          "required": false,
+          "description": "Middle region rendered by TopNavMiddle. Search is expected first, followed by the create action when present.",
+          "children": {
+            "search": {
+              "element": "button-or-search-field",
+              "role": "searchbox-or-button",
+              "required": false,
+              "description": "Search affordance with leading icon and optional trailing element."
+            },
+            "createButton": {
+              "element": "button",
+              "role": "button",
+              "required": false,
+              "description": "Optional primary create action."
+            }
+          }
+        },
+        "end": {
+          "element": "div",
+          "role": "presentation",
+          "required": false,
+          "description": "Inline-end region rendered by TopNavEnd. On smaller viewports, excess actions move into an overflow popup.",
+          "children": {
+            "actionList": {
+              "element": "ul-or-div",
+              "role": "list",
+              "description": "Visible utility action cluster for end items such as notifications, help, profile, settings, or login.",
+              "children": {
+                "action": {
+                  "element": "button",
+                  "role": "button",
+                  "description": "Single end action rendered as an icon button or wrapped trigger.",
+                  "children": {
+                    "icon": {
+                      "element": "span-or-icon",
+                      "role": "presentation",
+                      "description": "Action glyph."
+                    },
+                    "badge": {
+                      "element": "span-or-badge",
+                      "role": "presentation",
+                      "required": false,
+                      "description": "Optional count or status marker shown on actions such as notifications."
+                    }
+                  }
+                }
+              }
+            },
+            "overflowTrigger": {
+              "element": "button",
+              "role": "button",
+              "required": false,
+              "description": "Responsive trigger that opens a popup containing hidden end actions."
+            },
+            "overflowSurface": {
+              "element": "div-or-popup",
+              "role": "menu-or-dialog",
+              "required": false,
+              "description": "Popup surface that contains end actions when the bar collapses into overflow."
+            }
+          }
+        }
+      }
+    }
+  }
+}

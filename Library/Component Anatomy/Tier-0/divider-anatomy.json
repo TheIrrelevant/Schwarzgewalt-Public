@@ -1,0 +1,64 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 0 Divider anatomy using the closest Atlassian-compatible separator primitive.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Divider",
+  "componentKey": "divider",
+  "componentId": "tier0-divider",
+  "surfaceRole": "none",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "approximation",
+    "sourceComponent": "Separator primitive",
+    "references": [
+      "/Users/yamacozkan/Desktop/Kraftreich/DasRheingold/GITHUB/Schwarzgewalt/Library/Design System/atlassian-design.json"
+    ],
+    "note": "A dedicated public Atlassian Design System divider/separator component page was not found during this pass."
+  },
+  "description": "A simple visual separator line with horizontal or vertical orientation.",
+  "states": [
+    "default"
+  ],
+  "variants": {
+    "orientation": {
+      "default": "horizontal",
+      "values": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    "appearance": {
+      "default": "subtle",
+      "values": [
+        "subtle",
+        "strong"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "rule",
+      "type": "line",
+      "required": true,
+      "position": "center",
+      "description": "Visible separator stroke."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div-or-hr",
+      "role": "separator",
+      "description": "Semantic separator root with orientation applied through layout rules.",
+      "children": {
+        "rule": {
+          "element": "div-or-hr",
+          "role": "separator",
+          "description": "Single rendered line."
+        }
+      }
+    }
+  }
+}

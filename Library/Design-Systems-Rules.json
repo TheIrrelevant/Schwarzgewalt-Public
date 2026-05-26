@@ -1,0 +1,190 @@
+{
+    "_metadata": {
+        "type": "design-rules",
+        "description": "Cross-system design rules and conventions"
+    },
+    "systemName": "Design-Systems-Index",
+    "version": "1.2.0",
+    "systems": {
+        "adobe-spectrum": {
+            "name": "Spectrum",
+            "description": "Four platform scales",
+            "path": "./Design System/adobe-spectrum.json"
+        },
+        "airbnb-dls": {
+            "name": "DLS (Design Language System)",
+            "description": "Rounded corners throughout",
+            "path": "./Design System/airbnb-dls.json"
+        },
+        "ant-design": {
+            "name": "Ant Design",
+            "description": "Clean, business-oriented aesthetic",
+            "path": "./Design System/ant-design.json"
+        },
+        "apple-hig": {
+            "name": "Human Interface Guidelines",
+            "description": "Vibrancy and translucent materials",
+            "path": "./Design System/apple-hig.json"
+        },
+        "atlassian-design": {
+            "name": "Atlassian Design System",
+            "description": "Playful spot illustrations",
+            "path": "./Design System/atlassian-design.json"
+        },
+        "aus-gov-design": {
+            "name": "Australian Government Design System (GOLD)",
+            "description": "Plain English content guidelines",
+            "path": "./Design System/aus-gov-design.json"
+        },
+        "bootstrap": {
+            "name": "Bootstrap",
+            "description": "12-column responsive grid",
+            "path": "./Design System/bootstrap.json"
+        },
+        "carbon-design": {
+            "name": "Carbon Design System",
+            "description": "2x grid system",
+            "path": "./Design System/carbon-design.json"
+        },
+        "chakra-ui": {
+            "name": "Chakra UI",
+            "description": "Composable component architecture",
+            "path": "./Design System/chakra-ui.json"
+        },
+        "discord-design": {
+            "name": "Discord (Design Language)",
+            "description": "Dark mode as default",
+            "path": "./Design System/discord-design.json"
+        },
+        "figma-ui": {
+            "name": "Figma UI / FigJam UI",
+            "description": "Compact, tool-dense interface",
+            "path": "./Design System/figma-ui.json"
+        },
+        "fluent-design": {
+            "name": "Fluent Design System",
+            "description": "Acrylic material (frosted glass blur)",
+            "path": "./Design System/fluent-design.json"
+        },
+        "govuk-design": {
+            "name": "GOV.UK Design System",
+            "description": "Radically simple, no-decoration",
+            "path": "./Design System/govuk-design.json"
+        },
+        "linear-design": {
+            "name": "Linear (Design Language)",
+            "description": "Glass-morphism and subtle gradients",
+            "path": "./Design System/linear-design.json"
+        },
+        "mantine": {
+            "name": "Mantine",
+            "description": "Built-in form management",
+            "path": "./Design System/mantine.json"
+        },
+        "material-design-3": {
+            "name": "Material Design 3 (Material You)",
+            "description": "Dynamic color with tonal color palettes",
+            "path": "./Design System/material-design-3.json"
+        },
+        "mui": {
+            "name": "MUI (Material UI)",
+            "description": "Comprehensive theme customization",
+            "path": "./Design System/mui.json"
+        },
+        "notion-design": {
+            "name": "Notion (Design Language)",
+            "description": "Block-based content model",
+            "path": "./Design System/notion-design.json"
+        },
+        "palantir-blueprint": {
+            "name": "Blueprint",
+            "description": "Data-dense, desktop-first",
+            "path": "./Design System/palantir-blueprint.json"
+        },
+        "pinterest-gestalt": {
+            "name": "Gestalt",
+            "description": "Masonry grid layout",
+            "path": "./Design System/pinterest-gestalt.json"
+        },
+        "primer": {
+            "name": "Primer",
+            "description": "Content-first, minimal chrome",
+            "path": "./Design System/primer.json"
+        },
+        "radix-ui": {
+            "name": "Radix UI",
+            "description": "Completely unstyled",
+            "path": "./Design System/radix-ui.json"
+        },
+        "salesforce-lightning": {
+            "name": "Lightning Design System",
+            "description": "Blueprint-based architecture",
+            "path": "./Design System/salesforce-lightning.json"
+        },
+        "sap-fiori": {
+            "name": "Fiori Design Guidelines",
+            "description": "Floorplan-based page types",
+            "path": "./Design System/sap-fiori.json"
+        },
+        "servicenow-now": {
+            "name": "NOW Design System",
+            "description": "ITSM and workflow-centric",
+            "path": "./Design System/servicenow-now.json"
+        },
+        "shadcn-ui": {
+            "name": "shadcn/ui",
+            "description": "Copy-paste ownership model",
+            "path": "./Design System/shadcn-ui.json"
+        },
+        "shopify-polaris": {
+            "name": "Polaris",
+            "description": "Commerce-specific patterns",
+            "path": "./Design System/shopify-polaris.json"
+        },
+        "spotify-encore": {
+            "name": "Encore",
+            "description": "Dark interface, dynamic color",
+            "path": "./Design System/spotify-encore.json"
+        },
+        "stripe-elements": {
+            "name": "Stripe Elements / Stripe UI",
+            "description": "Payment-focused components",
+            "path": "./Design System/stripe-elements.json"
+        },
+        "tailwind-ui": {
+            "name": "Tailwind UI",
+            "description": "Utility-first CSS approach",
+            "path": "./Design System/tailwind-ui.json"
+        },
+        "twilio-paste": {
+            "name": "Paste",
+            "description": "Design tokens as foundational layer",
+            "path": "./Design System/twilio-paste.json"
+        },
+        "uber-base-web": {
+            "name": "Base Web",
+            "description": "Map aware components",
+            "path": "./Design System/uber-base-web.json"
+        },
+        "uswds": {
+            "name": "US Web Design System (USWDS)",
+            "description": "WCAG 2.1 AA accessibility",
+            "path": "./Design System/uswds.json"
+        },
+        "vercel-geist": {
+            "name": "Geist",
+            "description": "Monochromatic black/white palette",
+            "path": "./Design System/vercel-geist.json"
+        },
+        "workday-canvas": {
+            "name": "Canvas Design System",
+            "description": "Strict accessibility standards",
+            "path": "./Design System/workday-canvas.json"
+        },
+        "zendesk-garden": {
+            "name": "Garden",
+            "description": "Support/helpdesk workflow patterns",
+            "path": "./Design System/zendesk-garden.json"
+        }
+    }
+}

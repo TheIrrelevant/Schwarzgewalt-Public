@@ -1,0 +1,133 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Popover anatomy mapped to the Atlassian Design System popup component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Popover",
+  "componentKey": "popover",
+  "componentId": "tier4-popover",
+  "surfaceRole": "overlay",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Popup",
+    "references": [
+      "https://atlassian.design/components/popup/",
+      "https://unpkg.com/@atlaskit/popup@4.13.4/package.json",
+      "https://unpkg.com/@atlaskit/popup@4.13.4/dist/types/index.d.ts",
+      "https://unpkg.com/@atlaskit/popup@4.13.4/dist/types/popup.d.ts",
+      "https://unpkg.com/@atlaskit/popup@4.13.4/dist/types/types.d.ts"
+    ],
+    "note": "A dedicated public Atlassian component named Popover is not exposed. Schwarzgewalt Popover maps to Atlassian Popup, which pairs a trigger with a floating surface rendered inline or through a portal."
+  },
+  "description": "A floating overlay surface anchored to a trigger element. In Atlassian terms this pattern is implemented as Popup, which manages open state, trigger semantics, portal behavior, placement, and a content container rendered above surrounding UI.",
+  "states": [
+    "closed",
+    "open",
+    "hovered",
+    "focused"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "default",
+      "values": [
+        "default",
+        "UNSAFE_modal-below-sm"
+      ]
+    },
+    "placement": {
+      "default": "auto",
+      "values": [
+        "auto",
+        "auto-start",
+        "auto-end",
+        "top",
+        "top-start",
+        "top-end",
+        "right",
+        "right-start",
+        "right-end",
+        "bottom",
+        "bottom-start",
+        "bottom-end",
+        "left",
+        "left-start",
+        "left-end"
+      ]
+    },
+    "renderMode": {
+      "default": "portal",
+      "values": [
+        "portal",
+        "parent"
+      ]
+    },
+    "widthBehavior": {
+      "default": "intrinsic",
+      "values": [
+        "intrinsic",
+        "fit-container",
+        "fit-viewport"
+      ]
+    },
+    "role": {
+      "default": "dialog",
+      "values": [
+        "dialog",
+        "menu"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "trigger",
+      "type": "interactive-anchor",
+      "required": true,
+      "position": "anchor",
+      "description": "Interactive element that controls the popup open state and owns aria-controls, aria-expanded, and aria-haspopup semantics."
+    },
+    {
+      "name": "content",
+      "type": "overlay-surface-content",
+      "required": true,
+      "position": "floating",
+      "description": "The floating popover body rendered inside the popup surface. It receives update, isOpen, onClose, and setInitialFocusRef through Atlassian Popup content props."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div-or-fragment",
+      "role": "presentation",
+      "description": "Top-level popup coordinator that couples trigger and floating content without imposing its own visible shell.",
+      "children": {
+        "trigger": {
+          "element": "button-or-custom-interactive-element",
+          "role": "button",
+          "description": "Anchor element that receives popup trigger refs plus aria-controls, aria-expanded, and aria-haspopup attributes."
+        },
+        "portalLayer": {
+          "element": "portal-or-parent-layer",
+          "role": "presentation",
+          "required": false,
+          "description": "Render layer used when the popup is open. Popup can render inline within the parent or portalled to a higher overlay layer.",
+          "children": {
+            "surface": {
+              "element": "div",
+              "role": "dialog-or-menu",
+              "description": "Positioned overlay surface that carries popup appearance, focus behavior, optional viewport fitting, and accessibility labeling.",
+              "children": {
+                "content": {
+                  "element": "div-or-custom-layout",
+                  "role": "presentation",
+                  "description": "Composable content region inside the popup surface. It may host text, actions, lists, forms, or other Tier 5 composites."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

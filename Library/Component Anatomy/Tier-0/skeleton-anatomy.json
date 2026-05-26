@@ -1,0 +1,64 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 0 Skeleton anatomy aligned to Atlassian Design System skeleton structure.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Skeleton",
+  "componentKey": "skeleton",
+  "componentId": "tier0-skeleton",
+  "surfaceRole": "none",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/skeleton"
+    ]
+  },
+  "description": "A placeholder block used while content is loading.",
+  "states": [
+    "default"
+  ],
+  "variants": {
+    "shape": {
+      "default": "line",
+      "values": [
+        "line",
+        "circle",
+        "rectangle"
+      ]
+    },
+    "size": {
+      "default": "medium",
+      "values": [
+        "small",
+        "medium",
+        "large"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "surface",
+      "type": "placeholder",
+      "required": true,
+      "position": "center",
+      "description": "Visible skeleton block."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "presentation",
+      "description": "Wrapper controlling shape, size, and loading presentation.",
+      "children": {
+        "surface": {
+          "element": "div",
+          "role": "presentation",
+          "description": "Single placeholder geometry."
+        }
+      }
+    }
+  }
+}

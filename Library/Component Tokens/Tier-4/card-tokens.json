@@ -1,0 +1,194 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite token mapping for Card. Web-first content surface with explicit slot component bindings for label, actions, and loading state.",
+    "tier": "tier-4",
+    "source": "Schwarzgewalt Design System"
+  },
+  "componentKey": "card",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "card_skeleton",
+    "layout": "VERTICAL",
+    "spacing": "space-3",
+    "padding": "space-4"
+  },
+  "slots": {
+    "Media": {
+      "component": "placeholder",
+      "allowedComponents": [
+        "image-frame",
+        "icon"
+      ],
+      "label": "Media",
+      "description": "Optional image or icon slot at the top of the card."
+    },
+    "Label": {
+      "component": "tag",
+      "allowedComponents": [
+        "tag",
+        "badge"
+      ],
+      "defaultVariant": {
+        "Kind": "default",
+        "Appearance": "default",
+        "Tone": "neutral",
+        "State": "default"
+      },
+      "label": "Label"
+    },
+    "PrimaryAction": {
+      "component": "button",
+      "allowedComponents": [
+        "button",
+        "link"
+      ],
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Outline": "false",
+        "Size": "md",
+        "State": "default",
+        "Show Leading Icon": "false",
+        "Show Trailing Icon": "true"
+      },
+      "label": "Primary Action"
+    },
+    "LoadingSkeleton": {
+      "component": "skeleton",
+      "allowedComponents": [
+        "skeleton"
+      ],
+      "defaultVariant": {},
+      "label": "Loading Skeleton"
+    }
+  },
+  "variantAxes": [
+    "Type",
+    "Media Mode",
+    "Label Mode",
+    "Action Mode",
+    "Border"
+  ],
+  "typeMapping": {
+    "content": {
+      "visibleSlots": [
+        "Label",
+        "PrimaryAction"
+      ]
+    },
+    "project": {
+      "visibleSlots": [
+        "Media",
+        "Label",
+        "PrimaryAction"
+      ]
+    },
+    "featured": {
+      "visibleSlots": [
+        "Media",
+        "Label",
+        "PrimaryAction"
+      ],
+      "root/padding": "spacing/space/5",
+      "root/gap": "spacing/space/4"
+    }
+  },
+  "mediaModeMapping": {
+    "none": {
+      "_hiddenSlots": [
+        "Media"
+      ]
+    },
+    "icon": {
+      "_visibleSlots": [
+        "Media"
+      ],
+      "media/width": 48,
+      "media/height": 48
+    },
+    "image": {
+      "_visibleSlots": [
+        "Media"
+      ],
+      "media/width": "fill-container",
+      "media/height": 220
+    }
+  },
+  "labelModeMapping": {
+    "none": {
+      "_hiddenSlots": [
+        "Label"
+      ]
+    },
+    "tag": {
+      "_visibleSlots": [
+        "Label"
+      ],
+      "Label": {
+        "_slotComponent": "tag"
+      }
+    },
+    "badge": {
+      "_visibleSlots": [
+        "Label"
+      ],
+      "Label": {
+        "_slotComponent": "badge"
+      }
+    }
+  },
+  "actionModeMapping": {
+    "none": {
+      "_hiddenSlots": [
+        "PrimaryAction"
+      ]
+    },
+    "cta-text": {
+      "_visibleSlots": [
+        "PrimaryAction"
+      ],
+      "PrimaryAction": {
+        "_slotComponent": "link"
+      }
+    },
+    "cta-arrow": {
+      "_visibleSlots": [
+        "PrimaryAction"
+      ],
+      "PrimaryAction": {
+        "_slotComponent": "button",
+        "Show Trailing Icon": "true"
+      }
+    },
+    "full-surface-link": {
+      "_hiddenSlots": [
+        "PrimaryAction"
+      ],
+      "_rootInteraction": "link"
+    }
+  },
+  "borderMapping": {
+    "false": {
+      "root/border-width": 0
+    },
+    "true": {
+      "root/border-width": "border-width/default",
+      "root/border": "border/default"
+    }
+  },
+  "tokens": {
+    "root/fill": "surface/contained/default/fill",
+    "root/radius": "corner-lg",
+    "root/padding": "spacing/space/4",
+    "root/gap": "spacing/space/3",
+    "heading/text-style": "H5 Medium",
+    "heading/fill": "color-dark",
+    "description/text-style": "B3 Regular",
+    "description/fill": "neutral-700",
+    "meta/text-style": "B4 Regular",
+    "meta/fill": "neutral-600"
+  },
+  "aliases": {},
+  "sizes": {},
+  "shapes": {}
+}

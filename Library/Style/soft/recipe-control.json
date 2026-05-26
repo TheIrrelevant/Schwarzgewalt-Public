@@ -1,0 +1,41 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Soft treatment recipe for control surfaceRole. Subtle resting shadow, lifts on hover.",
+    "treatment": "soft",
+    "surfaceRole": "control"
+  },
+  "schemaVersion": 1,
+  "surfaceRole": "control",
+  "appliesTo": ["button", "icon_button", "toggle_button", "switch", "checkbox", "radio_group", "range", "tabs", "pagination", "stepper", "text_input", "password_input", "text_area", "select"],
+  "effectType": "DROP_SHADOW",
+  "targetNode": "root",
+  "removeEffectWhenZero": true,
+  "baseState": {
+    "action": "set_effects",
+    "effect": "DROP_SHADOW",
+    "then": "bind_variable",
+    "token": "treatment/soft/control/elevation/default"
+  },
+  "stateOverrides": {
+    "hover": {
+      "action": "bind_variable",
+      "token": "treatment/soft/control/elevation/hover"
+    },
+    "active": {
+      "action": "bind_variable",
+      "token": "treatment/soft/control/elevation/active"
+    },
+    "focused": {
+      "action": "bind_variable",
+      "token": "treatment/soft/control/elevation/focused",
+      "focusRing": true
+    },
+    "disabled": {
+      "action": "bind_variable",
+      "token": "treatment/soft/control/elevation/disabled"
+    }
+  },
+  "unsupportedStates": [],
+  "notes": "Controls have tactile feedback: lift on hover, compress on press. Ghost/outline variants follow same elevation but keep their fill strategy."
+}

@@ -1,0 +1,159 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 5 Dialog anatomy mapped to the Atlassian Design System modal dialog component.",
+    "tier": "tier-5",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Dialog",
+  "componentKey": "dialog",
+  "componentId": "tier5-dialog",
+  "surfaceRole": "overlay",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Modal dialog",
+    "references": [
+      "https://atlassian.design/components/modal-dialog/",
+      "https://unpkg.com/@atlaskit/modal-dialog@14.12.0/report.api.md"
+    ],
+    "note": "Schwarzgewalt Dialog maps to Atlassian Modal dialog. The public API exposes ModalHeader, ModalTitle, ModalBody, ModalFooter, transition helpers, and overlay dismissal behavior rather than a generic Dialog package."
+  },
+  "description": "A blocking overlay surface used to focus the user on a single decision, confirmation, or flow. Atlassian implements this pattern as Modal dialog, combining a blanket layer, a centered dialog surface, a structured header and footer, and freeform body content inside a portalled overlay.",
+  "states": [
+    "closed",
+    "open",
+    "entering",
+    "exiting"
+  ],
+  "variants": {
+    "emphasis": {
+      "default": "default",
+      "values": [
+        "default",
+        "warning",
+        "danger"
+      ]
+    },
+    "width": {
+      "default": "medium",
+      "values": [
+        "small",
+        "medium",
+        "large",
+        "x-large",
+        "custom"
+      ]
+    },
+    "height": {
+      "default": "auto",
+      "values": [
+        "auto",
+        "custom"
+      ]
+    },
+    "blanket": {
+      "default": "visible",
+      "values": [
+        "visible",
+        "hidden"
+      ]
+    },
+    "scrollBehavior": {
+      "default": "dialog",
+      "values": [
+        "dialog",
+        "viewport"
+      ]
+    },
+    "footer": {
+      "default": "present",
+      "values": [
+        "present",
+        "absent"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "blanket",
+      "type": "overlay-backdrop",
+      "required": false,
+      "position": "behind-surface",
+      "description": "Dismissable backdrop rendered behind the dialog surface unless the blanket is hidden."
+    },
+    {
+      "name": "header",
+      "type": "dialog-header",
+      "required": false,
+      "position": "top",
+      "description": "Top region used for title, emphasis styling, and optional dismiss control."
+    },
+    {
+      "name": "body",
+      "type": "content-region",
+      "required": true,
+      "position": "center",
+      "description": "Primary content region for message copy, forms, or any richer flow content."
+    },
+    {
+      "name": "footer",
+      "type": "action-row",
+      "required": false,
+      "position": "bottom",
+      "description": "Optional action row for primary and secondary dialog actions."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "portal-or-fragment",
+      "role": "presentation",
+      "description": "Overlay coordinator that mounts the blanket and dialog surface above the application layer.",
+      "children": {
+        "blanket": {
+          "element": "div",
+          "role": "presentation",
+          "required": false,
+          "description": "Screen-wide backdrop behind the modal surface. It may be clickable when overlay dismissal is enabled."
+        },
+        "surface": {
+          "element": "section-or-div",
+          "role": "dialog",
+          "description": "Centered dialog container that carries aria labeling, width, height, and stacked modal semantics.",
+          "children": {
+            "header": {
+              "element": "header",
+              "role": "presentation",
+              "required": false,
+              "description": "Top structure for titling and dismissal affordances.",
+              "children": {
+                "title": {
+                  "element": "h1-or-h2",
+                  "role": "heading",
+                  "description": "Primary dialog title exposed through aria-labelledby or label props."
+                },
+                "dismissControl": {
+                  "element": "button",
+                  "role": "button",
+                  "required": false,
+                  "description": "Optional close affordance for dismissing the dialog from the header."
+                }
+              }
+            },
+            "body": {
+              "element": "div",
+              "role": "document",
+              "description": "Scrollable or fixed content region containing the main dialog payload."
+            },
+            "footer": {
+              "element": "footer",
+              "role": "presentation",
+              "required": false,
+              "description": "Optional bottom action region for confirm, cancel, or supplementary actions."
+            }
+          }
+        }
+      }
+    }
+  }
+}

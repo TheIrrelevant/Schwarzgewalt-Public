@@ -1,0 +1,130 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 3 TextInput anatomy mapped to the Atlassian Design System textfield component.",
+    "tier": "tier-3",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "TextInput",
+  "componentKey": "text_input",
+  "componentId": "tier3-text-input",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Textfield",
+    "references": [
+      "https://atlassian.design/components/textfield",
+      "https://unpkg.com/@atlaskit/textfield@8.2.3/dist/types/types.d.ts",
+      "https://unpkg.com/@atlaskit/textfield@8.2.3/dist/es2019/text-field.js"
+    ]
+  },
+  "description": "A single-line text entry primitive for freeform textual input. Atlassian exposes this pattern as Textfield; Schwarzgewalt Tier 3 TextInput should mirror that framed input anatomy with optional leading and trailing adornments.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "invalid",
+    "disabled",
+    "readonly"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "standard",
+      "values": [
+        "standard",
+        "subtle",
+        "none"
+      ]
+    },
+    "spacing": {
+      "default": "default",
+      "values": [
+        "default",
+        "compact"
+      ]
+    },
+    "monospaced": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "leadingAdornment": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "trailingAdornment": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "width": {
+      "default": "fill",
+      "values": [
+        "fill",
+        "xsmall",
+        "small",
+        "medium",
+        "large",
+        "xlarge",
+        "custom"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "leading-adornment",
+      "type": "inline-adornment",
+      "required": false,
+      "position": "left",
+      "description": "Optional element rendered before the input, such as an icon, prefix, or contextual hint."
+    },
+    {
+      "name": "input",
+      "type": "native-text-input",
+      "required": true,
+      "position": "center",
+      "description": "Single-line native text input that owns typing, selection, focus, and form submission semantics."
+    },
+    {
+      "name": "trailing-adornment",
+      "type": "inline-adornment",
+      "required": false,
+      "position": "right",
+      "description": "Optional element rendered after the input, such as an icon, suffix, or status affordance."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "presentation",
+      "description": "Styled field container that carries appearance, hover, focus, invalid, and disabled styling while wrapping optional adornments around the native input.",
+      "children": {
+        "leadingAdornment": {
+          "element": "span-or-node",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional start-side adornment rendered before the native input."
+        },
+        "input": {
+          "element": "input",
+          "role": "textbox",
+          "description": "Native single-line input control that exposes placeholder, value, read-only, required, disabled, and invalid semantics."
+        },
+        "trailingAdornment": {
+          "element": "span-or-node",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional end-side adornment rendered after the native input."
+        }
+      }
+    }
+  }
+}

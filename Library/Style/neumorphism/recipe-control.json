@@ -1,0 +1,291 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Neumorphism recipe for control surfaceRole. Interactive 6-layer stack with depth-driven state transitions.",
+    "treatment": "neumorphism",
+    "surfaceRole": "control"
+  },
+  "schemaVersion": 2,
+  "surfaceRole": "control",
+  "appliesTo": ["button", "icon_button", "toggle_button", "switch", "checkbox", "radio_group", "range", "tabs", "pagination", "stepper", "text_input", "password_input", "text_area", "select"],
+  "effectStack": "6-layer",
+  "targetNode": "root",
+  "tokenPrefix": "neumorphism",
+  "intensity": "i10",
+  "fillPolicy": {
+    "action": "bind_variable",
+    "token": "surface/base"
+  },
+  "contentPolicy": {
+    "primary": "content/primary",
+    "secondary": "content/secondary"
+  },
+  "baseState": {
+    "mode": "raised",
+    "depth": 2,
+    "layers": [
+      { "index": 0, "type": "DROP_SHADOW" },
+      { "index": 1, "type": "DROP_SHADOW" },
+      { "index": 2, "type": "DROP_SHADOW" },
+      { "index": 3, "type": "DROP_SHADOW" },
+      { "index": 4, "type": "INNER_SHADOW" },
+      { "index": 5, "type": "INNER_SHADOW" }
+    ]
+  },
+  "focusStyle": {
+    "options": ["stroke-ring", "outer-ring", "glow-ring"],
+    "default": "stroke-ring",
+    "componentOverrides": {
+      "switch": "outer-ring",
+      "checkbox": "stroke-ring",
+      "radio": "stroke-ring",
+      "range": "thumb-ring"
+    }
+  },
+  "stateOverrides": {
+    "hover": {
+      "mode": "raised",
+      "depth": 3
+    },
+    "active": {
+      "mode": "inset",
+      "depth": 2
+    },
+    "focused": {
+      "mode": "raised",
+      "depth": 2,
+      "focusRing": true
+    },
+    "disabled": {
+      "action": "skip",
+      "opacity": 0.4
+    },
+    "loading": {
+      "retainDepth": true,
+      "action": "preserve_raised"
+    },
+    "selected": {
+      "mode": "inset",
+      "depth": 2,
+      "semanticChannels": ["label", "icon", "border"]
+    },
+    "checked": {
+      "mode": "inset",
+      "depth": 2
+    },
+    "unchecked": {
+      "mode": "raised",
+      "depth": 2
+    },
+    "indeterminate": {
+      "mode": "raised",
+      "depth": 1
+    },
+    "invalid": {
+      "mode": "raised",
+      "depth": 2,
+      "semanticChannel": "content/error"
+    },
+    "readonly": {
+      "action": "skip",
+      "depthReduction": true,
+      "opacity": 0.7
+    },
+    "open": {
+      "mode": "inset",
+      "depth": 1
+    },
+    "closed": {
+      "mode": "raised",
+      "depth": 2
+    },
+    "current": {
+      "mode": "inset",
+      "depth": 2,
+      "semanticChannel": "content/primary"
+    },
+    "completed": {
+      "mode": "raised",
+      "depth": 1,
+      "semanticChannel": "content/success"
+    },
+    "upcoming": {
+      "mode": "raised",
+      "depth": 2,
+      "opacity": 0.5
+    }
+  },
+  "variantOverrides": {
+    "outline": {
+      "borderPolicy": "semantic-stroke-dominant",
+      "fillPolicy": {
+        "action": "bind_variable",
+        "token": "surface/base"
+      },
+      "strokeToken": "content/primary"
+    }
+  },
+  "shapeOverrides": {
+    "square": {
+      "focusStyle": "stroke-ring",
+      "effectTuning": "default"
+    },
+    "circle": {
+      "focusStyle": "outer-ring",
+      "effectTuning": "radius-aware"
+    }
+  },
+  "sizeOverrides": {
+    "sm": {
+      "intensity": "i6",
+      "depth": 1
+    },
+    "md": {
+      "intensity": "i10",
+      "depth": 2
+    },
+    "lg": {
+      "intensity": "i12",
+      "depth": 3
+    }
+  },
+  "appearanceOverrides": {
+    "standard": {
+      "fillPolicy": {
+        "action": "bind_variable",
+        "token": "surface/base"
+      },
+      "treatmentActive": true
+    },
+    "subtle": {
+      "fillPolicy": {
+        "action": "bind_variable",
+        "token": "surface/base"
+      },
+      "treatmentActive": true,
+      "intensityScale": 0.6
+    },
+    "none": {
+      "action": "exception",
+      "treatmentActive": false,
+      "fallback": "recipe-none"
+    }
+  },
+  "appearancePolicy": {
+    "semanticChannels": {
+      "label": "content/primary",
+      "prefix": "content/secondary",
+      "suffix": "content/secondary",
+      "icon": "content/primary"
+    },
+    "preserveSemanticReadWithoutSchematic": true
+  },
+  "subSurfaceRoles": {
+    "track": {
+      "bias": "inset",
+      "depth": 1,
+      "fillToken": "surface/base"
+    },
+    "thumb": {
+      "bias": "raised",
+      "depth": 2,
+      "fillToken": "surface/base",
+      "statePriority": "primary"
+    },
+    "box": {
+      "bias": "raised",
+      "depth": 2
+    },
+    "circle": {
+      "bias": "raised",
+      "depth": 2
+    }
+  },
+  "semanticCarrier": {
+    "default": "root",
+    "componentOverrides": {
+      "checkbox": "box",
+      "radio": "circle",
+      "range": "thumb",
+      "switch": "thumb",
+      "tabs": "activeTab",
+      "stepper": "indicatorRow",
+      "select": "control",
+      "pagination": "pageItem"
+    }
+  },
+  "componentOverrides": {
+    "switch": {
+      "rootFillPolicy": "transparent",
+      "semanticCarrier": "thumb",
+      "secondaryCarrier": "track",
+      "statePriority": "thumb-first"
+    },
+    "range": {
+      "rootFillPolicy": "none",
+      "semanticCarrier": "thumb",
+      "secondaryCarrier": "track",
+      "statePriority": "thumb-first",
+      "sizeAwareTuning": true
+    },
+    "checkbox": {
+      "semanticCarrier": "box",
+      "rootRole": "layout-container"
+    },
+    "radio": {
+      "semanticCarrier": "circle",
+      "rootRole": "layout-container"
+    },
+    "tabs": {
+      "semanticCarrier": "activeTab",
+      "secondaryCarrier": {
+        "inactiveTabs": "selectable-secondary",
+        "contentPanel": "panel-surface",
+        "controlledAction": "helper-action-tertiary"
+      },
+      "hierarchyPolicy": "tabbedNavigation"
+    },
+    "stepper": {
+      "semanticCarrier": "indicatorRow",
+      "secondaryCarrier": "stepLabel",
+      "hierarchyPolicy": "progressionControl"
+    },
+    "select": {
+      "semanticCarrier": "control",
+      "secondaryCarrier": "optionList",
+      "hierarchyPolicy": "disclosureControl"
+    },
+    "pagination": {
+      "semanticCarrier": "pageItem",
+      "secondaryCarrier": {
+        "navAction": "inherited-icon-button",
+        "ellipsis": "informational-collapse-marker"
+      },
+      "hierarchyPolicy": "compositeNavigation"
+    }
+  },
+  "hierarchyPolicy": {
+    "compositeNavigation": {
+      "containerRole": "organizing-shell",
+      "primaryControl": "interaction-item"
+    },
+    "tabbedNavigation": {
+      "containerRole": "organizing-shell",
+      "primaryControl": "active-tab",
+      "secondaryControl": "inactive-tab",
+      "panelRole": "content-region"
+    },
+    "progressionControl": {
+      "containerRole": "support-shell",
+      "primaryControl": "indicator-row",
+      "secondaryControl": "step-label"
+    },
+    "disclosureControl": {
+      "containerRole": "trigger-control",
+      "disclosureRole": "secondary-panel"
+    }
+  },
+  "removeEffectWhenZero": true,
+  "unsupportedStates": [],
+  "notes": "Controls have full tactile feedback: raised at rest, deeper raised on hover, inset on press. Disabled removes depth and applies 0.4 opacity. Fill is always surface/base — semantic identity carried by content tokens (label, icon). Components with sub-surface roles (switch, range, checkbox, radio) concentrate treatment on the semantic carrier node, not root."
+}

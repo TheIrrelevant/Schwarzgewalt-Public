@@ -1,0 +1,104 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Stepper anatomy mapped to the Atlassian Design System progress tracker component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Stepper",
+  "componentKey": "stepper",
+  "componentId": "tier4-stepper",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Progress tracker",
+    "references": [
+      "https://atlassian.design/components/progress-tracker/",
+      "https://unpkg.com/@atlaskit/progress-tracker@10.5.1/package.json",
+      "https://unpkg.com/@atlaskit/progress-tracker@10.1.2/dist/types-ts4.5/types.d.ts",
+      "https://unpkg.com/@atlaskit/progress-tracker@10.1.2/dist/types-ts4.5/progress-tracker.d.ts"
+    ],
+    "note": "Schwarzgewalt Stepper maps to Atlassian Progress tracker. The public API exposes an ordered list of stages, per-stage status, optional link behavior, spacing density, and optional animation."
+  },
+  "description": "A step-based progress indicator that shows progress through a multi-stage journey. In Atlassian terms this pattern is implemented as Progress tracker, which renders an ordered set of stages connected by progress lines and annotated with visited, current, unvisited, or disabled status.",
+  "states": [
+    "unvisited",
+    "visited",
+    "current",
+    "disabled"
+  ],
+  "variants": {
+    "spacing": {
+      "default": "comfortable",
+      "values": [
+        "comfortable",
+        "cosy",
+        "compact"
+      ]
+    },
+    "interaction": {
+      "default": "mixed",
+      "values": [
+        "static",
+        "linked",
+        "mixed"
+      ]
+    },
+    "animation": {
+      "default": "true",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "stages",
+      "type": "ordered-stage-list",
+      "required": true,
+      "position": "inline",
+      "description": "Ordered sequence of stage items composing the stepper."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "nav-or-div",
+      "role": "navigation-or-list",
+      "description": "Stepper container that exposes an accessible label for the overall journey and arranges stages horizontally.",
+      "children": {
+        "stageList": {
+          "element": "ol-or-div",
+          "role": "list",
+          "description": "Ordered list of stages in the journey.",
+          "children": {
+            "stage": {
+              "element": "li-or-div",
+              "role": "listitem",
+              "description": "Single stage entry representing one step in the journey.",
+              "children": {
+                "indicator": {
+                  "element": "span-or-badge",
+                  "role": "presentation",
+                  "description": "Visual step indicator showing visited/current/unvisited/disabled state."
+                },
+                "label": {
+                  "element": "span-or-link",
+                  "role": "text-or-link",
+                  "description": "Visible stage label. May render as an interactive link when href or custom link behavior is supplied."
+                },
+                "connector": {
+                  "element": "span-or-line",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Visual connector between this stage and the next stage."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

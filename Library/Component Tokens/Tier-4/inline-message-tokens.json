@@ -1,0 +1,73 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for InlineMessage. 5 appearances x 3 summaryModes x 2 states = 30 variants. Icon = Lucide SLOT, IconButton trigger = IconButton SLOT.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "inline-message",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "inline_message_skeleton",
+    "layout": "VERTICAL",
+    "spacing": "space-0",
+    "slots": [
+      "TriggerSlot"
+    ]
+  },
+  "slots": {
+    "TriggerSlot": {
+      "component": "icon-button",
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Outline": "false",
+        "Shape": "square",
+        "Size": "sm",
+        "State": "default"
+      }
+    }
+  },
+  "leadingIcon": {
+    "type": "lucide",
+    "icons": {
+      "connectivity": "wifi",
+      "confirmation": "circle-check",
+      "info": "info",
+      "warning": "triangle-alert",
+      "error": "circle-x"
+    }
+  },
+  "aliases": {
+    "inline-message/connectivity/icon": "primary-500",
+    "inline-message/confirmation/icon": "success-500",
+    "inline-message/info/icon": "primary-500",
+    "inline-message/warning/icon": "warning-500",
+    "inline-message/error/icon": "error-500",
+    "inline-message/title": "color-dark",
+    "inline-message/secondary-text": "neutral-700",
+    "inline-message/popup/fill": "neutral-100",
+    "inline-message/popup/border": "neutral-300"
+  },
+  "variantAxes": [
+    "Appearance",
+    "Summary Mode",
+    "State"
+  ],
+  "appearances": [
+    "connectivity",
+    "confirmation",
+    "info",
+    "warning",
+    "error"
+  ],
+  "summaryModes": [
+    "title-only",
+    "secondary-only",
+    "title-secondary"
+  ],
+  "states": [
+    "closed",
+    "open"
+  ],
+  "sizes": {}
+}

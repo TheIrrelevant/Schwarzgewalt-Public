@@ -1,0 +1,146 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 0 Tag anatomy aligned to the Atlassian Design System tag component.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Tag",
+  "componentKey": "tag",
+  "componentId": "tier0-tag",
+  "surfaceRole": "inline",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Tag",
+    "references": [
+      "https://atlassian.design/components/tag/",
+      "https://unpkg.com/@atlaskit/tag@14.5.3/package.json",
+      "https://unpkg.com/@atlaskit/tag@14.5.3/dist/types/types.d.ts",
+      "https://unpkg.com/@atlaskit/tag@14.5.3/dist/types/tag/internal/shared/types.d.ts",
+      "https://unpkg.com/@atlaskit/tag@14.5.3/dist/types/tag/internal/simple/index.d.ts",
+      "https://unpkg.com/@atlaskit/tag@14.5.3/dist/types/tag/internal/removable/index.d.ts"
+    ],
+    "note": "Atlassian Tag exposes both SimpleTag and RemovableTag, with optional leading content, optional link rendering, and an optional remove action."
+  },
+  "description": "A compact label used for quick recognition and navigation. Atlassian Tag is a text-first primitive that can render as static text, a link, or a removable tag with a dedicated remove button.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "removed"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "default",
+      "values": [
+        "default",
+        "rounded"
+      ]
+    },
+    "color": {
+      "default": "standard",
+      "values": [
+        "standard",
+        "green",
+        "lime",
+        "blue",
+        "red",
+        "purple",
+        "magenta",
+        "grey",
+        "gray",
+        "teal",
+        "orange",
+        "yellow",
+        "limeLight",
+        "orangeLight",
+        "magentaLight",
+        "greenLight",
+        "blueLight",
+        "redLight",
+        "purpleLight",
+        "greyLight",
+        "tealLight",
+        "yellowLight"
+      ]
+    },
+    "linkMode": {
+      "default": "static",
+      "values": [
+        "static",
+        "link"
+      ]
+    },
+    "leadingVisual": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "widthMode": {
+      "default": "auto",
+      "values": [
+        "auto",
+        "max-width-constrained"
+      ]
+    },
+    "type": {
+      "default": "simple",
+      "values": [
+        "simple",
+        "removable"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "leading-visual",
+      "type": "icon-or-custom-node",
+      "required": false,
+      "position": "left",
+      "description": "Optional element rendered before the tag label via elemBefore."
+    },
+    {
+      "name": "label",
+      "type": "text",
+      "required": true,
+      "position": "center",
+      "description": "Visible tag text."
+    },
+    {
+      "name": "remove-button",
+      "type": "icon-button",
+      "required": false,
+      "position": "right",
+      "description": "Optional remove affordance shown only for the removable tag variant."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "span-or-link",
+      "role": "note-or-link",
+      "description": "Inline tag container. When href is provided, Atlassian renders the primary tag body as a link; otherwise it remains a static inline container.",
+      "children": {
+        "leadingVisual": {
+          "element": "span-or-custom-node",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional content placed before the label."
+        },
+        "label": {
+          "element": "span",
+          "role": "text",
+          "description": "Primary text content of the tag. It can truncate when maxWidth is constrained."
+        },
+        "removeButton": {
+          "element": "button",
+          "role": "button",
+          "required": false,
+          "description": "Dedicated remove action for the removable tag variant. It uses its own accessible label and drives the remove lifecycle."
+        }
+      }
+    }
+  }
+}

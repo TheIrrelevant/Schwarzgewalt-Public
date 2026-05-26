@@ -1,0 +1,127 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Tabs anatomy aligned to the Atlassian Design System tabs component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Tabs",
+  "componentKey": "tabs",
+  "componentId": "tier4-tabs",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Tabs",
+    "references": [
+      "https://atlassian.design/components/tabs/",
+      "https://unpkg.com/@atlaskit/tabs@18.3.5/package.json",
+      "https://unpkg.com/@atlaskit/tabs@18.3.5/dist/types/types.d.ts"
+    ],
+    "note": "Atlassian Tabs is composed from a Tabs root, one TabList, multiple Tab elements, and matching TabPanel elements. Each Tab maps 1:1 to a TabPanel."
+  },
+  "description": "A navigation pattern used to organize related content into sibling views on the same page. Atlassian Tabs pairs a horizontal tab list with tab panels, preserving a strict one-to-one mapping between each tab trigger and its associated content panel.",
+  "states": [
+    "default",
+    "selected",
+    "focused"
+  ],
+  "variants": {
+    "selectionMode": {
+      "default": "uncontrolled",
+      "values": [
+        "uncontrolled",
+        "controlled"
+      ]
+    },
+    "panelMounting": {
+      "default": "persistent",
+      "values": [
+        "persistent",
+        "unmounted-on-change"
+      ]
+    },
+    "leadingIcon": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "trailingIcon": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "tab-list",
+      "type": "tab-trigger-list",
+      "required": true,
+      "position": "top",
+      "description": "Horizontal list of tab triggers."
+    },
+    {
+      "name": "tab-panels",
+      "type": "panel-stack",
+      "required": true,
+      "position": "bottom",
+      "description": "Collection of panels, one for each tab trigger."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "presentation",
+      "description": "Tabs coordinator that owns the selected index, analytics hooks, and shared accessibility IDs.",
+      "children": {
+        "tabList": {
+          "element": "div",
+          "role": "tablist",
+          "description": "Container for tab triggers. Supports keyboard navigation and selected-tab management.",
+          "children": {
+            "tab": {
+              "element": "button-or-div",
+              "role": "tab",
+              "description": "Interactive tab trigger linked to a single panel via aria-controls.",
+              "children": {
+                "label": {
+                  "element": "span",
+                  "role": "text",
+                  "description": "Visible tab label."
+                },
+                "iconBefore": {
+                  "element": "span-or-icon",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Optional icon displayed before the tab label."
+                },
+                "iconAfter": {
+                  "element": "span-or-icon",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Optional icon displayed after the tab label."
+                }
+              }
+            }
+          }
+        },
+        "tabPanels": {
+          "element": "div-or-fragment",
+          "role": "presentation",
+          "description": "Container for tab panels associated with the tab triggers.",
+          "children": {
+            "tabPanel": {
+              "element": "div",
+              "role": "tabpanel",
+              "description": "Content panel linked to a corresponding tab via aria-labelledby. May remain mounted while hidden or unmount when selection changes."
+            }
+          }
+        }
+      }
+    }
+  }
+}

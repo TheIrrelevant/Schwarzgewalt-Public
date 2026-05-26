@@ -1,0 +1,118 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Neumorphism recipe for persistent surfaceRole. Fixed pronounced depth for navigation surfaces.",
+    "treatment": "neumorphism",
+    "surfaceRole": "persistent"
+  },
+  "schemaVersion": 2,
+  "surfaceRole": "persistent",
+  "appliesTo": ["appbar", "sidebar", "navbar"],
+  "effectStack": "6-layer",
+  "targetNode": "root",
+  "tokenPrefix": "neumorphism",
+  "intensity": "i14",
+  "fillPolicy": {
+    "action": "bind_variable",
+    "token": "surface/base"
+  },
+  "contentPolicy": {
+    "primary": "content/primary",
+    "secondary": "content/secondary"
+  },
+  "baseState": {
+    "mode": "raised",
+    "depth": 3,
+    "layers": [
+      { "index": 0, "type": "DROP_SHADOW" },
+      { "index": 1, "type": "DROP_SHADOW" },
+      { "index": 2, "type": "DROP_SHADOW" },
+      { "index": 3, "type": "DROP_SHADOW" },
+      { "index": 4, "type": "INNER_SHADOW" },
+      { "index": 5, "type": "INNER_SHADOW" }
+    ]
+  },
+  "semanticCarrier": {
+    "sidebarItem": {
+      "role": "primary-navigation-state-carrier"
+    },
+    "sidebarFooter": {
+      "role": "secondary-carrier"
+    }
+  },
+  "itemStatePolicy": {
+    "default": { "background": "none", "stroke": "none" },
+    "hover": { "background": "row", "stroke": "none" },
+    "active": { "background": "row", "stroke": "none" },
+    "selected": { "background": "row", "stroke": "none" },
+    "focused": { "background": "none", "stroke": "focus-ring" },
+    "disabled": { "background": "none", "stroke": "none", "opacity": "reduced" },
+    "expandedNested": {
+      "background": "none",
+      "stroke": "none",
+      "behavior": "disclosure"
+    }
+  },
+  "componentOverrides": {
+    "navbar": {
+      "fillContract": {
+        "transparent": {
+          "action": "skip",
+          "note": "transparent variant uses transparent token, no surface override"
+        },
+        "solid": {
+          "action": "bind_variable",
+          "token": "surface/base"
+        }
+      },
+      "qualityCenter": "navLink",
+      "containerWeight": "preserved",
+      "navigationReadability": "resolved-at-link-layer"
+    },
+    "sidebar": {
+      "fillContract": {
+        "action": "bind_variable",
+        "token": "surface/base"
+      },
+      "qualityCenter": "sidebarItem",
+      "containerWeight": "preserved",
+      "navigationReadability": "resolved-at-item-layer"
+    }
+  },
+  "hierarchyPolicy": {
+    "persistentNavigation": {
+      "root": "persistent-navigation-container",
+      "sidebarItem": "primary-navigation-state-carrier",
+      "footer": "persistent-utility-zone",
+      "nestedItem": {
+        "behavior": "disclosure"
+      }
+    }
+  },
+  "stateOverrides": {},
+  "contextOverrides": {
+    "appbar": {
+      "scrollTop": {
+        "mode": "raised",
+        "depth": 1
+      },
+      "scrollOverlap": {
+        "mode": "raised",
+        "depth": 3
+      }
+    },
+    "navbar": {
+      "transparent": {
+        "action": "skip",
+        "note": "no effects on transparent default — raw glass over hero"
+      },
+      "scrolled": {
+        "mode": "raised",
+        "depth": 2
+      }
+    }
+  },
+  "removeEffectWhenZero": false,
+  "unsupportedStates": ["hover", "active", "disabled"],
+  "notes": "Persistent surfaces use fixed structural shadow at pronounced intensity. Shadow responds only to layout context (scroll state), not user interaction. Appbar reduces depth when scrolled to top. Sidebar quality is determined by SidebarItem state layer, not the container."
+}

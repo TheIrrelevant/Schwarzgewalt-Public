@@ -1,0 +1,75 @@
+{
+  "_metadata": {
+    "type": "component-tokens",
+    "description": "Static alias-to-system-token mapping for Checkbox component. Step 2 reads this to create Figma alias variables. Step 4 reads alias names to bind.",
+    "tier": "tier-2",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "checkbox",
+  "aliases": {
+    "checkbox/box/default/fill": "color-light",
+    "checkbox/box/default/border": "neutral-500",
+    "checkbox/box/hover/fill": "color-light",
+    "checkbox/box/hover/border": "neutral-600",
+    "checkbox/box/active/fill": "primary-100",
+    "checkbox/box/active/border": "primary-500",
+    "checkbox/box/focused/fill": "color-light",
+    "checkbox/box/focused/border": "primary-500",
+    "checkbox/box/focused/focus-ring": "focus-ring-color",
+    "checkbox/box/disabled/fill": "neutral-100",
+    "checkbox/box/disabled/border": "neutral-300",
+    "checkbox/box/invalid/fill": "color-light",
+    "checkbox/box/invalid/border": "error-500",
+    "checkbox/box/checked/fill": "primary-500",
+    "checkbox/box/checked/border": "primary-500",
+    "checkbox/box/checked/hover/fill": "primary-600",
+    "checkbox/box/checked/hover/border": "primary-600",
+    "checkbox/box/checked/active/fill": "primary-700",
+    "checkbox/box/checked/active/border": "primary-700",
+    "checkbox/box/checked/focused/fill": "primary-500",
+    "checkbox/box/checked/focused/border": "primary-500",
+    "checkbox/box/checked/disabled/fill": "neutral-300",
+    "checkbox/box/checked/disabled/border": "neutral-300",
+    "checkbox/box/indeterminate/fill": "primary-500",
+    "checkbox/box/indeterminate/border": "primary-500",
+    "checkbox/box/indeterminate/hover/fill": "primary-600",
+    "checkbox/box/indeterminate/hover/border": "primary-600",
+    "checkbox/box/indeterminate/active/fill": "primary-700",
+    "checkbox/box/indeterminate/active/border": "primary-700",
+    "checkbox/box/indeterminate/focused/fill": "primary-500",
+    "checkbox/box/indeterminate/focused/border": "primary-500",
+    "checkbox/box/indeterminate/disabled/fill": "neutral-300",
+    "checkbox/box/indeterminate/disabled/border": "neutral-300",
+    "checkbox/mark/fill": "color-light",
+    "checkbox/mark/disabled/fill": "neutral-500",
+    "checkbox/label/text": "color-dark",
+    "checkbox/label/disabled/text": "neutral-400",
+    "checkbox/required/text": "error-500"
+  },
+  "sizes": {
+    "sm": {
+      "boxSize": 14,
+      "iconSize": 10,
+      "boxRadius": 2,
+      "gap": 6,
+      "textStyle": "B4 Regular",
+      "spacingToken": "space-1"
+    },
+    "md": {
+      "boxSize": 16,
+      "iconSize": 12,
+      "boxRadius": 3,
+      "gap": 8,
+      "textStyle": "B3 Regular",
+      "spacingToken": "space-2"
+    },
+    "lg": {
+      "boxSize": 20,
+      "iconSize": 14,
+      "boxRadius": 4,
+      "gap": 10,
+      "textStyle": "B2 Regular",
+      "spacingToken": "space-2"
+    }
+  }
+}

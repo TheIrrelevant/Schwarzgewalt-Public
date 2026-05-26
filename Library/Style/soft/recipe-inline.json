@@ -1,0 +1,41 @@
+{
+  "_metadata": {
+    "type": "treatment-recipe",
+    "description": "Soft treatment recipe for inline surfaceRole. Subtle lift on hover/focus only.",
+    "treatment": "soft",
+    "surfaceRole": "inline"
+  },
+  "schemaVersion": 1,
+  "surfaceRole": "inline",
+  "appliesTo": ["badge", "tag", "avatar", "avatar_group"],
+  "effectType": "DROP_SHADOW",
+  "targetNode": "root",
+  "removeEffectWhenZero": true,
+  "baseState": {
+    "action": "set_effects",
+    "effect": "DROP_SHADOW",
+    "then": "bind_variable",
+    "token": "treatment/soft/inline/elevation/default"
+  },
+  "stateOverrides": {
+    "hover": {
+      "action": "bind_variable",
+      "token": "treatment/soft/inline/elevation/hover"
+    },
+    "active": {
+      "action": "bind_variable",
+      "token": "treatment/soft/inline/elevation/active"
+    },
+    "focused": {
+      "action": "bind_variable",
+      "token": "treatment/soft/inline/elevation/focused",
+      "focusRing": true
+    },
+    "disabled": {
+      "action": "bind_variable",
+      "token": "treatment/soft/inline/elevation/disabled"
+    }
+  },
+  "unsupportedStates": [],
+  "notes": "Inline components sit flat at rest. Shadow appears only on interaction."
+}

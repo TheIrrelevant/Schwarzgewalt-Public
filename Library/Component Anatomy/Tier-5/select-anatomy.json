@@ -1,0 +1,259 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 5 Select anatomy aligned to the Atlassian Design System select component family.",
+    "tier": "tier-5",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Select",
+  "componentKey": "select",
+  "componentId": "tier5-select",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Select",
+    "references": [
+      "https://atlassian.design/components/select/",
+      "https://unpkg.com/@atlaskit/select@21.8.3/report.api.md"
+    ],
+    "note": "Atlassian Select is a composite field built on react-select. The package exposes standard, async, creatable, and async-creatable entry points with a shared control, value container, input, indicator, and listbox structure."
+  },
+  "description": "A layered choice input that combines an inline combobox field with an overlay list of options. The Atlassian Select family supports single and multi-selection, optional search, asynchronous loading, grouped options, and inline tokenized values while preserving a consistent control-plus-menu anatomy.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "open",
+    "invalid",
+    "disabled",
+    "loading"
+  ],
+  "variants": {
+    "selectionMode": {
+      "default": "single",
+      "values": [
+        "single",
+        "multiple"
+      ]
+    },
+    "behavior": {
+      "default": "standard",
+      "values": [
+        "standard",
+        "async",
+        "creatable",
+        "async-creatable"
+      ]
+    },
+    "appearance": {
+      "default": "default",
+      "values": [
+        "default",
+        "subtle",
+        "none"
+      ]
+    },
+    "spacing": {
+      "default": "default",
+      "values": [
+        "default",
+        "compact"
+      ]
+    },
+    "searchable": {
+      "default": "true",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "clearable": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "groupedOptions": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "control",
+      "type": "combobox-field",
+      "required": true,
+      "position": "inline",
+      "description": "Visible field shell that receives focus, displays the current selection state, and anchors the menu."
+    },
+    {
+      "name": "value-container",
+      "type": "content-container",
+      "required": true,
+      "position": "center-left",
+      "description": "Inline region that renders placeholder text, selected value content, multi-value chips, and the editable search input."
+    },
+    {
+      "name": "input",
+      "type": "text-input",
+      "required": true,
+      "position": "inside-value-container",
+      "description": "Editable search and typeahead input used to filter options, capture freeform creation requests, and own combobox focus semantics."
+    },
+    {
+      "name": "indicators",
+      "type": "trailing-affordance-group",
+      "required": false,
+      "position": "right",
+      "description": "Trailing inline region for clear, loading, and dropdown affordances."
+    },
+    {
+      "name": "menu",
+      "type": "overlay-listbox",
+      "required": false,
+      "position": "below-control",
+      "description": "Overlay surface containing options, grouped sections, empty states, or loading feedback."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "div",
+      "role": "presentation",
+      "description": "Top-level select container that coordinates field appearance, validation styling, disabled behavior, and menu open state.",
+      "children": {
+        "control": {
+          "element": "div",
+          "role": "combobox",
+          "description": "Interactive field surface that receives pointer and keyboard interaction, exposes expanded state, and anchors value plus indicator content.",
+          "children": {
+            "valueContainer": {
+              "element": "div",
+              "role": "presentation",
+              "description": "Inline content region that switches between placeholder, single value text, or multi-value tokens while hosting the editable input.",
+              "children": {
+                "placeholder": {
+                  "element": "div-or-span",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Optional hint text shown when no value is selected."
+                },
+                "singleValue": {
+                  "element": "div-or-span",
+                  "role": "text",
+                  "required": false,
+                  "description": "Rendered label for the currently selected option in single-select mode."
+                },
+                "multiValue": {
+                  "element": "div",
+                  "role": "list",
+                  "required": false,
+                  "description": "Collection of removable selected-value tokens shown in multi-select mode.",
+                  "children": {
+                    "label": {
+                      "element": "span",
+                      "role": "text",
+                      "description": "Visible text label for an individual selected token."
+                    },
+                    "remove": {
+                      "element": "button",
+                      "role": "button",
+                      "required": false,
+                      "description": "Per-token remove affordance used to delete a selected value."
+                    }
+                  }
+                },
+                "input": {
+                  "element": "input",
+                  "role": "textbox",
+                  "description": "Editable input used for typeahead filtering, keyboard navigation, and freeform creation requests."
+                }
+              }
+            },
+            "indicators": {
+              "element": "div",
+              "role": "presentation",
+              "required": false,
+              "description": "Trailing indicator group that holds optional loading, clear, and dropdown affordances.",
+              "children": {
+                "loadingIndicator": {
+                  "element": "div-or-span",
+                  "role": "status",
+                  "required": false,
+                  "description": "Optional inline loading affordance rendered while async options are being fetched."
+                },
+                "clearIndicator": {
+                  "element": "button-or-div",
+                  "role": "button",
+                  "required": false,
+                  "description": "Optional clear affordance for removing the current selection."
+                },
+                "dropdownIndicator": {
+                  "element": "button-or-div",
+                  "role": "button-or-presentation",
+                  "required": false,
+                  "description": "Optional visual indicator communicating collapsed or expanded menu state."
+                }
+              }
+            }
+          }
+        },
+        "menu": {
+          "element": "div",
+          "role": "listbox",
+          "required": false,
+          "description": "Overlay menu surface that presents selectable options, grouped sections, and supplemental feedback such as empty or loading messages.",
+          "children": {
+            "group": {
+              "element": "div",
+              "role": "group",
+              "required": false,
+              "description": "Optional grouped section that clusters related options under a shared heading.",
+              "children": {
+                "heading": {
+                  "element": "div-or-span",
+                  "role": "presentation",
+                  "required": false,
+                  "description": "Optional group title shown above a related option cluster."
+                },
+                "option": {
+                  "element": "div",
+                  "role": "option",
+                  "description": "Selectable menu row representing one available value."
+                }
+              }
+            },
+            "option": {
+              "element": "div",
+              "role": "option",
+              "required": false,
+              "description": "Ungrouped selectable menu row representing one available value."
+            },
+            "createOption": {
+              "element": "div",
+              "role": "option",
+              "required": false,
+              "description": "Optional create row shown when creatable behavior is enabled."
+            },
+            "loadingMessage": {
+              "element": "div",
+              "role": "status",
+              "required": false,
+              "description": "Transient feedback surface shown while async options are being fetched."
+            },
+            "noOptionsMessage": {
+              "element": "div",
+              "role": "status",
+              "required": false,
+              "description": "Empty-state feedback shown when no matching options are available."
+            }
+          }
+        }
+      }
+    }
+  }
+}

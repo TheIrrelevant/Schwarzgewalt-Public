@@ -1,0 +1,149 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Tooltip anatomy aligned to the Atlassian Design System tooltip component.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Tooltip",
+  "componentKey": "tooltip",
+  "componentId": "tier4-tooltip",
+  "surfaceRole": "overlay",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "sourceComponent": "Tooltip",
+    "references": [
+      "https://atlassian.design/components/tooltip/",
+      "https://unpkg.com/@atlaskit/tooltip@17.8.6/package.json",
+      "https://unpkg.com/@atlaskit/tooltip@17.8.6/dist/types/types.d.ts",
+      "https://unpkg.com/@atlaskit/tooltip@17.8.6/dist/types/TooltipPrimitive.d.ts"
+    ],
+    "note": "Atlassian Tooltip is a floating, non-actionable label. It wraps a trigger element, wires aria-describedby to the trigger, and renders tooltip content in a floating primitive positioned by Popper and Portal."
+  },
+  "description": "A floating, non-actionable label used to explain a user interface element or feature. Atlassian Tooltip pairs a trigger reference with a portalled tooltip surface that is shown on hover or focus and positioned relative to the trigger or mouse pointer.",
+  "states": [
+    "hidden",
+    "visible",
+    "hover-triggered",
+    "focus-triggered"
+  ],
+  "variants": {
+    "position": {
+      "default": "bottom",
+      "values": [
+        "auto",
+        "auto-start",
+        "auto-end",
+        "top",
+        "top-start",
+        "top-end",
+        "right",
+        "right-start",
+        "right-end",
+        "bottom",
+        "bottom-start",
+        "bottom-end",
+        "left",
+        "left-start",
+        "left-end",
+        "mouse"
+      ]
+    },
+    "mousePosition": {
+      "default": "bottom",
+      "values": [
+        "top",
+        "top-start",
+        "top-end",
+        "right",
+        "right-start",
+        "right-end",
+        "bottom",
+        "bottom-start",
+        "bottom-end",
+        "left",
+        "left-start",
+        "left-end"
+      ]
+    },
+    "contentMode": {
+      "default": "static-node",
+      "values": [
+        "static-node",
+        "render-function"
+      ]
+    },
+    "triggerMode": {
+      "default": "wrapped-node",
+      "values": [
+        "wrapped-node",
+        "render-function"
+      ]
+    },
+    "truncate": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "strategy": {
+      "default": "absolute",
+      "values": [
+        "absolute",
+        "fixed"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "trigger",
+      "type": "element-or-render-function",
+      "required": true,
+      "position": "anchor",
+      "description": "The wrapped UI element that receives trigger events, ref wiring, and optional aria-describedby."
+    },
+    {
+      "name": "content",
+      "type": "text-or-rich-content",
+      "required": true,
+      "position": "floating",
+      "description": "The non-actionable tooltip label content. It can be a node or a render function receiving an update callback."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "span-or-custom-tag",
+      "role": "presentation",
+      "description": "Reference wrapper around the trigger content. Atlassian Tooltip can replace this wrapper with a custom intrinsic tag or custom component that forwards a ref.",
+      "children": {
+        "trigger": {
+          "element": "element-or-fragment",
+          "role": "interactive-element",
+          "description": "The child element that users hover or focus. Atlassian injects trigger props such as mouse, focus, click, blur, and ref handlers, plus aria-describedby when the tooltip is visible."
+        },
+        "portalLayer": {
+          "element": "portal",
+          "role": "presentation",
+          "required": false,
+          "description": "Floating render layer used only while the tooltip is mounted.",
+          "children": {
+            "tooltipSurface": {
+              "element": "div",
+              "role": "tooltip",
+              "description": "The positioned tooltip primitive. It carries the generated id, placement, test id, and hover persistence handlers, and it is placed by Popper relative to the trigger or mouse pointer.",
+              "children": {
+                "content": {
+                  "element": "text-or-rich-content",
+                  "role": "label",
+                  "description": "Visible explanatory label inside the tooltip surface. It may be truncated to a single line when truncate is enabled."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

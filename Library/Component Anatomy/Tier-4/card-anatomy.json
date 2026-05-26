@@ -1,0 +1,208 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 4 Card anatomy for web and marketing content surfaces.",
+    "tier": "tier-4",
+    "source": "Primer Brand + Carbon Design System"
+  },
+  "componentName": "Card",
+  "componentKey": "card",
+  "componentId": "tier4-card",
+  "surfaceRole": "contained",
+  "sourceOfTruth": {
+    "designSystem": "Primer Brand + Carbon Design System",
+    "matchType": "mapped",
+    "sourceComponent": "Card + Tile",
+    "references": [
+      "https://primer.style/brand/components/Card/",
+      "https://primer.style/brand/components/Card/react/",
+      "https://carbondesignsystem.com/components/tile/usage/"
+    ],
+    "note": "Schwarzgewalt Card is defined as a web-first content surface. Primer Brand supplies the primary content and CTA anatomy, while Carbon Tile informs the idea of a flexible container foundation that can host richer card patterns without collapsing into an unrestricted generic box."
+  },
+  "description": "A reusable content surface used to summarize an item, project, feature, article, or destination and link the user to more detail. The card combines optional media or visual identity, optional metadata, a heading, optional description, and an optional action affordance inside a single contained surface.",
+  "states": [
+    "default",
+    "hovered",
+    "focused",
+    "loading"
+  ],
+  "variants": {
+    "type": {
+      "default": "content",
+      "values": [
+        "content",
+        "project",
+        "featured"
+      ]
+    },
+    "mediaMode": {
+      "default": "image",
+      "values": [
+        "none",
+        "icon",
+        "image"
+      ]
+    },
+    "labelMode": {
+      "default": "none",
+      "values": [
+        "none",
+        "tag",
+        "badge"
+      ]
+    },
+    "actionMode": {
+      "default": "cta-text",
+      "values": [
+        "none",
+        "cta-text",
+        "cta-arrow",
+        "full-surface-link"
+      ]
+    },
+    "border": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "media",
+      "type": "image-or-icon",
+      "required": false,
+      "position": "top",
+      "description": "Optional visual asset shown above the content stack. Use either image or icon, but not both."
+    },
+    {
+      "name": "label",
+      "type": "tag-or-badge",
+      "required": false,
+      "position": "content-top",
+      "description": "Optional metadata label used to indicate category, status, or context."
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "position": "content-main",
+      "description": "Primary title of the card."
+    },
+    {
+      "name": "description",
+      "type": "text",
+      "required": false,
+      "position": "content-main",
+      "description": "Optional supporting summary text."
+    },
+    {
+      "name": "meta",
+      "type": "inline-meta-group",
+      "required": false,
+      "position": "content-bottom",
+      "description": "Optional secondary metadata such as date, category, reading time, or project attributes."
+    },
+    {
+      "name": "primary-action",
+      "type": "link-or-button",
+      "required": false,
+      "position": "bottom",
+      "description": "Optional call to action shown as text, arrow affordance, or button-like surface."
+    },
+    {
+      "name": "loading-skeleton",
+      "type": "skeleton-group",
+      "required": false,
+      "position": "overlay",
+      "description": "Optional loading placeholder state that replaces media and text content while data is unavailable."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "article-or-div",
+      "role": "article-or-group",
+      "description": "Contained card surface representing a single content destination or summary object.",
+      "children": {
+        "interactiveSurface": {
+          "element": "a-or-div",
+          "role": "link-or-group",
+          "description": "Primary wrapper used when the full card is clickable or when the card behaves as a grouped content container.",
+          "children": {
+            "media": {
+              "element": "img-or-icon-or-div",
+              "role": "presentation",
+              "required": false,
+              "description": "Optional visual asset area. Use one media type only to maintain a clear visual hierarchy."
+            },
+            "content": {
+              "element": "div",
+              "role": "presentation",
+              "description": "Vertical content stack containing metadata, text, and actions.",
+              "children": {
+                "label": {
+                  "element": "span-or-badge-or-tag",
+                  "role": "note",
+                  "required": false,
+                  "description": "Optional metadata label or contextual marker."
+                },
+                "heading": {
+                  "element": "h1-h6",
+                  "role": "heading",
+                  "description": "Primary heading text that names the card content."
+                },
+                "description": {
+                  "element": "p-or-div",
+                  "role": "text",
+                  "required": false,
+                  "description": "Optional supporting text that extends the heading."
+                },
+                "meta": {
+                  "element": "ul-or-div",
+                  "role": "list-or-group",
+                  "required": false,
+                  "description": "Optional inline metadata row for compact secondary information.",
+                  "children": {
+                    "metaItem": {
+                      "element": "li-or-span",
+                      "role": "listitem-or-note",
+                      "description": "Single metadata item such as category, date, or reading time."
+                    }
+                  }
+                },
+                "actionRow": {
+                  "element": "div",
+                  "role": "group",
+                  "required": false,
+                  "description": "Optional action area shown at the bottom of the content stack.",
+                  "children": {
+                    "primaryAction": {
+                      "element": "a-or-button",
+                      "role": "link-or-button",
+                      "required": false,
+                      "description": "Primary call to action for the card."
+                    },
+                    "actionIcon": {
+                      "element": "span-or-icon",
+                      "role": "presentation",
+                      "required": false,
+                      "description": "Optional directional affordance such as an arrow icon."
+                    }
+                  }
+                }
+              }
+            },
+            "loadingSkeleton": {
+              "element": "div",
+              "role": "status",
+              "required": false,
+              "description": "Optional loading placeholder structure used instead of live content."
+            }
+          }
+        }
+      }
+    }
+  }
+}

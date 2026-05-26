@@ -1,0 +1,45 @@
+{
+  "_metadata": {
+    "type": "treatment-tokens",
+    "description": "Soft treatment alias tokens. Maps surfaceRole + state to base elevation tokens. Builder reads this to bind shadow parameters.",
+    "treatment": "soft",
+    "source": "Schwarzgewalt Design System"
+  },
+  "treatmentKey": "soft",
+  "aliases": {
+    "treatment/soft/none/elevation/default": "elevation-0",
+    "treatment/soft/none/elevation/hover": "elevation-0",
+    "treatment/soft/none/elevation/active": "elevation-0",
+    "treatment/soft/none/elevation/focused": "elevation-0",
+    "treatment/soft/none/elevation/disabled": "elevation-0",
+
+    "treatment/soft/inline/elevation/default": "elevation-0",
+    "treatment/soft/inline/elevation/hover": "elevation-1",
+    "treatment/soft/inline/elevation/active": "elevation-0",
+    "treatment/soft/inline/elevation/focused": "elevation-1",
+    "treatment/soft/inline/elevation/disabled": "elevation-0",
+
+    "treatment/soft/control/elevation/default": "elevation-1",
+    "treatment/soft/control/elevation/hover": "elevation-2",
+    "treatment/soft/control/elevation/active": "elevation-0",
+    "treatment/soft/control/elevation/focused": "elevation-2",
+    "treatment/soft/control/elevation/disabled": "elevation-0",
+
+    "treatment/soft/contained/elevation/default": "elevation-1",
+    "treatment/soft/contained/elevation/hover": "elevation-2",
+    "treatment/soft/contained/elevation/active": "elevation-1",
+    "treatment/soft/contained/elevation/focused": "elevation-2",
+    "treatment/soft/contained/elevation/disabled": "elevation-0",
+
+    "treatment/soft/overlay/elevation/default": "elevation-3",
+    "treatment/soft/overlay/elevation/hover": "elevation-3",
+    "treatment/soft/overlay/elevation/active": "elevation-3",
+    "treatment/soft/overlay/elevation/focused": "elevation-3",
+    "treatment/soft/overlay/elevation/separated": "elevation-4",
+
+    "treatment/soft/persistent/elevation/default": "elevation-2",
+    "treatment/soft/persistent/elevation/hover": "elevation-2",
+    "treatment/soft/persistent/elevation/active": "elevation-2",
+    "treatment/soft/persistent/elevation/focused": "elevation-2"
+  }
+}

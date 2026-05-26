@@ -1,0 +1,85 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Flag. 3 types (default/collapsed/expanded) x 5 appearances (info/success/warning/error/discovery). Icon = Lucide SLOT, Icon Button = IconButton SLOT, Button/Button 2 = Button SLOT.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "flag",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "flag_skeleton",
+    "layout": "VERTICAL",
+    "spacing": "space-2",
+    "slots": [
+      "DismissSlot",
+      "ExpandContentSlot"
+    ]
+  },
+  "slots": {
+    "DismissSlot": {
+      "component": "icon-button",
+      "defaultVariant": {
+        "Appearance": "primary",
+        "Outline": "true",
+        "Shape": "square",
+        "Size": "sm",
+        "State": "default"
+      }
+    },
+    "ExpandContentSlot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "primary",
+        "Outline": "true",
+        "Size": "sm",
+        "State": "default"
+      }
+    }
+  },
+  "leadingIcon": {
+    "type": "lucide",
+    "icons": {
+      "info": "info",
+      "success": "circle-check",
+      "warning": "triangle-alert",
+      "error": "circle-x",
+      "discovery": "sparkles"
+    }
+  },
+  "suffixIcon": {
+    "type": "lucide",
+    "icons": {
+      "default": "x",
+      "collapsed": "chevron-down",
+      "expanded": "chevron-up"
+    }
+  },
+  "aliases": {
+    "flag/info/fill": "info-500",
+    "flag/info/text": "color-light",
+    "flag/info/icon": "color-light",
+    "flag/info/title": "color-light",
+    "flag/success/fill": "success-500",
+    "flag/success/text": "color-light",
+    "flag/success/icon": "color-light",
+    "flag/success/title": "color-light",
+    "flag/warning/fill": "warning-500",
+    "flag/warning/text": "neutral-900",
+    "flag/warning/icon": "neutral-900",
+    "flag/warning/title": "neutral-900",
+    "flag/error/fill": "error-500",
+    "flag/error/text": "color-light",
+    "flag/error/icon": "color-light",
+    "flag/error/title": "color-light",
+    "flag/discovery/fill": "primary-500",
+    "flag/discovery/text": "color-light",
+    "flag/discovery/icon": "color-light",
+    "flag/discovery/title": "color-light"
+  },
+  "variantAxes": ["Type", "Appearance"],
+  "types": ["default", "collapsed", "expanded"],
+  "appearances": ["info", "success", "warning", "error", "discovery"],
+  "sizes": {},
+  "shapes": {}
+}

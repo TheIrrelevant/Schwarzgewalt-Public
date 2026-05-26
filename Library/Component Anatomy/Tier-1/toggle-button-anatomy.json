@@ -1,0 +1,88 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 6 ToggleButton anatomy approximated from the Atlassian Design System Button isSelected pattern.",
+    "tier": "tier-1",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "ToggleButton",
+  "componentKey": "toggle_button",
+  "componentId": "tier1-toggle-button",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "approximation",
+    "sourceComponent": "Button (isSelected)",
+    "references": [
+      "https://atlassian.design/components/button/",
+      "https://atlassian.design/components/button/button-group/",
+      "https://unpkg.com/@atlaskit/button@16.3.4/dist/types/new-button/variants/default/types.d.ts"
+    ],
+    "note": "Atlassian does not have a dedicated ToggleButton component. Toggle behavior is achieved via the isSelected boolean prop on the standard Button component combined with aria-pressed. Schwarzgewalt extracts this into a standalone ToggleButton with explicit selected state tokens."
+  },
+  "description": "A button that maintains a pressed/unpressed (selected/unselected) state. Used for toolbar actions, formatting controls, and stateful action groups. Three content modes: label only, icon only, or label with icon.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "disabled",
+    "selected"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "primary",
+      "values": [
+        "primary",
+        "secondary",
+        "accent",
+        "outline",
+        "subtle"
+      ]
+    },
+    "content": {
+      "default": "label",
+      "values": [
+        "label",
+        "icon",
+        "label-icon"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "label",
+      "type": "text",
+      "required": false,
+      "position": "center",
+      "description": "Button label text. Present in label and label-icon content modes."
+    },
+    {
+      "name": "icon",
+      "type": "icon",
+      "required": false,
+      "position": "leading",
+      "description": "Icon instance. Present in icon and label-icon content modes."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "button",
+      "role": "button",
+      "description": "Interactive button element with aria-pressed attribute reflecting selected state. Receives selected background and border tokens when pressed.",
+      "children": {
+        "icon": {
+          "element": "span",
+          "role": "presentation",
+          "required": false,
+          "description": "Icon container. Visible in icon and label-icon content modes."
+        },
+        "label": {
+          "element": "span",
+          "role": "text",
+          "required": false,
+          "description": "Text label. Visible in label and label-icon content modes."
+        }
+      }
+    }
+  }
+}

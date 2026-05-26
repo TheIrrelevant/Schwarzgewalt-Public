@@ -1,0 +1,107 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 0 Avatar anatomy aligned to Atlassian Design System avatar structure.",
+    "tier": "tier-0",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "Avatar",
+  "componentKey": "avatar",
+  "componentId": "tier0-avatar",
+  "surfaceRole": "inline",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/avatar"
+    ]
+  },
+  "description": "A visual representation of a user or entity. The Atlassian avatar primitive is a single image-or-initial surface with optional presence/status decoration.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "disabled"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "circle",
+      "values": [
+        "circle",
+        "square"
+      ]
+    },
+    "size": {
+      "default": "medium",
+      "values": [
+        "xsmall",
+        "small",
+        "medium",
+        "large",
+        "xlarge"
+      ]
+    },
+    "content": {
+      "default": "image",
+      "values": [
+        "image",
+        "initials"
+      ]
+    },
+    "status": {
+      "default": "none",
+      "values": [
+        "none",
+        "online",
+        "busy",
+        "focus"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "media",
+      "type": "image-or-initials",
+      "required": true,
+      "position": "center",
+      "description": "Primary visible avatar content."
+    },
+    {
+      "name": "status-indicator",
+      "type": "decorative-badge",
+      "required": false,
+      "position": "bottom-right",
+      "description": "Optional presence or activity marker."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "button-or-span",
+      "role": "img-or-button",
+      "description": "Avatar root container. Interactive contexts use button/link wrappers; static contexts use a presentational wrapper.",
+      "children": {
+        "media": {
+          "element": "img-or-span",
+          "role": "img-or-presentation",
+          "description": "Either the avatar image or initials fallback inside the masked shape.",
+          "slots": {
+            "image": {
+              "type": "slot",
+              "description": "User or entity image."
+            },
+            "initials": {
+              "type": "content",
+              "description": "Fallback initials when no image is available."
+            }
+          }
+        },
+        "statusIndicator": {
+          "element": "span",
+          "role": "presentation",
+          "required": false,
+          "description": "Optional circular badge used for presence or focus state."
+        }
+      }
+    }
+  }
+}

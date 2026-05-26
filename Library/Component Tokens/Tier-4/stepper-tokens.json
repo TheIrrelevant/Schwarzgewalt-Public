@@ -1,0 +1,109 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Stepper. 3 progress variants (start/middle/end) x 5 steps. Each step = Button (subtle) SLOT + indicator circle + connector line. Indicator: current=info-500, visited=default, unvisited=disabled.",
+    "tier": "tier-4",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "stepper",
+  "class": "composite",
+  "skeleton": {
+    "componentKey": "stepper_skeleton",
+    "layout": "HORIZONTAL",
+    "spacing": "space-0",
+    "slots": [
+      "Step1Slot",
+      "Step2Slot",
+      "Step3Slot",
+      "Step4Slot",
+      "Step5Slot"
+    ]
+  },
+  "slots": {
+    "Step1Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Size": "sm",
+        "State": "default"
+      }
+    },
+    "Step2Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Size": "sm",
+        "State": "default"
+      }
+    },
+    "Step3Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Size": "sm",
+        "State": "default"
+      }
+    },
+    "Step4Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Size": "sm",
+        "State": "default"
+      }
+    },
+    "Step5Slot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "subtle",
+        "Size": "sm",
+        "State": "default"
+      }
+    }
+  },
+  "aliases": {
+    "stepper/indicator/current": "info-500",
+    "stepper/indicator/visited": "neutral-500",
+    "stepper/indicator/unvisited": "neutral-700",
+    "stepper/connector/visited": "neutral-500",
+    "stepper/connector/unvisited": "neutral-700",
+    "stepper/label/current": "info-500",
+    "stepper/label/visited": "color-dark",
+    "stepper/label/unvisited": "neutral-400"
+  },
+  "variantAxes": ["Progress"],
+  "variants": {
+    "start": {
+      "description": "Step 1 current, steps 2-5 unvisited",
+      "steps": {
+        "1": "current",
+        "2": "unvisited",
+        "3": "unvisited",
+        "4": "unvisited",
+        "5": "unvisited"
+      }
+    },
+    "middle": {
+      "description": "Steps 1-2 visited, step 3 current, steps 4-5 unvisited",
+      "steps": {
+        "1": "visited",
+        "2": "visited",
+        "3": "current",
+        "4": "unvisited",
+        "5": "unvisited"
+      }
+    },
+    "end": {
+      "description": "Steps 1-4 visited, step 5 current",
+      "steps": {
+        "1": "visited",
+        "2": "visited",
+        "3": "visited",
+        "4": "visited",
+        "5": "current"
+      }
+    }
+  },
+  "sizes": {},
+  "shapes": {}
+}

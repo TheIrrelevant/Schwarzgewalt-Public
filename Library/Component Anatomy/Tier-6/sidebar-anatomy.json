@@ -1,0 +1,210 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 6 Sidebar anatomy \u2014 simplified shell with header/body/footer slots.",
+    "tier": "tier-6",
+    "source": "Atlassian Design System (navigation-system, simplified)"
+  },
+  "componentName": "Sidebar",
+  "componentKey": "sidebar",
+  "componentId": "tier6-sidebar",
+  "surfaceRole": "persistent",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "approximation",
+    "sourceComponent": "navigation-system SideNav",
+    "references": [
+      "https://atlassian.design/components/navigation-system/",
+      "https://atlassian.design/components/navigation-system/layout/"
+    ],
+    "note": "Atlassian navigation-system is Beta with sparse docs. Sidebar is simplified to a static shell with 3 SLOT regions (header/body/footer) and 2 variant axes (CollapseMode, ShowFooter). Runtime behaviors (flyout, resize, peek) are excluded."
+  },
+  "description": "A persistent side navigation shell with header, body, and footer regions. Body and footer are SLOTs. NavItem is a sub-component used inside the body slot.",
+  "states": [
+    "default"
+  ],
+  "variants": {
+    "layout": {
+      "default": "expanded",
+      "values": [
+        "expanded",
+        "collapsed"
+      ]
+    },
+    "showFooter": {
+      "default": "true",
+      "values": [
+        "true",
+        "false"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "Body",
+      "type": "scrollable-navigation-region",
+      "required": true,
+      "position": "center",
+      "description": "Primary navigation region. Users place Menu/MenuItem instances here."
+    },
+    {
+      "name": "Footer",
+      "type": "supporting-actions-block",
+      "required": false,
+      "position": "bottom",
+      "description": "Optional bottom region for settings, account, or support links."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "aside",
+      "role": "navigation",
+      "description": "Vertical shell with fixed height. Expanded = full width with labels, collapsed = icon-only narrow strip.",
+      "children": {
+        "header": {
+          "element": "div",
+          "role": "presentation",
+          "layout": "horizontal",
+          "description": "Top region with brand identity and collapse control.",
+          "children": {
+            "logo": {
+              "element": "image-or-icon",
+              "role": "presentation",
+              "description": "Product logo or workspace icon. Always visible in both expanded and collapsed modes."
+            },
+            "productName": {
+              "element": "text",
+              "role": "text",
+              "description": "Product or workspace name. Visible in expanded mode, hidden in collapsed mode."
+            },
+            "collapseToggle": {
+              "element": "icon-button",
+              "role": "button",
+              "description": "Chevron button to toggle between expanded and collapsed modes. Always visible."
+            }
+          }
+        },
+        "body": {
+          "element": "div",
+          "role": "presentation",
+          "description": "SLOT \u2014 scrollable main region, FILL vertical space between header and footer."
+        },
+        "footer": {
+          "element": "div",
+          "role": "presentation",
+          "required": false,
+          "description": "SLOT \u2014 optional bottom region for secondary actions."
+        }
+      }
+    }
+  },
+  "subComponents": {
+    "navItem": {
+      "componentName": "NavItem",
+      "componentKey": "nav_item",
+      "description": "A single navigation row used inside Sidebar body. 24 variants (2 CollapseMode x 2 Nested x 6 State).",
+      "variants": {
+        "layout": {
+          "default": "expanded",
+          "values": [
+            "expanded",
+            "collapsed"
+          ],
+          "description": "Sidebar level \u2014 expanded shows full row, collapsed shows icon only."
+        },
+        "nested": {
+          "default": "none",
+          "values": [
+            "none",
+            "nested"
+          ],
+          "description": "none = flat item (no chevron), nested = has sub-items (chevron visible in expanded mode)."
+        }
+      },
+      "states": [
+        "default",
+        "hover",
+        "active",
+        "selected",
+        "focused",
+        "disabled"
+      ],
+      "properties": {
+        "showLeadingIcon": {
+          "type": "BOOLEAN",
+          "default": true,
+          "description": "Toggle leading icon visibility."
+        },
+        "showBadge": {
+          "type": "BOOLEAN",
+          "default": false,
+          "description": "Toggle trailing badge visibility."
+        },
+        "label": {
+          "type": "TEXT",
+          "default": "Nav Item",
+          "description": "Navigation label text."
+        },
+        "leadingIcon": {
+          "type": "INSTANCE_SWAP",
+          "description": "Leading icon instance."
+        }
+      },
+      "tokenDesign": {
+        "default": {
+          "fill": "neutral-500",
+          "text": "color-dark"
+        },
+        "hover": {
+          "fill": "neutral-600"
+        },
+        "active": {
+          "fill": "neutral-400"
+        },
+        "selected": {
+          "fill": "neutral-600"
+        },
+        "focused": {
+          "focusRing": true
+        },
+        "disabled": {
+          "fill": "neutral-300",
+          "text": "neutral-500"
+        }
+      },
+      "anatomy": {
+        "root": {
+          "element": "div",
+          "role": "link-or-button",
+          "layout": "horizontal",
+          "description": "Navigation row with horizontal auto-layout, center-aligned children.",
+          "children": {
+            "leadingIcon": {
+              "element": "icon",
+              "role": "presentation",
+              "required": false,
+              "description": "Optional leading Lucide icon."
+            },
+            "label": {
+              "element": "text",
+              "role": "text",
+              "description": "Navigation label text."
+            },
+            "badge": {
+              "element": "badge-instance",
+              "role": "status",
+              "required": false,
+              "description": "Optional trailing Badge component for count or status."
+            },
+            "expandChevron": {
+              "element": "icon",
+              "role": "presentation",
+              "required": false,
+              "description": "Optional chevron-right icon for nested navigation."
+            }
+          }
+        }
+      }
+    }
+  }
+}

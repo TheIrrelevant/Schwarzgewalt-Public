@@ -1,0 +1,101 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Select. TextInput trigger field + Popover SLOT containing option list. Dependencies: text-input, popover.",
+    "tier": "tier-5",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "select",
+  "class": "composite",
+  "subComponents": {
+    "control": {
+      "description": "TextInput-like trigger field with placeholder/value text and trailing chevron icon.",
+      "layout": "HORIZONTAL",
+      "variantAxes": ["Appearance", "State"],
+      "appearances": ["default", "subtle"],
+      "states": ["default", "hover", "focused", "open", "invalid", "disabled"]
+    },
+    "optionList": {
+      "description": "Vertical list of selectable options rendered inside Popover SLOT.",
+      "layout": "VERTICAL",
+      "spacing": "space-1",
+      "padding": "space-2"
+    }
+  },
+  "slots": {
+    "TriggerSlot": {
+      "component": "text-input",
+      "defaultVariant": {
+        "Appearance": "default",
+        "Size": "md",
+        "State": "default"
+      }
+    },
+    "PopoverSlot": {
+      "component": "popover",
+      "defaultVariant": {}
+    }
+  },
+  "aliases": {
+    "select/control/default/fill": "neutral-200",
+    "select/control/default/border": "neutral-500",
+    "select/control/hover/fill": "neutral-300",
+    "select/control/hover/border": "neutral-600",
+    "select/control/focused/fill": "neutral-200",
+    "select/control/focused/border": "primary-500",
+    "select/control/focused/focus-ring": "focus-ring-color",
+    "select/control/open/fill": "neutral-200",
+    "select/control/open/border": "primary-500",
+    "select/control/open/focus-ring": "focus-ring-color",
+    "select/control/invalid/fill": "neutral-200",
+    "select/control/invalid/border": "error-500",
+    "select/control/disabled/fill": "neutral-300",
+    "select/control/disabled/border": "neutral-400",
+
+    "select/control/subtle/default/fill": "transparent",
+    "select/control/subtle/default/border": "neutral-400",
+    "select/control/subtle/hover/fill": "neutral-200",
+    "select/control/subtle/hover/border": "neutral-500",
+    "select/control/subtle/focused/fill": "neutral-200",
+    "select/control/subtle/focused/border": "primary-500",
+    "select/control/subtle/focused/focus-ring": "focus-ring-color",
+    "select/control/subtle/open/fill": "neutral-200",
+    "select/control/subtle/open/border": "primary-500",
+    "select/control/subtle/open/focus-ring": "focus-ring-color",
+    "select/control/subtle/invalid/fill": "transparent",
+    "select/control/subtle/invalid/border": "error-500",
+    "select/control/subtle/disabled/fill": "neutral-200",
+    "select/control/subtle/disabled/border": "neutral-300",
+
+    "select/value/text": "neutral-700",
+    "select/value/disabled/text": "neutral-700",
+    "select/placeholder/text": "neutral-500",
+
+    "select/indicator/fill": "neutral-700",
+    "select/indicator/disabled/fill": "neutral-700",
+
+    "select/option/fill-default": "neutral-500",
+    "select/option/fill-hovered": "neutral-300",
+    "select/option/fill-focused": "neutral-400",
+    "select/option/fill-selected": "primary-100",
+    "select/option/fill-disabled": "neutral-600",
+    "select/option/label-color": "color-dark",
+    "select/option/label-selected": "primary-500",
+    "select/option/label-disabled": "neutral-500",
+
+    "select/dropdown/surface-fill": "neutral-500",
+    "select/dropdown/border-color": "neutral-300"
+  },
+  "sizes": {
+    "md": {
+      "height": 36,
+      "paddingY": 6,
+      "paddingX": 10,
+      "gap": 8,
+      "iconSize": 16,
+      "radius": 6,
+      "textStyle": "B3 Regular"
+    }
+  },
+  "shapes": {}
+}

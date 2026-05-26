@@ -1,0 +1,58 @@
+{
+  "_metadata": {
+    "type": "composite-tokens",
+    "description": "Composite component mapping for Menu. Two sub-components: MenuItem (4 state variants) + Menu (inline/dropdown presentation). Dropdown uses Popover SLOT.",
+    "tier": "tier-5",
+    "source": "Atlassian Design System"
+  },
+  "componentKey": "menu",
+  "class": "composite",
+  "subComponents": {
+    "menuItem": {
+      "description": "Single interactive row. Built first as its own component set, then instanced inside Menu.",
+      "layout": "HORIZONTAL",
+      "spacing": "space-3",
+      "paddingVertical": "space-2",
+      "paddingHorizontal": "space-4",
+      "variantAxes": ["State"],
+      "states": ["default", "hovered", "focused", "disabled"]
+    },
+    "menu": {
+      "description": "Container that holds MenuItem instances. Inline = plain frame, Dropdown = Popover SLOT.",
+      "layout": "VERTICAL",
+      "spacing": "space-1",
+      "padding": "space-2",
+      "variantAxes": ["Presentation"],
+      "presentations": ["inline", "dropdown"]
+    }
+  },
+  "slots": {
+    "TriggerSlot": {
+      "component": "button",
+      "defaultVariant": {
+        "Appearance": "default",
+        "Outline": "false",
+        "Size": "md",
+        "State": "default"
+      }
+    }
+  },
+  "aliases": {
+    "menu-item/fill-default": "neutral-500",
+    "menu-item/fill-hovered": "neutral-300",
+    "menu-item/fill-focused": "neutral-400",
+    "menu-item/fill-disabled": "neutral-600",
+    "menu-item/label-color": "color-dark",
+    "menu-item/label-disabled": "neutral-500",
+    "menu-item/description-color": "neutral-700",
+    "menu-item/description-disabled": "neutral-500",
+    "menu-item/icon-color": "color-dark",
+    "menu-item/icon-disabled": "neutral-500",
+    "menu/surface-fill": "neutral-500",
+    "menu/border-color": "neutral-300",
+    "menu/heading-color": "color-dark",
+    "menu/separator-color": "neutral-300"
+  },
+  "sizes": {},
+  "shapes": {}
+}

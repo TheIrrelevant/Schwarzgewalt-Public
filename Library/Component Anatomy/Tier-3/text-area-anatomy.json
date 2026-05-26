@@ -1,0 +1,89 @@
+{
+  "_metadata": {
+    "type": "component-anatomy",
+    "description": "Tier 3 TextArea anatomy aligned to Atlassian Design System text area structure.",
+    "tier": "tier-3",
+    "source": "Atlassian Design System"
+  },
+  "componentName": "TextArea",
+  "componentKey": "text_area",
+  "componentId": "tier3-text-area",
+  "surfaceRole": "control",
+  "sourceOfTruth": {
+    "designSystem": "Atlassian Design System",
+    "matchType": "direct",
+    "references": [
+      "https://atlassian.design/components/textarea",
+      "https://unpkg.com/@atlaskit/textarea@8.2.4/dist/types/types.d.ts",
+      "https://unpkg.com/@atlaskit/textarea@8.2.4/dist/es2019/text-area.js"
+    ]
+  },
+  "description": "A multiline text entry primitive for longer freeform content. Atlassian's text area is a native textarea control with appearance, density, validation, monospace, and resize behaviors applied directly on the field element.",
+  "states": [
+    "default",
+    "hover",
+    "focused",
+    "invalid",
+    "disabled",
+    "readonly"
+  ],
+  "variants": {
+    "appearance": {
+      "default": "standard",
+      "values": [
+        "standard",
+        "subtle",
+        "none"
+      ]
+    },
+    "spacing": {
+      "default": "default",
+      "values": [
+        "default",
+        "compact"
+      ]
+    },
+    "monospaced": {
+      "default": "false",
+      "values": [
+        "false",
+        "true"
+      ]
+    },
+    "resize": {
+      "default": "smart",
+      "values": [
+        "auto",
+        "vertical",
+        "horizontal",
+        "smart",
+        "none"
+      ]
+    },
+    "minimumRows": {
+      "default": "2",
+      "values": [
+        "2",
+        "3",
+        "4",
+        "custom"
+      ]
+    }
+  },
+  "slots": [
+    {
+      "name": "input",
+      "type": "native-textarea",
+      "required": true,
+      "position": "center",
+      "description": "Native multiline textarea that owns text entry, selection, wrapping, focus, and form semantics."
+    }
+  ],
+  "anatomy": {
+    "root": {
+      "element": "textarea",
+      "role": "textbox",
+      "description": "Native multiline text control that directly carries appearance, resize mode, compact sizing, validation, disabled, read-only, and monospace behavior."
+    }
+  }
+}
