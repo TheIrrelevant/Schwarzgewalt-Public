@@ -57,6 +57,8 @@ Schwarzgewalt is organized around three production surfaces:
 
 The application connects to Figma Desktop through the FigmaKraftwerk plugin bridge and executes deterministic scripts against the Figma Plugin API. The browser UI controls the workflow; Figma receives exact build operations.
 
+Companion bridge repository: [FigmaKraftwerk-Public](https://github.com/TheIrrelevant/FigmaKraftwerk-Public).
+
 ---
 
 ## Core Workflow
