@@ -1,4 +1,4 @@
----
+<!-- ---metadata---
 name: schwarzgewalt
 description: >
   Figma-native design automation platform that generates token-based design
@@ -13,7 +13,7 @@ metadata:
   status: active
   last-updated: 2026-05-26
 compatibility: Requires Node.js 20+, Figma Desktop, and the FigmaKraftwerk plugin bridge.
----
+-->
 
 # Schwarzgewalt
 
